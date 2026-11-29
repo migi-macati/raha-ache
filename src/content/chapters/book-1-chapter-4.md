@@ -120,7 +120,7 @@ I turned to the Tondo clerk.
 
 “Your board. Does it show her crew?”
 
-“It shows the men who went aboard yesterday.”
+“I counted them myself. One stroke for each.”
 
 “Does it show what they agreed to do today?”
 
@@ -266,7 +266,7 @@ He lowered his eyes, but not before I saw his anger.
 
 The Tondo clerk spoke without being invited.
 
-“It proves who boarded the boat. It does not prove who owes another voyage.”
+“I was here when the men boarded. Wherever they made their bargain, it wasn’t here beside me.”
 
 My mother nodded.
 
@@ -348,11 +348,9 @@ When I returned, my mother was still with the clerks. She saw the mud on my hand
 
 * * *
 
-By late afternoon the two clerks had agreed how to record the disputed crew. Their marks would say who had traveled. If anyone claimed more service, the people concerned would have to be heard.
+By late afternoon the two clerks had agreed how to record the disputed crew. Their marks would say how many had traveled. If anyone claimed more service, the people concerned would have to be heard.
 
-The seven boats from the day before had not paid twice. The boats arriving now would not pay twice either.
-
-The arrangement still worked.
+Yesterday I had asked about seven boats and been told none had paid twice. If I were the next man in with timber, I would want both clerks here.
 
 Across the landing, Sima's baskets waited beneath a covering. She was speaking to another boat owner. When I approached, she stopped speaking.
 
