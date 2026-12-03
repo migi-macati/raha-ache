@@ -306,11 +306,11 @@ She looked at my hands. The cuts from yesterday's baskets had dried into narrow 
 
 She said nothing. I could hear the buyer counting again on the other side of the screen.
 
-“I carried his baskets yesterday,” I said.
+“Ask the buyer about the six I moved this morning,” I said.
 
 “He paid you?”
 
-“In fish.”
+“Rice and fish.”
 
 “Then he knows whether you finished.”
 
@@ -318,9 +318,9 @@ She called to him. He did not come over.
 
 “Did he finish?” she asked.
 
-“He did,” the buyer answered without turning. “After I showed him where the last one belonged.”
+“He did,” the buyer answered without turning. “He hurried the last one. Ask him what I made him do.”
 
-The woman nodded. It was less praise than I had hoped for, but she had asked a question and received an answer.
+“Put it down and start again,” I said. The buyer went on counting.
 
 “Three jars,” she said. “One meal. I will see them placed aboard.”
 
@@ -374,7 +374,7 @@ For a moment I considered setting the jar down and asking again.
 
 The woman was watching from the path. The meal had not been earned, and the man at the stern had not changed his answer. I tightened my hold on the sling and went down to the boat.
 
-The second jar reached the boat without breaking. By the time I came back for the third, the woman had finished washing the cracked one. She had put it on a folded leaf mat, away from the three she had asked me to carry.
+The second jar reached the boat without breaking. By the time I came back for the third, the woman had finished washing the cracked one. She had put it on a folded leaf mat, beside the one sound jar left.
 
 “Will that one go too?” I asked.
 
@@ -454,7 +454,7 @@ I held out the packet. “There is some left.”
 
 “Then eat what you earned.”
 
-I had expected him to take it. I had also expected him to be hungry. He was both hungry and unwilling to let my packet become an agreement between us.
+His eyes followed the fish when I drew the packet back.
 
 “I can share it,” I said.
 
@@ -886,7 +886,7 @@ Sulad did not reach for the packet immediately.
 
 “Then I mend them myself, or find someone else.”
 
-He looked at the man for a long time. I had expected him to choose the boat because I wanted it. The packet beside his knee was proof that another choice existed.
+Sulad ran his thumb along the corner he had finished. The mender waited. So did I.
 
 “I will take the work I have done,” Sulad said. “I won't promise tomorrow.”
 

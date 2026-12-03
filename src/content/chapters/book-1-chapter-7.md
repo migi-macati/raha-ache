@@ -52,7 +52,7 @@ Sulad looked at me. We had not decided what would happen after one night.
 
 “With what?”
 
-I reached toward the cloth where I kept our last piece of silver. Sulad laid his hand on the jar between us. He did not touch my arm or stop me. I left the silver where it was.
+I reached toward the cloth where I kept my last piece of silver. Sulad laid his hand on the jar between us. He did not touch my arm or stop me. I left the silver where it was.
 
 The woman watched my hand.
 
@@ -412,7 +412,7 @@ Below us another call rose from the landing, shorter this time. The woman picked
 
 “And if someone comes asking, I will tell them the same.”
 
-We went down again. Sulad carried nothing. I had brought our small piece of silver out of my cloth and kept it closed in my fist.
+We went down again. Sulad carried nothing. I had brought my small piece of silver out of my cloth and kept it closed in my fist.
 
 At the landing the visiting boat was still being held away from the post. One man had changed places with another at the forward pole. The fisherman had spread part of his net over the high ground beside the baskets. Its weighted edge lay where I had imagined the cloth could be set.
 
@@ -792,29 +792,15 @@ A wind moved through the trees behind the house. The newly bound edge made no so
 
 The woman carried her child inside. We lay under the eaves with our bundles between us and the path. Sulad turned on his side to keep clear of the screen. I had to bend one knee to fit beneath the lowest part of the roof.
 
-“You told the fisherman we would move the buyer's baskets,” Sulad said.
+“That man on the trader's boat,” Sulad said in the dark. “The one who laughed. What did you think I was going to say to him?”
 
-“I took it back.”
+“That you wanted to come with me.”
 
-“After I asked what happened if I left.”
+“I did come.”
 
-“Yes.”
+Inside the house the woman emptied the little bowl. I rubbed a thumb across the sore place in my other palm.
 
-He waited. I could hear the little bowl being emptied inside the house.
-
-“You had already answered for me once,” he said.
-
-I had thought he would be angry about the silver. It would have been easier to say I had wasted it and be done.
-
-“I know.”
-
-“No. You know now. At the landing you didn't ask.”
-
-I rubbed a thumb across the sore place in my other palm.
-
-“I thought you would help.”
-
-“I did help.”
+“You thought I'd carry the baskets too,” he said.
 
 “You carried three.”
 
