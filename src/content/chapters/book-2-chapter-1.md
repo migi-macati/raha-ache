@@ -78,7 +78,7 @@ The carrier steadied himself. The basket came level again. He set it down on the
 
 The owner came across the platform. “Lift it.”
 
-The young man lifted one handle. The owner pulled the covering back himself. Beneath it were bowls nested with dry leaves, their rims separated by narrow twists of fiber. The first bowl looked whole. He took it out and set it beside the basket. The second had a pale line running from its rim toward the base.
+The young man lifted one handle. The owner lifted a corner of the covering and folded it back against the cord. Beneath it were bowls nested with dry leaves, their rims separated by narrow twists of fiber. The first bowl looked whole. He took it out and set it beside the basket. The second had a pale line running from its rim toward the base.
 
 He pressed his thumb against the line. A piece of the rim moved.
 
@@ -126,7 +126,7 @@ The older man gave a small nod.
 
 “Then he knows the cost of a careless hand.”
 
-I had heard that tone in Maynila. It was the voice men used when they wished to remind me who I was while asking me to agree with them. I was ashamed of how quickly I wanted to give him an answer he would like.
+Grandson. I liked hearing him say it in front of Daran.
 
 The owner set the cracked bowl on the platform. “The boy's payment can cover it.”
 
@@ -208,7 +208,7 @@ The owner opened his mouth. She went on before he could speak.
 
 The older man lifted his cord and drew the newest knot toward him. He had counted one basket brought to the platform. He had not counted a broken bowl.
 
-The owner looked at the cord, then at the cracked rim. I could see him deciding which of those two things would matter when he spoke of this morning elsewhere.
+The owner looked at the cord, then at the cracked rim. His thumb came off it. The piece held.
 
 “Ask the grandson,” he said.
 
@@ -312,15 +312,15 @@ The owner turned toward me again. He had done so often enough that I had begun t
 
 He opened his hands. “You can choose the words. The sound will be the same.”
 
-Daran, beside the cord keeper, gave a short cough. He was not ill. He was warning me that the owner had made a space for an answer.
+The owner had drawn me close enough to speak without raising his voice. I wanted to be that close when he named the man who knew Maynila.
 
-I thought of the men the owner said knew Maynila. If I pleased him, I might speak to one. I could ask about the river, the markets, the house my mother had been left to govern. I might hear something true. He had offered none of this, yet I was already measuring how much of my answer I could give away.
+“Hard enough to hear from where you stood,” I said.
 
-“I did not see the bowl before the basket came ashore,” I said.
+The young carrier took his hands from under his arms. “Hard enough for what?”
 
-“You saw how it was handled.”
+I had remembered the owner's head turning. I had quite forgotten how close the carrier was.
 
-“Part of it.”
+“For him to hear,” I said. “That's all.”
 
 The owner glanced at the older man. “Is this how Siripada's grandson speaks for your house?”
 
@@ -446,7 +446,7 @@ I looked toward the carrier. “He says you have not paid him.”
 
 “I know what he says.”
 
-The owner lowered his voice.
+He stepped down onto the first wet plank. I went down after him so the men above us needn't hear me ask.
 
 “There is a man who comes through here from the western waters. He has bought goods near Maynila. If he comes again, I can tell you where to find him.”
 
@@ -460,23 +460,15 @@ The owner lowered his voice.
 
 It was less than I had hoped for, and more than anyone had offered me since I arrived. I hated how grateful I felt.
 
-The owner glanced toward the platform. “I only need you to tell the old man what you heard.”
+The owner glanced toward the platform. “Tell the old man what you told me. Hard enough. Those were your words.”
 
-“I have.”
+Up on the platform the young man still stood in the shade, waiting for his silver. From this step I could see his bare feet.
 
-“You heard the basket hit.”
+“I'll tell him the rest of it too,” I said.
 
-“I heard it put down.”
+The owner put a hand on the post to pass me. “Then you can ask him for your man's name.”
 
-“Those are the same words to anyone who was not here.”
-
-“They are not the same to the carrier.”
-
-The owner watched me. The kindness left his face without any change in his voice.
-
-“Then perhaps the man from Maynila will have no reason to speak to you.”
-
-He went back to the boat. I stayed beside the steps until the woman called me to move the last empty basket. The owner had not promised to introduce me to anyone. He had only shown me how easily a hope could be taken back.
+He went back to the boat. I stood on the wet step a little longer in case he turned round. The woman called for the last empty basket.
 
 Behind me the carrier asked again for his payment. This time the man who had tied the basket stood beside him. The owner told them both to wait.
 
@@ -526,7 +518,7 @@ The owner shook his head. “You have already found a reason to keep one.”
 
 “We have found a broken bowl. I would rather find the others whole while the men who packed them can see.”
 
-The man with the scar, who had tied the covering, called from the boat. “I can bring it.”
+The man with the scar, who had tied the covering, called from the boat. “I can bring it.” The owner looked past him at the boy trying to bring the next boat in. He gave the packer a short nod.
 
 The young carrier turned toward him.
 
@@ -862,7 +854,7 @@ He looked at me as though I had asked whether he would work for the tide.
 
 “Then for now you have a place.”
 
-I had been thinking of my mother's message again. It had been spoken and witnessed, but it still waited in Siripada's house for a man who might carry it. The merchant had offered the possibility of a contact and taken it away when I would not give him the words he wanted. I had lost a hope. This man had lost the use of his hands for the better part of a morning, and might lose the wage he had already earned.
+Across the water a man was calling for hands. The carrier turned his head. I had been about to ask him how far my voice had carried down those steps.
 
 “Do you have someone waiting for the payment?” I asked.
 
@@ -1124,9 +1116,9 @@ The owner turned back to the woman. “Then why should I pay him before I know w
 
 “That has not been established.”
 
-“Must everything be established before a man is paid?”
+“If I pay him now, how do I get my silver back?”
 
-“Ask the man you owe.”
+“How does he get his morning back?” she asked.
 
 The owner looked at her for a long moment. She had not raised her voice. The boy with the wood returned through the passage and waited behind us. There was no space to pass until the owner stepped aside.
 
@@ -1224,8 +1216,6 @@ The carrier looked toward the other landing. A boat was being drawn in there. Me
 
 I could have asked the woman to speak for him. She already had. I could have offered to carry another load in his place. That would have made his refusal easier for the owner to ignore.
 
-The carrier made his own choice.
-
 “I will not carry your next basket,” he said. “You can find another man.”
 
 The owner put the silver away. He told the poleman to bring the boat close.
@@ -1252,7 +1242,7 @@ The young carrier watched it move away.
 
 “If there is work.”
 
-He turned toward the other landing. I nearly asked his name. We had spent the morning speaking about his hands, his wages, and what he might have done to a bowl. I had never thought to ask what he was called.
+He turned toward the other landing. His strap had left a red track across his shoulder. I had seen it up close. I still didn't know what to call after him.
 
 “Wait,” I said.
 
@@ -1490,9 +1480,9 @@ I waited until he came for water.
 
 “Most of it.”
 
-“I heard there was trouble with bowls.”
+“Was all that about one bowl?”
 
-“There was.”
+“One.”
 
 “Did you break one?”
 
@@ -1540,7 +1530,7 @@ I looked at him. He had not raised his voice.
 
 “I know what you said.”
 
-The man with the plank called. Sulad took the jar back to the boy and went to work. He had told me where he would be. He had not promised to wait there for me.
+The man with the plank called. Sulad wiped his mouth with the back of his wrist and went to work. He had told me where he would be. He had not promised to wait there for me.
 
 The woman found me at the passage when the shadows had begun to reach the lower steps.
 
