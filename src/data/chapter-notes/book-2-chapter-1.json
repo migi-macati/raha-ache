@@ -2,10 +2,16 @@
   "chapterId": "book-2-chapter-1",
   "notes": [
     {
-      "title": "Imported bowls and what their presence proves",
+      "title": "Ceramics at Brunei and Manila",
       "kind": "reconstruction",
-      "body": "The National Museum of the Philippines documents Chinese, Vietnamese and Thai imported ceramics from Philippine archaeological contexts, including Santa Ana, Manila. These finds establish long-running circulation of such wares, but their sites and dates cannot identify the origin, age or ownership of the bowls at this fictional Brunei landing. No excavated object documents the cracked bowl, basket count or disputed delivery described here.",
-      "sourceId": "nmp-tradeware-philippines"
+      "body": "Excavations at Kota Batu and two other Brunei sites recovered imported ceramics alongside earthenware. The National Museum of the Philippines also records imported wares at Santa Ana in Manila. These finds place ceramics in the trading world Ache enters. The novel supplies this basket, its packing leaves and the cracked bowl. Its place of manufacture is unknown.",
+      "sourceId": "nmp-tradeware-philippines",
+      "links": [
+        {
+          "label": "University of Southampton thesis on ceramics from three Brunei sites",
+          "url": "https://eprints.soton.ac.uk/463106/1/512846.pdf"
+        }
+      ]
     },
     {
       "title": "Luzon–Borneo trade across several ports",
@@ -22,7 +28,7 @@
     {
       "title": "The cracked bowl and the withheld wage",
       "kind": "fiction",
-      "body": "Daran, Idris, the woman receiving loads, the bowl owner, the cord-and-knot tally, the withheld carrier payment and the merchant's conditional western contact are fictional. Ache's mother's message has been spoken before witnesses but has not been entrusted to a carrier or delivered to Maynila. Sulad's separately negotiated work and unpaid or contested sums remain distinct; no historical source records these transactions."
+      "body": "Daran, Idris, the woman receiving loads, the bowl owner, the cord-and-knot tally, the withheld carrier payment and the merchant's conditional western contact are fictional. Ache's mother's message has been spoken before witnesses but has not been entrusted to a carrier or delivered to Maynila. The owner still owes Idris for the first basket. Idris earns his later payments for other work."
     }
   ]
 }

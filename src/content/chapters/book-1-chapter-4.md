@@ -120,7 +120,7 @@ I turned to the Tondo clerk.
 
 “Your board. Does it show her crew?”
 
-“It shows the men who went aboard yesterday.”
+“I counted them myself. One stroke for each.”
 
 “Does it show what they agreed to do today?”
 
@@ -266,7 +266,7 @@ He lowered his eyes, but not before I saw his anger.
 
 The Tondo clerk spoke without being invited.
 
-“It proves who boarded the boat. It does not prove who owes another voyage.”
+“I was here when the men boarded. Wherever they made their bargain, it wasn’t here beside me.”
 
 My mother nodded.
 
@@ -294,15 +294,11 @@ No one had ordered him across the river. He had chosen where he expected to find
 
 "Then they will bring their own terms."
 
-"They already do. If I send their crews away, the cargo may follow them. Which of our boats will take tomorrow's baskets? Whose food will keep the rowers here while they wait?"
+She watched the merchant go. I looked toward the fishing stakes Sulad had carried away.
 
-I looked toward the fishing stakes Sulad had carried away. "We can find men."
+"We can find men."
 
-"Find them first. Find what they will eat. I cannot promise a boat with someone else's arms."
-
-"You would leave this shore in their hands?"
-
-"I would keep a shore where boats still come."
+She held out her hand for the board. I gave it to her, thinking she meant to send me to find a crew.
 
 She beckoned to our steward. "Go to Tondo's landing tomorrow. Ask what it would take to keep those crews working from our shore. Bring me their terms before you agree to anything."
 
@@ -352,11 +348,9 @@ When I returned, my mother was still with the clerks. She saw the mud on my hand
 
 * * *
 
-By late afternoon the two clerks had agreed how to record the disputed crew. Their marks would say who had traveled. If anyone claimed more service, the people concerned would have to be heard.
+By late afternoon the two clerks had agreed how to record the disputed crew. Their marks would say how many had traveled. If anyone claimed more service, the people concerned would have to be heard.
 
-The seven boats from the day before had not paid twice. The boats arriving now would not pay twice either.
-
-The arrangement still worked.
+Yesterday I had asked about seven boats and been told none had paid twice. If I were the next man in with timber, I would want both clerks here.
 
 Across the landing, Sima's baskets waited beneath a covering. She was speaking to another boat owner. When I approached, she stopped speaking.
 

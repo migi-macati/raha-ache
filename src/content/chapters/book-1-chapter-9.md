@@ -214,7 +214,7 @@ She called a crewman to test it. He leaned his weight against the jar, then pull
 
 “Leave it for loading,” he said.
 
-The woman nodded, but she did not offer me the sick man's place. I could still see him on the path, his feet scraping between the two men who carried him.
+The woman nodded. I looked up the path again. The house door was shut.
 
 A man came down from the houses with two baskets on a carrying pole. He named a trader the leader knew and said there was payment for another load.
 
@@ -476,7 +476,7 @@ She looked from one of us to the other, then returned to her tally. A man farthe
 
 The boat that had brought us was preparing to leave. The woman who commanded it stood by the bow while her crewman bound the sound end of the old rope. She had found a use for what remained after the worn part was cut away.
 
-I sat beside our jar to wait for the master. The food was gone, and I had no place on the larger vessel. I knew one thing I could do aboard a boat, and one mistake its crew would hear about if they asked.
+I sat beside our jar to wait for the master.
 
 The wide bundle came back from the path as two parcels.
 
@@ -490,7 +490,7 @@ The carrier set them beside the tally keeper. A strip of red cloth showed beneat
 
 “The hands that receive it will be different.” She made a second mark.
 
-Sulad sat beside our jar. The woman who commanded that boat was preparing to leave, and I had watched her crew put away the sound remainder of their old rope. I did not know whether she would tell this tally keeper how I had caught her new one beneath a rack.
+The jar boat pushed off. I was glad to see her go before the master came. I rubbed the cord burn on my palm.
 
 A narrow boat grounded near us. A man stepped out without helping to unload it. A pale mark ran from his ear to his jaw.
 
@@ -520,7 +520,9 @@ The tally keeper glanced up. “He knew the bundle was too wide before the carri
 
 The master looked at me again. “What else have you done?”
 
-I could have named the jars delivered without damage. I could have left out the time lost at the bow.
+“I carried jars. Every one of them got there whole.”
+
+He turned to Sulad. That was all it took. I could have had him believe I'd done a fine morning's work.
 
 “I put a rope where it caught beneath a rack,” I said. “The crew had to lift two jars to free it.”
 
@@ -532,7 +534,7 @@ I could have named the jars delivered without damage. I could have left out the 
 
 “I would ask where they wanted it.”
 
-He did not say whether that was enough. He turned to Sulad.
+He looked past me to Sulad again.
 
 “Do you work for him?”
 
@@ -556,7 +558,7 @@ A woman came down the path with nothing in her hands. She knelt beside the divid
 
 The woman felt the fold, then closed it.
 
-“I am Daya,” she told the master. “I paid to have this delivered dry. I will not pay for two deliveries because someone has made two parcels.”
+“I am Daya,” she said when the master came back. “I paid to have this delivered dry. I will not pay for two deliveries because someone has made two parcels.”
 
 “One owner's lot,” he said. “Two parcels to count.”
 
@@ -728,19 +730,23 @@ The master settled his account only after the receiver accepted the goods. Sulad
 
 “There is room if you come back,” the master told us. “No work on the return. You carry your own jar.”
 
-I looked at the boat. I knew its men now. I knew the landing it would return to, the buyer with his jars, and the woman who had told the truth about my mistake with a rope. Going back would cost us a day and take us no closer to anyone who could answer for the water toward Brunei.
+I looked at the boat. I knew its men now. I knew the landing it would return to. I could sit all the way there without having to ask a single stranger for work. Going back would cost us a day and take us no closer to anyone who could answer for the water toward Brunei.
 
-Sulad folded the leaf around the last of his meal.
+Sulad folded the leaf around the last of his meal. “If I were alone, I would go.”
 
-“If I were alone, I would go,” he said.
+I picked up the jar for him. He was the one who had filled it. Beyond his shoulder the master stood waiting with one foot on the platform.
 
-“Then why stay?”
+“Are you coming?” the master called.
 
-He looked toward the men pushing the boat off. “Because I have not decided to leave you.”
+Sulad shook his head. The master stepped aboard.
 
-It was less than I wanted him to say.
+“Then why stay?” I asked.
 
-The receiver knew of a carrier who sometimes brought wax and dried fish to an anchorage farther along the coast. He did not know whether the goods would arrive, or whether their owner would take us. The next boat was already easing away from the platform. I could have called after it. Instead I asked for somewhere dry to wait.
+“Because I have not decided to leave you.”
+
+I was still holding the jar out to him. I set it down.
+
+The receiver knew of a carrier who sometimes brought wax and dried fish to an anchorage farther along the coast. He did not know whether the goods would arrive, or whether their owner would take us. The master’s boat was already easing away from the platform. I could have called after it. Instead I asked for somewhere dry to wait.
 
 “Beneath the boards,” the receiver said. “Keep away from the goods. Leave when the carriers begin.”
 
