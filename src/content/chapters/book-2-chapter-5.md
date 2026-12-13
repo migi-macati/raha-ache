@@ -482,7 +482,11 @@ The boat had been away from Burné long enough for my rice to taste of the sack.
 
 "Of the goods. If we begin counting thirst, you can have my share."
 
-He gave the wood back. I thought he was mocking me. Later, when a jar shifted and nearly crushed his foot, he made me hold it steady while he found another place for it. I did not ask how many jars there were after that.
+He gave the wood back. At supper I opened my parcel and the loose rice ran to one end. Tarin put his hand across the middle before I could scoop any out.
+
+"Which half are you eating on the way back?"
+
+I pushed his hand a little farther along and tied the cloth where his thumb had been. He let me have the bigger half for the outward journey and said nothing about who ought to write it down.
 
 We passed low land and then water in which I could not tell where one channel ended and another began. At night Yusuf named places I could not see. He had been this way before, he said, but he asked Samad where we would make our next stop, and Samad asked a man who had come aboard before we left the last shore. The man pointed with his chin, then took the steering place while Samad watched.
 
@@ -550,7 +554,7 @@ The first baskets went ashore under Saliha's eye. She named the carriers and tol
 
 "Karim does not carry baskets," she answered. "If he promised you my hands, ask him to lend you his."
 
-She was not angry. She had work to finish, and she was telling him what it would cost to interrupt it.
+Behind her one of the roof men stood with the thatch on his shoulder, waiting for her answer.
 
 I followed the third basket onto the planks with the list tucked beneath my arm. The wood shifted under my weight. I looked down and found that the gap between two boards showed the water running below. A carrier behind me waited without speaking. I stepped aside, and he passed with twice the load.
 
@@ -998,7 +1002,7 @@ She gave him the bowl. "I am here now."
 
 No one laughed. She sent both watchers outside while she inspected the mat and the knots. I had made six marks the evening before. They told me nothing about who had touched the sixth roll.
 
-The men who had been repairing Saliha's roof were already at work. They had put the thatch over the frame before dark, but a corner remained open. The older woman looked up at it each time the wind moved. She said we could have her dry room for one more day if we paid again. After that she wanted her space back.
+The roof men were carrying the thatch out again. One corner of the frame still showed sky. The older woman looked up at it each time the wind moved. She said we could have her dry room for one more day if we paid again. After that she wanted her space back.
 
 Yusuf was not at the house. He had gone to look for Karim.
 
@@ -1186,21 +1190,19 @@ Yusuf said he had paid for carrying, storage, watchers, and his crew's delay. He
 
 The roof worker who had spoken to me earlier stood beside the unfinished corner. He was waiting for an answer about the rice he owed elsewhere. No one offered one.
 
-I took the remainder of my food from the boat. Tarin made me count it in front of him, because some had been set aside for the return passage. I told him I would leave it with the workers and stay to help finish the roof.
+I went aboard for what was left of my rice. Tarin was sitting beside it, eating. I pulled at the knot I had tied under his thumb. It was still tight.
 
-"You will have nothing to eat when we sail," he said.
+"That's for the way back," he said.
 
 "I know."
 
-"Then do not come aboard and ask for ours."
+He shifted his knee to let me past. From where I stood I could have put the parcel back in its place without taking a step. I climbed down with it. At the foot of the roof ladder the man was picking grains of rice out of the folds of his pouch. I undid the knot for him.
 
-"I won't."
+He poured it in with his own. "That much I can give back today," he said. "Who's going to hold the edge for me while I go?"
 
-Samad heard us. He said he would not carry a passenger who could not feed himself, and he would not keep his boat waiting for my generosity.
+"I will."
 
-"I understand," I said.
-
-I had imagined the sacrifice before I made it. In my imagination the workers had been grateful. The man at the roof took the food, counted it, and told me it did not replace the day he had lost. He would take my labor too, if I could follow instructions.
+I had pictured him thanking me. He took me by the wrist and set my hand where he needed it. He waited for the other man to get up beside me before he went.
 
 Jalal came to stand beside me.
 
@@ -1214,9 +1216,9 @@ Jalal came to stand beside me.
 
 He looked at the roof. "My aunt will not thank either of us for promising her other people's time."
 
-He went to help the men bind the open corner. I followed.
+He climbed up beside me and began to bind the edge I was holding.
 
-By afternoon five rolls had crossed the planks under the eyes of people who did not agree on their ownership. The sixth stayed behind. Rafiq had received a part of his uncle's unpaid share. Saliha had a witness to the promise made to her brother, but no replacement for the missing two rolls. Karim had five rolls and a public account he disliked. Yusuf had less cloth to sell and another day of costs.
+By afternoon five rolls had crossed the planks under the eyes of people who did not agree on their ownership. The sixth stayed behind. Rafiq had received a part of his uncle's unpaid share. Saliha had made Karim hear her brother's claim in front of the carriers. She had no replacement cloth. Karim had sent his men ahead with the five. Yusuf stayed to see where the sixth was put.
 
 I had given away the food that would have taken me home. I had thought it would feel like settling something. My fingers were cut by the binding fiber, and the man on the roof kept telling me I had tied it too loose.
 
@@ -1236,7 +1238,7 @@ He went on without waiting for an answer. Jalal watched him go.
 
 "For making him say in front of his people that he could not settle it alone."
 
-The worker beside me pulled at the binding I had made. It came loose in his hand.
+The roof man had come back with his pouch hanging flat. He pulled at the binding I had made. It came loose in his hand.
 
 "Again," he said.
 
@@ -1286,7 +1288,7 @@ Samad waited while they settled the difference. He had already told Tarin to mak
 
 "You worked on the outward passage. You still ate."
 
-I had no answer. I had thought he might let me return because I had been useful to Yusuf. He did not say I had been useless. He said the food had been counted before we left Burné, and that he would not take it from his men to correct my decision.
+Over Samad's shoulder I could see the board where Tarin and I used to sit to eat. There was room for me yet. It took me a moment to stop looking at it.
 
 Yusuf stood beside us, listening. I asked whether he would pay for my place.
 
@@ -1364,7 +1366,7 @@ Yusuf came down after us. He told Samad that he expected the boat to return with
 
 I watched the exchange without offering a shorter passage.
 
-When the boat moved away, Yusuf was aboard and I was on shore. The men at the mast and steering place looked toward the water, not toward me. Tarin raised a hand once, then returned to his work. I had come east to learn what I could do without Jamil's order. I had learned that I could lose my passage without anyone taking it from me.
+When the boat moved away, Yusuf was aboard and I was on shore. The men at the mast and steering place looked toward the water, not toward me. Tarin raised a hand once. By the time I raised mine he was bending to his work again. I stood there a little longer in case he looked back.
 
 Jalal found me carrying the empty baskets back to Saliha's house.
 
@@ -1446,7 +1448,7 @@ The older woman had found another leak. She stood beneath it with her hand raise
 
 I did. The edge was wet and heavy. From the roof I could see the river beyond the planks, Samad's boat already a small shape against the farther shore. I could also see the raised room where the sixth roll lay beneath two watchers' eyes.
 
-Saliha came with a new piece of fiber. She asked for my account board, the one that would remain here. I handed it down. She checked the marks for the carrier's payment, then asked where I had recorded the labor still owed on the roof.
+Saliha came with a new piece of fiber and the board I had left with her. She checked the marks for the carrier's payment, then asked where I had recorded the labor still owed on the roof.
 
 "I have not," I said.
 
