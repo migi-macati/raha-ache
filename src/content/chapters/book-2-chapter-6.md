@@ -90,7 +90,7 @@ The boy pointed at me. "He asked."
 
 "That is not an answer."
 
-I climbed out again. Jalal had come to stand beside her.
+I gave him back his bowl and climbed out. Jalal had come to stand beside her.
 
 "He worked on my aunt's roof," he said.
 
@@ -152,7 +152,9 @@ I had carried it so that the damage was hidden.
 
 I turned it. The split was longer than I had thought, a narrow black opening that followed the grain. I remembered the line that had cut into Ruma's boat when I was learning to steer. I had been proud to know how a loaded vessel answered the current. This plank had answered a stone, and a man with a scraper had found the damage afterward.
 
-By midday the sun had drawn steam from the wet boards. The workers took turns under the hull. I carried wood, fetched water for washing the mud away, and held a length of timber while they shifted the boat's weight. Once I moved before the man at the stern told me to. The timber slipped from its place, and the boat came down hard enough to send everyone back.
+By midday the sun had drawn steam from the wet boards. The workers took turns under the hull. I carried wood, fetched water for washing the mud away, and held a length of timber while they shifted the boat's weight. The man at the stern put up one hand. I knew the lift now. I heaved before he could call.
+
+The timber kicked loose. Down came the boat. For a moment all I could see of the man beneath it was the sole of one foot.
 
 No one was hurt. The man under the hull crawled out on his elbows, his face gray with mud.
 
@@ -218,15 +220,7 @@ I wanted to say that I would repay her before she sailed. I had already learned 
 
 "If you come, you work under the man who knows where the supports go."
 
-I nodded.
-
-"And if he tells you to stop, you stop."
-
-"I will."
-
-She looked at the boy. "Tell him what happened when he moved early."
-
-The boy had seen it. He described the timber falling, the man crawling out, the edge of the support breaking. He did not mention my title or the people I knew in Burné. I had not told him either.
+I nodded. The boy was squatting beside the man who had crawled out. He had filled his bowl with clean water. The man washed the mud from his eyes.
 
 That evening I went back to the roof. The older woman had saved me a bowl of water, but no food. She said the workers had finished the corner while I was at the landing.
 
@@ -240,7 +234,9 @@ She asked whether I had earned passage. I told her I had earned a debt for a pie
 
 She handed me a coil of fiber and told me to wind it tightly for the morning. I sat beside the doorway and wound it until the last light had gone. My hands hurt. I could smell rice cooking in the house next to hers.
 
-On the second day Mara let me work on the boat's load instead of its hull. On the third she let me help pass baskets aboard, though the boy still chose where they went. I learned to wait for the man's call before lifting the timber, and to ask before moving anything that belonged to another person. My shoulders were sore in places that had not hurt since the first crossing out of Maynila.
+On the second day Mara put me to work on the baskets ashore. On the third they needed my shoulder under the timber again. The man at the stern raised his hand. I waited. He scratched the side of his nose.
+
+When the boat was afloat the boy let me pass the baskets aboard. He still chose where they went.
 
 When Mara paid the workers, she counted my portion separately. The price of the broken support came out first. The rest was enough for a small parcel of rice and dried fish. I asked how much more I would need for a passage to Burné.
 
@@ -266,7 +262,7 @@ She asked the boy to count it. He did, then looked at Mara.
 
 "Will you give the food away before we reach it?"
 
-I thought of the roof worker who had taken my last parcel. I could still see him pulling my knot loose with one hand.
+I ran my thumb along the parcel. On Samad's boat Tarin would have put his hand across it by now.
 
 "I might," I said. "If I choose to, you may put me ashore."
 
@@ -304,7 +300,7 @@ I was going back by one shore at a time.
 
 The first landing was not Burné.
 
-Mara told me so before we left, but I had been watching the repaired plank and had heard only the part of her answer that allowed me aboard. At the landing she called for the owner of the goods, and the boy began carrying baskets ashore. I waited for her to tell me which to lift.
+At the landing she called for the owner of the goods, and the boy began carrying baskets ashore. I waited for her to tell me which to lift.
 
 "Your food is counted to here," she said.
 
@@ -328,7 +324,7 @@ The boy came back for another load. He looked at my parcel, still tied where he 
 
 I took it. The boy did not help me carry it. He had a basket to move.
 
-Mara stayed long enough to speak with a boatman who sometimes carried goods toward Burné. He was leaving after his cargo arrived from inland. She told him what work I had done, including the support I had broken. He listened and asked whether I could keep a list of passengers who paid for their own food.
+Mara stayed long enough to speak with a boatman who sometimes carried goods toward Burné. He was leaving after his cargo arrived from inland. She told him what work I had done, including the support I had broken. He kept his eyes on Mara. "Can he keep a list of the passengers who bring their own food?"
 
 "Yes," I said.
 
@@ -538,9 +534,9 @@ I wanted to ask whether Laoe was the place men had been speaking of in the marke
 
 "Yes," I said.
 
-Jamil went toward the upper houses with Hasan. Safi stayed to help the boatmen settle the last jars. He lifted one by its handles, waited for the man in the boat to call, and passed it down.
+Jamil went toward the upper houses with Hasan. Safi stayed to help the boatmen settle the last jars. He tipped a full jar toward me and slipped his hand through one handle.
 
-I took the other handle. The jar was heavier than I expected. Safi adjusted his grip without looking at me. We lowered it together, and neither of us spoke until the man below had it safe.
+I took the other. The jar was heavier than I expected. Safi adjusted his grip without looking at me. The man below called. We lowered it together. Neither of us spoke until he had it safe.
 
 Then Safi said, "You still put your weight on the wrong side."
 
