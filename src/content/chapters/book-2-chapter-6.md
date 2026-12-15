@@ -604,7 +604,9 @@ He named a boat owner who was waiting outside.
 
 "Then let him speak."
 
-Awan looked toward the door. His receiver had already been summoned, but he was at the landing, arguing with a man who wanted payment for keeping his boat in the shade. An attendant went to fetch him.
+Awan looked toward the door. "He was here when I came in."
+
+The ruler waited. Awan went to the door himself and sent an attendant down to the landing.
 
 Dima set the timber down again.
 
@@ -634,7 +636,7 @@ Awan stepped forward.
 
 "The men of Laoe send their gifts to the king of Java Major. They have chosen their master. Why should our merchants risk their lives carrying goods to people who laugh at Burné's ruler?"
 
-Dima's fingers tightened on the split wood.
+Dima put his foot against the timber where he had set it down.
 
 "Which people?"
 
@@ -856,9 +858,11 @@ Awan looked at me, perhaps hoping I would offer him a faster arrangement. I was 
 
 Dima had agreed to travel with us as far as the outer approach. He said he would tell us which landing his mother's household used and where strangers were likely to be challenged. He had refused to lead armed men directly to her door.
 
-The court had accepted his condition. Awan had called it proof that he was hiding something.
+Before he boarded he put the broken post into Hasan's hands. Hasan turned to give it to an attendant. Dima kept hold of his end.
 
-Dima carried no timber now. He had left the broken post in the audience house. His hands were empty except for a small bag of food. I wondered whether he had brought enough to return if Ruma put us ashore.
+"When you get that boatman here," he said, "ask him how this broke."
+
+Hasan tucked his end under his arm. Dima let go.
 
 At the last moment Nasir's sister appeared between two men carrying water. She had heard that I was leaving with Jamil. I set down my bundle.
 
@@ -884,7 +888,7 @@ I had no answer that would make her look less tired.
 
 "Ask before you leave," she said. "It is harder afterward."
 
-She went back up the landing. I stood holding the bindings until Tahir called for them.
+She went back up the landing. Tahir called for the bindings. I asked him to take one end, and while we carried them I asked who was coming with him. He named his men in the order they sat. I could put a face to all but the last. Tahir turned and pointed with his chin. The man behind us grinned. He had heard me ask.
 
 We traveled by stages. At each stop the boat owners checked what they had used and what they still carried. I had been assigned to help keep Ruma's stores with the other supply vessel, whose owner was a broad-shouldered man called Banu. He had accepted Jamil's guards aboard but would not let them sit on his covered jars.
 
@@ -976,7 +980,11 @@ It was a small authority. It was also the first time since Hamzah's boat had van
 
 Dima pointed out a low place on the shore where the water had worn a pale line across the rocks. He said his mother's household used it as a mark when coming from the outer sea. Beyond it the shore curved out of sight.
 
-The smaller boats went forward. Safi rode in the first with two men who had been told to keep their weapons covered unless they needed them. Jamil stayed in the second. Dima sat beside the bowman, watching the water rather than the shore.
+Once he had shown us the mark, Dima sat down. Safi chose the approach himself. I heard him offer to put Dima aboard with us before he went in.
+
+"There's somebody I want to see," Dima said.
+
+He kept his place beside Safi's bowman. The two guards behind him kept their weapons covered. Jamil followed in the second boat.
 
 I could see people moving above the landing when the boats came near. A man stood with a long pole. Two others were carrying baskets away from the water. A woman drew a child behind a house. No one raised a greeting that I could understand from where I stood.
 
@@ -1092,9 +1100,9 @@ Dima was still in the bow, holding the gunwale. He had not moved when the stones
 
 The wounded guard had a swelling shoulder and a cut along his arm. His companions bound it with cloth. He was angry enough to insist he could still fight. Jamil told him to sit.
 
-We reached the outer water before the tide left the shallows bare. Ruma took the rope back. Banu counted his crew and found them all. The embassy had brought away no cloth, no prisoner, and no answer from the men who held the landing. It had also left behind the bundle that someone had tried to put at the water's edge.
+We reached the outer water before the tide left the shallows bare. I took Banu his rope. He was still looking past me, counting the heads in the boats as they came out. The embassy had brought away no cloth, no prisoner, and no answer from the men who held the landing. It had also left behind the bundle that someone had tried to put at the water's edge.
 
-Dima asked to be set ashore at a place beyond the disputed landing. Jamil refused to leave him among men who had just thrown spears at the embassy. Dima said that bringing him back to Burné would make his mother's household look as though it had guided the attack.
+Dima asked to be set ashore at a place beyond the disputed landing. Jamil would not take the boats back along that shore. Dima said that bringing him back to Burné would make his mother's household look as though it had guided the attack.
 
 "I did not guide you to the houses," he said.
 
@@ -1102,7 +1110,7 @@ Dima asked to be set ashore at a place beyond the disputed landing. Jamil refuse
 
 "Will the men at Laoe know?"
 
-Jamil had no answer. He promised only to take Dima to a shore where he could find passage without returning with the armed boats. Dima accepted that because he had no boat of his own.
+Jamil had no answer. He promised only to take Dima to a shore where he could find passage without returning with the armed boats. Dima went to sit by his bag.
 
 I watched him leave us at the next landing. He took his bag of food and no payment. Before he went he told me that the woman I had seen on the path had two children. I asked whether he wanted me to carry a message to her.
 
@@ -1116,9 +1124,11 @@ He looked at the weapons behind me.
 
 He stepped ashore.
 
-We returned to Burné with the wounded man and the rope. The guard leader said the people of Laoe had attacked an embassy. Safi said that someone had thrown stones after armed boats came close to a landing whose people had been arguing over dues. Jamil said both things had happened. The ruler listened to all three.
+We returned to Burné with the wounded guard. The guard leader said the people of Laoe had attacked an embassy. Safi said that someone had thrown stones after armed boats came close to a landing whose people had been arguing over dues. Jamil said both things had happened. The ruler listened to all three.
 
-Awan demanded that the goods be recovered by force. His receiver said the boatman who had seen the bundles carried away had still not been heard. Hasan found the boatman and brought him before the court. He said he had seen the bundles taken up the bank but had not seen them opened. He could not name the men.
+Awan demanded that the goods be recovered by force. His receiver said the boatman who had seen the bundles carried away had still not been heard. Hasan found the boatman and brought him before the court. He said he had seen the bundles taken up the bank but had not seen them opened. He could not name the men. Hasan put the broken post across his knees and asked Dima's question. The boatman turned it over and handed it back.
+
+"I kept my eyes on the boat," he said. That was as much as he would say, even with Awan standing over him.
 
 The ruler asked whether the men who had thrown spears were those who had held the goods.
 
@@ -1138,13 +1148,13 @@ I was in the lower store when he told me. I had been sorting the jars that could
 
 "I brought the rope to Safi."
 
-"The younger crewman brought the boat. Ruma gave you the rope. Safi told you where to throw it."
+"The younger crewman brought the boat. Whose rope was it?"
 
-"I know."
+"Banu's."
 
-"Then say what you did."
+"Did he catch it?"
 
-"I waited until Safi could catch it. I held the line when we pulled."
+"The second time. I called his name first."
 
 Jamil nodded.
 
@@ -1268,7 +1278,7 @@ I had no answer. I took off the cloth from my shoulder and laid it beneath the c
 
 At the water, Ruma saw us. She told Tahir to make room. The woman refused to board until Ruma said she could stay beside the child. Ruma said she could, but that the boat would leave if the fighting came down to the landing. The woman climbed aboard.
 
-I went back for the jar. It was gone. A guard had carried it toward Safi. I did not know whether he had heard my order or had simply needed water.
+The jar was gone when I got back. I could still see the round of its base in the mud.
 
 By the time the armed resistance broke, the first landing was full of men carrying goods. Some brought the detained boatmen. One was limping. Another had a bandage around his head. A third name was still missing. The men who had held them had fled or been taken; I could not tell which without asking.
 
@@ -1298,7 +1308,7 @@ We had won the landing. I had not yet found the names of everyone we had lost.
 
 The first list of the dead had six names.
 
-The second had nine. The third had eight, because a man who had been counted among the dead had been found beneath a house with his leg broken. Another name had been written twice. Hasan would have made us start again.
+The second had nine. While I was making the third, a man on the second list called for water from under a house. His leg was broken. I had already put his name on the third.
 
 I sat on an overturned basket with a board across my knees, asking the men who brought the wounded which boat had carried them. A guard gave me the name of a man he had seen fall in the water. Another said he had helped the same man ashore. I sent them to find him before I marked him dead.
 
@@ -1416,7 +1426,7 @@ I remembered the bracelet on another man's wrist. I had seen it and said nothing
 
 I told him the goods had to be brought for judgment. He laughed at me, then saw Safi coming and took the bracelet off. He put it in my hand as though it were a dead insect.
 
-I wanted to throw it at him. Instead I carried it to the pile. The woman who had lost her fish was standing there, watching the goods being sorted. She saw the bracelet.
+I wanted to throw it at him. Instead I carried it to the pile. The woman who had kept the fish store was standing there. She took my wrist and turned it until she could see what I had in my hand.
 
 "That was my sister's," she said.
 
@@ -1426,7 +1436,7 @@ I wanted to throw it at him. Instead I carried it to the pile. The woman who had
 
 I gave her the bracelet. She closed her fingers around it and asked who had worn it. I told her the guard's name. She repeated it until she had it right.
 
-I knew she might go to Jamil. She might go to the guard's household in Burné. She might do neither. I had given her a name. It was less than what she had lost.
+She went over to the other witnesses with her fist shut. I could hear her teaching them the name.
 
 When the goods had been divided into those claimed, those disputed, and those without known owners, the pile of unknown goods was still large. Some men complained that we were keeping their rewards from them. Others said they had already taken what they were owed. No one could say how much had left the landing before the count began.
 
@@ -1460,7 +1470,7 @@ I had asked myself that question all night. I did not answer him.
 
 We loaded the wounded first. The men who had been held at Laoe were given places beside their own boat owners when those owners could be found. One of them refused to sail until he knew whether his brother was among the dead. We waited while Safi sent men to look. They found no body and no witness. The man finally boarded with his brother's name still unaccounted for.
 
-I thought of Nasir's sister in Burné. I had promised to ask for names before leaving. I had not found every name.
+I knew the names Tahir had given me on the way down to the boat. I could find each of those men. The man we had waited for sat beside me and told me his brother's name. I had to ask him to say it again over the sound of the loading.
 
 Ruma inspected her load and told me she would take no more jars. Banu wanted one more bundle of goods aboard his vessel. Tahir showed him how low it sat. Banu moved the bundle to a smaller boat and paid its owner to carry it.
 
@@ -1486,7 +1496,9 @@ Jamil described the first failed embassy, the later seizure of a boat, the appro
 
 "Was it?"
 
-"Yes. I saw it taken."
+"It was gone when I went back."
+
+He waited. I wanted him to ask about the boy. I could still feel the cloth dragging on my fingers where his mother had let me take some of his weight.
 
 "Would you do the same if your men were dying for lack of water?"
 
@@ -1528,11 +1540,7 @@ Safi nodded once. "Then remember who carried you here."
 
 He went down to the boats.
 
-That evening I stood above the water with the new orders folded beneath my arm. The vessels below had owners, crews, and journeys they would not surrender to me. I knew more about how to ask them than I had known when I first came to Burné. I knew how much could be lost after a good decision, and how quickly a man could call a bad one necessary.
-
-I also knew that I had helped take Laoe. Its burned houses would not disappear because I had carried one child away from them.
-
-The next boats would go toward the routes that led home. I had begun to imagine how I would be received in Maynila. The thought came easily. I let it stay longer than I should have.
+That evening I stood above the water with the new orders beneath my arm. The next boats would go toward the routes that led home. I tried to picture my mother on the bank at Maynila when I came in. Somehow, in the middle of it, I had Awan bowing again.
 
 On the landing below, a boatman called to his crew to move a jar before the tide turned. I heard the call and thought I knew what he would do next. For a moment I was certain I could tell him.
 
