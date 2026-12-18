@@ -92,7 +92,9 @@ There were marks on both faces. She held the board where I could see them.
 
 "These are the people who have taken my questions," she said. "Here is the boy. Here is his mother, who can say when he left. Here is the trap keeper's cousin, who says the man was upriver. Here is the price of a second journey. I have paid the first."
 
-The boy watched my face. He had heard his own work counted and was waiting to see whether I would call it useful.
+The boy looked under the leaf. "My mother said to ask about the fish."
+
+"Before you go home," she told him. He tucked the leaf back under the board.
 
 "You have done more than I knew," I said.
 
@@ -124,7 +126,7 @@ The boy picked up the empty basket. She sent him to a woman two stalls away to c
 
 She lifted the remaining fish into a shallow tray. I offered to carry it. She told me to take the water jar instead. The jar was heavy, and its handle had been repaired with cord. I followed her along the landing while she carried the fish herself.
 
-At the lower steps men had laid three boards beneath the eaves. One recorded boats expected in the harbor. One held the names of people who had come back. The third was smaller, with a column of names and short spaces after them. Tahir stood over it with his injured nephew. The nephew's wrapped hand was tucked against his chest; with the other he held a cord tied to a post.
+At the lower steps men had laid three boards beneath the eaves. One recorded boats expected in the harbor. One held the names of people who had come back. The third was smaller, with a column of names and short spaces after them. Tahir stood over it. His nephew braced the board against the post with his good hand. The other was bound up against his chest.
 
 Tahir looked up at me and then at Nasir's sister.
 
@@ -160,7 +162,7 @@ Tahir looked at his nephew. The young man had been holding the board steady with
 
 I set down the jar. The sister had not asked me to speak. I stood beside her while the two men argued over the order in which the names should be read.
 
-The clerk had written the name of the woman in blue from the foreign ship among those who had been seen aboard it. He had also written the younger woman's injury, because I had described it. Beside the older woman from the junk he had left a space.
+When the clerk came to the two women who were still aboard when I left, he read the landing first, then both their names. He got the younger one's right without looking at me. Beside the older woman from the junk he had left a space.
 
 "She was being taken toward the junk," I told him. "I did not see her reach shore."
 
@@ -180,7 +182,7 @@ Nasir's sister listened while he read the other names. When he reached a man fro
 
 "Write which one you have heard."
 
-The clerk turned the board over and made room for the names of the two witnesses. I watched him do it. I had spent the last days asking men to distinguish what they saw from what they heard. She had been making the same demand without anyone giving her a place at the board.
+The clerk turned the board over and made room for the names of the two witnesses. The sister drew her tray of fish in against her hip to let the next man past. She kept her place until the clerk read back the words.
 
 A rower called from the steps. A narrow boat had come in with its sail bundled along the gunwale. Its steersman was wet to the waist. Two men sat beneath a torn mat, holding a coil of rope between them. Their faces were gray with dried salt and mud.
 
@@ -222,7 +224,7 @@ Tahir took the board from his nephew and struck through the two names, then stop
 
 Tahir made the correction on a fresh line. He asked the owner to name the bank and the man who had helped him push off. The owner was tired and wanted water. Ruma's crew brought a cup. Only after he had drunk did he answer.
 
-I carried the jar back to the stall with Nasir's sister. The fish had begun to soften in their tray. She covered them and put the unsold ones into a basket for drying. The boy returned with the binding fiber and held it out to her.
+I carried the jar back to the stall with Nasir's sister. The fish had begun to soften in their tray. She covered them and put the unsold ones into a basket for drying. The boy returned with the binding fiber. He had brought his mother's basket.
 
 "Tomorrow," she said to him, "we will ask the trap keeper again. We will give him the question in my words. You will bring back his words, even if they are that he remembers nothing."
 
@@ -236,7 +238,7 @@ I said I would find an owner willing to take us.
 
 "I want someone who knows the water to hear him. If I leave my stall, who will pay for the next search?"
 
-She measured the binding fiber and cut off the length she needed. She gave the boy a small portion of the fish for his mother. He thanked her and went.
+She measured the binding fiber and cut off the length she needed. She picked out a fish for his mother and laid it in his basket. He thanked her and went.
 
 I remained until she had covered the last basket.
 
@@ -280,7 +282,7 @@ A shout came from the farther posts.
 
 Tahir was standing with his nephew at the water's edge. Beyond the outer shoal a junk had appeared, its sail set low and patched near one corner. It moved slowly, turning against the current in small corrections. A boat with two rowers followed beside it, close enough to catch a line if it lost its way.
 
-I recognized the patched corner before I recognized the men. The junk's master had shown me the tear when I climbed aboard to help his wounded sailor. I had watched the foreign sailors draw the junk alongside their high ship. I had last seen it from above, with the boy at the injured man's head and the older woman carrying her basket.
+I wanted it to be the junk. The last time I had seen that sail it was furled. I kept trying to make out the master's face.
 
 Now it was coming in.
 
@@ -354,7 +356,7 @@ I stopped on the lower step.
 
 "You helped when he was hurt. Then they took you. My men kept him alive after that."
 
-I looked at the boy, who had carried the cup from the foreign deck to this landing. The master was right.
+The boy was looking past me for the men with the cloth. I stepped aside.
 
 Ruma's men spread the second cloth. The junk's crew shifted the injured sailor onto it, keeping his leg supported. The boy walked beside them as they brought him down the plank. He did not ask me to carry anything.
 
@@ -522,11 +524,11 @@ She went back to hanging the fish.
 
 I looked toward the water. Beyond the landing the junk rested on its braces, its exposed plank marked for removal. The master and his men had chosen to repair it. They had made no promise about what it would carry afterward.
 
-Nasir's sister handed me the empty basket from which she had taken the fish.
+Nasir's sister took the jar with the mended handle out from under the boards.
 
 "Bring water," she said. "The drying boards need washing before dark."
 
-I took the basket and went to the well.
+I took the jar and went to the well.
 
 ---
 
