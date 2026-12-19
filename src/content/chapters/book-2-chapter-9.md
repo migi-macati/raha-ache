@@ -534,7 +534,7 @@ I took the jar and went to the well.
 
 The merchant had brought his scales into the open yard.
 
-He had placed them beneath the storehouse roof where everyone passing from the landing could see. A small weight sat in one pan. In the other lay a folded square of cloth. He was not weighing gold. He was showing how much weight his household had kept in the chest before the foreign ships came.
+He had placed them beneath the storehouse roof where everyone passing from the landing could see. One pan hung low with a small weight in it. In the high pan lay a folded square of cloth. A man in front of me stood on his toes to see inside the fold. So did I.
 
 A man from the court stood beside him with two clerks. Hasan watched from the doorway. Three boat owners had come to ask whether their cargo would be held while the payment was investigated. One had brought a jar of oil he meant to sell that morning. He had put it on the ground between his feet and refused to let anyone carry it inside.
 
@@ -568,7 +568,7 @@ The merchant pointed at me. "And this one?"
 
 "He received its benefit."
 
-I wanted to say I had received my freedom. It was the answer everyone expected, and it would have made me sound grateful for something I could not name.
+The man who had stood on his toes moved aside. For a moment the whole yard looked at me in the same way they had looked into the fold.
 
 "I saw pieces of gold on the foreign ship," I said. "I did not see them taken from this yard. I did not see the person who first gave them to the men who brought them aboard."
 
@@ -578,7 +578,7 @@ The merchant looked at the court representative.
 
 "That is what he has said," the man replied.
 
-The merchant took the small weight from the pan and set it beside three others. He had chosen each one to represent a measure of his loss. I could see the marks on them, but I did not know whether they matched any piece of gold I had seen.
+The merchant took the small weight from the pan and set it beside three others. He slid the four weights together with his thumb. "This much," he said. The clerk waited with his hand over the board. Both of them were looking at me.
 
 "How much did you see?" he asked.
 
@@ -590,9 +590,11 @@ The merchant took the small weight from the pan and set it beside three others. 
 
 "Was it this cloth?"
 
-"No. I do not know."
+He stretched the cloth between his hands. One corner had a crooked hem. I tried to make myself see the corner of the cloth on the ship. I remembered the older man's fingers folding it over the gold.
 
-He held the empty square up to my face. The cloth was plain and could have been cut from any larger piece. He had wanted me to recognize it. I could not.
+"Turn it round," I said. He did, so readily I wished I hadn't asked.
+
+"I couldn't pick it out for you."
 
 One of the boat owners shifted his jar of oil away from the doorway.
 
@@ -674,7 +676,7 @@ The court representative asked his name. He gave it and pointed toward the outer
 
 Hasan's clerk brought the list of missing people. The rower refused to put his cousin's name beside men whose boats had not been seen. He wanted it written that the man had been taken aboard a foreign vessel. The clerk asked who had seen it. The rower named a boatman from the watch boat. Hasan sent someone to find him.
 
-I recognized the difference. It was the one Nasir's sister had forced Tahir to make the evening before. The rower had come to argue about gold and had found a question about a person that no one could answer with money.
+The rower stayed beside the clerk. He wanted to hear the boatman's answer before he went back to his cousin's wife.
 
 The merchant called to his assistant, who brought a sealed jar from inside. He broke the seal and poured out small pieces of metal onto a mat. They were not gold. They were weights and counterweights, the measures by which his household had counted payments.
 
@@ -690,7 +692,7 @@ He arranged them in a row, then called the clerk to inspect the marks. The court
 
 "Then we will hear him."
 
-The merchant looked offended that anyone would need his son's testimony. He pushed the weights toward the clerk.
+The merchant put the weights in the clerk's two hands. The clerk had to lay down his board to take them.
 
 "These have been in my household longer than he has."
 
@@ -712,7 +714,7 @@ The court representative asked whether the merchant would sign a statement that 
 
 "I will record that you deny giving it."
 
-The merchant stared at the scales. His claim had been heard, and he had not been paid. I knew the feeling. I also knew it was a smaller injury than losing a son or a boat, and that knowledge did nothing to make his missing gold reappear.
+The clerk gave him back the weights. The merchant counted them into the jar himself. His assistant held the mouth of it steady.
 
 Hasan called me aside beneath the eaves.
 
@@ -752,9 +754,15 @@ I stood holding Hasan's board.
 
 He turned away. His assistant lifted the scales and carried them into the storehouse.
 
-The yard emptied slowly. The boat owner took his oil jar to market. The rower whose cousin was missing stayed to wait for the witness. The court representative left with two accounts that could not both be true. Hasan went back inside to find a clerk who could copy the questions.
+The yard emptied slowly. The boat owner took his oil jar to market. The rower whose cousin was missing stayed to wait for the witness. The court representative took the merchant's denial with him. Hasan went back inside to find a clerk who could copy the questions.
 
-I had survived the foreign ship. The merchant had survived the loss of his gold. Neither of us knew the full bargain, but he could keep his goods from me and I could not give him an answer. Men who had never been aboard the foreign vessel were already deciding what my release would cost them.
+At the grain stalls a woman called to ask what word I carried from the yard. I could have said the merchant had refused me credit. I did not want her to think I had gone there to borrow.
+
+"He says he won't supply a boat for me."
+
+"Is there a boat?"
+
+I shook my head. She called the next customer over my shoulder.
 
 On the way to Nasir's sister's stall I passed the receiving house. Laila stood beside a cook and two men from the returned junk. A measure of rice sat between them. The cook was holding a board with more marks on it than I could read.
 
@@ -784,9 +792,13 @@ The cook lifted the measure. Laila checked that the board named the injured man 
 
 "I have asked about passage. No owner has agreed."
 
-"Then I hope you have learned to wait for an answer."
+"Will you pass this way again?"
 
-She went inside with the board. I had come past her store with no provisions and no right to ask her to supply my journey. The wounded sailor would eat that evening. I did not know whether his master could repay her.
+"I can."
+
+"Then find out if he could eat it."
+
+I said I would. The cook took the rice away. Laila stood with me until the men had gone around the side of the house.
 
 At the stall, Nasir's sister took the clean board and turned it over.
 
@@ -814,7 +826,7 @@ I looked at the clean wood. There was room on it for a question that might be an
 
 The watch boat lay on two rows of stones above the wet sand. Its owner had pulled the drain plug and left the hull tilted so the water could run out. Safi knelt inside with a strip of cloth wound around his fingers. Each time he pressed it into a seam, the cloth came away dark.
 
-I found them after the morning market had begun. I had carried two jars of water for Nasir's sister before coming, and my shoulders still hurt where the cords had cut them. I had no food with me. The merchant's refusal of credit had reached the grain sellers before I did.
+I found them after the morning market had begun. I had carried two jars of water for Nasir's sister before coming, and my shoulders still hurt where the cords had cut them. I had no food with me. At the grain stall that morning the woman had put out her hand for payment. I had given my rice to the men repairing the junk. I went on carrying the jars.
 
 Safi saw me first.
 
@@ -1006,7 +1018,7 @@ When he had gone, Safi took me to the lower landing. A trading boat was being lo
 
 The master stood beside the plank while his crew rolled a jar toward the hold. He waited until it was secure before looking at us.
 
-"I can pay for my own food," I said. "I can carry messages, count cargo and work the sail. I want passage toward the outer settlements when you next go."
+"I can work for my food," I said. "I can carry messages, count cargo and work the sail. I want passage toward the outer settlements when you next go."
 
 "Who sends you?"
 
@@ -1150,7 +1162,7 @@ She drew the needle through and knotted the thread. The sail lay still between u
 
 "Which home?"
 
-I could have said Luzon. I could have said the house where my mother once measured grain and men brought messages to my father. I could have said Burné, where Jamil had given me work and then taken it away. I had used both words at different times as though the people in each place would be waiting in the same positions when I returned.
+I thought of my mother putting the lid back on her box. I had gone away with both pieces of gold. I wanted to sit on her floor again and have her ask me what I had done with them.
 
 "Luzon," I said at last.
 
@@ -1206,7 +1218,7 @@ Outside, a child called to someone on the path. The voice came closer, then move
 
 "Yes. You are."
 
-She smiled then, briefly. I had not seen her smile since the ships came. I looked away because I did not know whether the smile was for me or for the small absurdity of my hands holding a piece of cloth she could have secured with a stone.
+She smiled. I kept both hands on the corner. There was a perfectly good stone by my knee.
 
 She returned to her stitching.
 
@@ -1224,9 +1236,9 @@ I felt my face grow warm. "I did."
 
 "Then you are still learning."
 
-We worked in silence for a time. The sail had a smell of salt, smoke and the oil used to keep the needle moving. Ruma's hands were rough along the fingers. Mine had softened during captivity and hardened again carrying water. Once, when she passed the edge toward me, our hands touched. She did not draw away, but she did not hold on. She was reaching for the seam.
+We worked in silence for a time. The sail had a smell of salt, smoke and the oil used to keep the needle moving. Ruma's hands were rough along the fingers. A thread had caught in the broken skin below my thumb. She bent my hand back a little to free it, then carried on stitching.
 
-I wanted to tell her how frightened I had been when the foreign men took me below deck. I had told the court where I was held and what I saw. I had not told anyone how I had listened for footsteps and tried to decide whether they were coming for me.
+I could hear the needle coming through the sail. I had told the court how the guard came to wake me. I had left out the times I woke before he came.
 
 "I thought I would die on that ship," I said.
 
@@ -1244,9 +1256,9 @@ I laughed once, without meaning to.
 
 "You were doing that too."
 
-She put the needle down. For a moment she seemed about to say more. Instead she lifted the patched corner and folded it over.
+She put the needle down and folded the patched corner over.
 
-"I was afraid for my crew," she said. "I was afraid the foreigners would take my boat. I was afraid that if I carried one more injured man, the seam would open and I would lose the people already aboard. I have not finished being afraid. Tomorrow I will still sail when the boat is fit."
+"You know where my foot goes now, every time a man steps aboard?" she said. She pressed her heel into the floor beside the sail. "I can be standing in my own house and feel the boards give."
 
 I sat back on my heels.
 
@@ -1276,15 +1288,17 @@ At the doorway she said, "There is a boat coming downriver after the next market
 
 "Would you speak for me?"
 
-"I will tell him what I saw. I will also tell him about the day you asked a crew to follow a shorter passage without its captain's leave."
+"I will tell him what I saw. He'll hear about Hamzah too. Shall I tell him whose order you were carrying that day?"
 
-I looked at her. "He may refuse."
+"Jamil's," I said. I could still see Hamzah shading his eyes to make out the stick in my hand. "He asked me whether Jamil had said he could take the cut. I told him who had sent me."
 
-"He may."
+"Will you tell him that yourself?"
 
-"And you would still tell him?"
+I looked at the jar beside the door. "If he hears it from me first, he may never ask about the water I carried."
 
-"Yes."
+"Shall I leave it for you to say?"
+
+"Tell him to ask me about Hamzah."
 
 She lifted the jar I had left outside and checked that it was clean.
 
@@ -1308,7 +1322,7 @@ Three mornings passed before the boat to the traps was ready.
 
 On the first, its owner found another wet seam after the hull had been lowered. On the second, the man who was to row with him was called to help carry a sick child to his mother's house. On the third, the resin held when they pushed the boat into the shallows and let it rest there until the sun stood above the palms.
 
-I had gone to the landing each morning. I had learned to ask whether the boat was ready before asking whether it would go.
+I had gone to the landing each morning. On the third morning the cousin had already put his paddle aboard. I had brought enough food for myself this time.
 
 Nasir's sister came on the third day with a small board wrapped in cloth. She had written no words herself. The marks were those she had made with the boy and his mother to distinguish the first inquiry from the second. She carried a little packet of dried fish for the rowers and a separate portion for the man at the traps if he agreed to speak.
 
@@ -1370,7 +1384,7 @@ He glanced at his rowers. The cousin was already sitting at the stern, one hand 
 
 "Then I will stay."
 
-He nodded once and turned to the bow line. I had hoped that saying it would cost me less than it did. I wanted to see the cut. I wanted to ask the trap keeper myself. I wanted to be present when someone finally spoke a word that changed Nasir's place on the board. The boat did not belong to that wanting.
+He nodded once and turned to the bow line. I still had my food in my hand. I had pictured the trap keeper hearing the question and turning to me to answer it. In all the times I had pictured that, Nasir's sister had never once been there to hear.
 
 Tahir came down with his nephew. The young man's injured hand was still bound, but he could now hold the board against his chest without wincing. Tahir read the names of the two rowers aloud. He marked the boat's intended bank and the time of departure.
 
@@ -1380,7 +1394,7 @@ Tahir came down with his nephew. The young man's injured hand was still bound, b
 
 Nasir's sister looked at him. "Good."
 
-The owner pushed the boat into the water. The rowers stepped in one at a time, keeping their weight low while the hull rocked. The boatman set the packet for the witness under a mat. The cousin tested the paddle against the current.
+The owner gave the bow a push. The boatman stepped down past the packet for the witness and took his place. His cousin dipped the paddle on the shore side to keep the hull clear of the post.
 
 "One journey," the owner called. "No cargo on the return unless you have room and I have agreed."
 
@@ -1408,7 +1422,7 @@ Jamil read the headings. He did not ask why I had made them.
 
 "Which of these people have you promised to recover?" he asked.
 
-"None. I have told their families what I know."
+"None. Hasan's clerk has what I saw."
 
 "Which families have agreed to let you carry their questions?"
 
@@ -1468,7 +1482,7 @@ I had no answer. He went up the path toward the storehouse.
 
 The work he had offered was smaller than the work I had once held. It would not put a sail under my hand or a captain's place beneath my feet. It would let me carry questions from people who wanted them carried. I could do that without taking a boat from anyone.
 
-At midday I found the older woman beside the repaired junk. The master and his workers had lifted the damaged plank free. The gap in the hull was wider than it had looked from the water, and the new timber lay beside it, still rough along one edge. The boy had been sent to bring resin from a household beyond the market. The injured sailor remained under Ruma's care.
+At midday I found the older woman beside the junk on its braces. The master and his workers had lifted the damaged plank free. The gap in the hull was wider than it had looked from the water, and the new timber lay beside it, still rough along one edge. The boy had been sent to bring resin from a household beyond the market. The injured sailor remained under Ruma's care.
 
 I told the older woman that the inquiry boat would not pass the place where her son had swum.
 
@@ -1480,7 +1494,7 @@ I told the older woman that the inquiry boat would not pass the place where her 
 
 "I have no agreement for one."
 
-She ran her thumb along the handle of her basket. "The master says he may have to leave before the plank is finished if the men cannot be paid. He wants to find another place to work. If he goes, I must decide whether to stay and look for my son or travel with the people I know."
+She ran her thumb along the handle of her basket. "The master says he may take work on another boat to pay the men fitting that plank. If there is room for me too, I must decide whether to stay and look for my son or travel with the people I know."
 
 "What will you do?"
 
@@ -1521,7 +1535,5 @@ She handed me a small bundle of cord to carry up to the storehouse. I took it. S
 When the sun dropped behind the roofs, the inquiry boat had not returned. Tahir left its name on the board beneath the heading for boats out on agreed journeys. He had not moved it to the missing list. Nasir's sister brought him a little food and asked whether anyone had seen the boat beyond the bend. No one had. She did not ask him to change the mark.
 
 I carried Hasan's questions between the landing and the storehouse until there was no light left to read them. The board with the names of the missing stayed wrapped beside me. I had made no promise that the woman in blue would come home, or that Nasir had reached the bank, or that the older woman's son was dead. The names remained.
-
-The owner Ruma knew might take me toward Luzon. Jamil would let me work in Burné without giving me back the authority I had lost. Neither path was closed. Neither was ready.
 
 Below the last steps, the water turned and began to rise again. I watched for the small boat from the traps. I could not see it yet.
