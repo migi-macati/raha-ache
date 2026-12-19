@@ -44,7 +44,7 @@ The owner put a hand on the nearest jar. "Will he make us late?"
 
 "Then he can stay here."
 
-I wanted to say that we were looking for a man who had been taken or drowned, and that three jars could wait. I knew Bakar would ask me whether I owned them. The owner was already watching my mouth.
+I wanted to say that we were looking for a man who might have spent the night alone on a bank, and that three jars could wait. I knew Bakar would ask me whether I owned them. The owner was already watching my mouth.
 
 "I will not ask you to stop," I said. "If you have to pass the bank to make your delivery, I can look from the boat."
 
@@ -92,7 +92,7 @@ The jar owner came over while I was still looking at the wood.
 
 "Then what?"
 
-I showed him Nasir's name. He read nothing from the mark, but he recognized the space I had left beside it.
+"A man's name," I said. I held it out. He kept his hands on his jars.
 
 "The boy from Hamzah's boat?"
 
@@ -150,7 +150,7 @@ I asked whether he had heard a name. He shook his head.
 
 "Did you see another boat?"
 
-"I saw a boat after the shouting stopped. It was far off."
+"A boat went by while I was here. Too far off to make out whose."
 
 "Was it the one that took Hamzah?"
 
@@ -178,41 +178,33 @@ The fisherman had gone back to his basket. He listened while I repeated his acco
 
 I scratched a small mark on the wood for the account, leaving Nasir's name untouched.
 
-On the way back I watched the strip of cloth until the bend hid it. The bank seemed crowded with places where a man might have stood and been unseen. I knew that was not the same as evidence that he had stood there.
+On the way back I watched the cloth until the bend hid it. All the way home I could see it hanging there.
 
-At the landing Nasir's sister was waiting with a basket of fish. She had brought them to sell and had stayed after the buyers went. Her hands smelled of the water. I had expected her to be watching the river. She was watching us.
+Nasir's sister was waiting on the steps. She lifted her basket of fish to let the boat come alongside.
 
-"Did you find him?" she asked.
+"Did you find him?"
 
 "No."
 
-"What did you find?"
+I told her what the man at the traps had heard. I told her about the boat he had seen that afternoon and where Tuma had left the cloth.
 
-I told her about the man at the traps. I said he heard voices and saw a boat, but he could not place them together. I told her where Tuma had left the cloth and why we had not brought it. I did not tell her that I had almost taken it.
+"Did he know my brother's voice?"
 
-"Did you ask him if he knew my brother's voice?"
+I was still holding the corner of the cover down. There was nothing under it now.
 
-I looked at Bakar. He did not answer for me.
+"I never asked."
 
-"No," I said.
+"When Nasir came home he used to call from the bend. I'd hear him from my stall. Ask if the man remembers that call."
 
-She tightened her grip on the basket.
+"I'll go back."
 
-"Then you will have to ask him another time. Nasir used to shout across the water when he came home. The men at the traps might have heard him before."
+Bakar was already coiling the rope. "When I have another load for that bank," he said, "I'll take your question."
 
-I had asked the fisherman so many questions that I had thought there were none left. Hers was the first that could have changed what we knew.
+She thanked him. "Send word to my stall. You know where I sell."
 
-"I will go back," I said.
+A woman on the upper steps called down to ask what she had left. Nasir's sister went up after her. I heard her name a price before I was out of the boat.
 
-"You will ask whether someone can take you back," she corrected. "That is what you told me yesterday."
-
-"Yes."
-
-She looked at Bakar. "I can pay for a man to carry a question if your boat has work. You need not lose another load for it."
-
-Bakar said he would ask the fisherman when next he passed. He did not promise a day. She accepted that, and asked him to send the answer to her stall rather than through Jamil's house.
-
-After she had gone, I went to Hasan with the wood. He listened while I gave him the account and asked me to repeat which words were the fisherman's and which were mine. When I had finished, he laid the wood beside the other strips.
+I took the wood to Hasan. When he had heard the fisherman's words he laid it beside the other strips.
 
 A merchant was waiting at the doorway. He had a folded list of loads and a dispute with a man who said two bundles belonged to him. He had come to ask Hasan for someone who could keep the names apart on a voyage beyond Burné. The men who owned the goods wanted a witness who would not become their debtor merely by writing for them.
 
@@ -228,7 +220,7 @@ I felt my face warm. It was the first time that day anyone had called me that.
 
 "He can make a count and tell you when it is uncertain."
 
-The merchant looked at the strip of wood in my hand. "Will he tell me when it is uncertain?"
+The merchant looked at the strip Hasan had laid down. "Will he tell me when it is uncertain?"
 
 I thought of the torn cloth, of the boat no one could place in time, of Nasir's sister asking the one question I had missed.
 
@@ -394,9 +386,17 @@ The jar went aft. Yusuf had to untie two bundles and make room for it. The man a
 
 I went back through the market with a smaller purse than I wanted to show anyone. I bought rice and dried fish. The seller made me count the pieces before he wrapped them, because I had asked him to make the parcel light enough to carry. He wanted no complaint afterward that I had been given too little.
 
-At the lower steps I found Nasir's sister sorting fish into two baskets. One held the larger fish, which she said would bring enough to pay a boy to carry a question to the man at the traps. She had already found the boy. He would go when the water rose.
+At the lower steps a boy stood watching Nasir's sister sort her fish. She laid a fat one across the top of his basket. His hand went to the tail to keep it from slipping.
 
-"Bakar said he might ask him himself," I told her.
+"What are you going to ask him?" she said.
+
+"Does he remember your brother calling from the bend?"
+
+"And what did he hear that afternoon? Give him time. I want his words when you come back."
+
+The boy went down the steps with the tail sticking out under his hand.
+
+"Bakar said he'd ask," I said.
 
 "Bakar has work. So do I."
 
@@ -408,27 +408,19 @@ She did not stop sorting.
 
 "Toward the islands east of here. The boat's owner has not agreed to take me yet."
 
-"And you will look for my brother there?"
+She looked up. "Have you heard something about Nasir?"
 
-"I do not know that he was taken there."
+"No. It's cloth they want me for."
 
-"Then do not tell me you will look there."
-
-I crouched beside the baskets. The larger fish were still wet. She moved one into the smaller basket and weighed it in her palm before changing her mind.
+For a moment she did nothing. Then she tipped the small fish from one basket into the other.
 
 "If you leave," she said, "who will tell me what Hasan learns?"
 
 "Hasan will hear the men."
 
-"That is not what I asked."
+She picked up both baskets. I had come to tell her about my voyage and very nearly let her walk away with that for an answer.
 
-I had promised her I would carry news directly. I had been so pleased by the possibility of passage that I had begun to treat the promise as something I could leave behind with the count-stick.
-
-"I will ask Hasan to send the answers to your stall," I said. "If he agrees, I will tell you before I go. If he does not, I will not leave without telling you."
-
-"You ask more questions now," she said.
-
-I could not tell whether she meant it as praise. She returned to the fish.
+"I'll ask him who can come to your stall," I said. "I'll come back and tell you myself."
 
 Hasan was still hearing the owners of Hamzah's lost cargo when I came back. I waited outside until the last man had gone. He had brought another list of goods that did not agree with the first, and Hasan looked tired.
 
@@ -454,7 +446,9 @@ I found Jamil with Hamzah and one of the cloth owners. He heard what I wanted, t
 
 I promised. He did not ask where the voyage would make my reputation. He asked how Hasan would reach me if the witnesses' accounts changed. Yusuf had a carrier who came through the landing on his return voyages; I gave Hasan the man's name, but we could not promise when he would return. Jamil told me that uncertainty was mine to bear.
 
-I went back to Nasir's sister. She listened to Hasan's arrangement, then asked who would carry the message. Hasan had named a boy who worked near the lower landing. She knew his mother. That was enough for her to know where to complain if no message came.
+I went back to her stall and named the boy Hasan would send from the lower landing.
+
+"I know his mother," she said. She shifted her basket off the board beside her. I sat with her until a buyer came and needed the place.
 
 By the time I returned to Samad, the light had changed on the river. He inspected the food I brought, then added a little from Yusuf's share after Yusuf agreed to the amount in front of the crew. The man at the mast counted the water jars again. Samad asked whether anyone objected to my taking the space beside the covered goods. No one spoke. The man from the mast looked at me once, then went back to his rope.
 
@@ -488,7 +482,11 @@ The boat had been away from Burné long enough for my rice to taste of the sack.
 
 "Of the goods. If we begin counting thirst, you can have my share."
 
-He gave the wood back. I thought he was mocking me. Later, when a jar shifted and nearly crushed his foot, he made me hold it steady while he found another place for it. I did not ask how many jars there were after that.
+He gave the wood back. At supper I opened my parcel and the loose rice ran to one end. Tarin put his hand across the middle before I could scoop any out.
+
+"Which half are you eating on the way back?"
+
+I pushed his hand a little farther along and tied the cloth where his thumb had been. He let me have the bigger half for the outward journey and said nothing about who ought to write it down.
 
 We passed low land and then water in which I could not tell where one channel ended and another began. At night Yusuf named places I could not see. He had been this way before, he said, but he asked Samad where we would make our next stop, and Samad asked a man who had come aboard before we left the last shore. The man pointed with his chin, then took the steering place while Samad watched.
 
@@ -556,7 +554,7 @@ The first baskets went ashore under Saliha's eye. She named the carriers and tol
 
 "Karim does not carry baskets," she answered. "If he promised you my hands, ask him to lend you his."
 
-She was not angry. She had work to finish, and she was telling him what it would cost to interrupt it.
+Behind her one of the roof men stood with the thatch on his shoulder, waiting for her answer.
 
 I followed the third basket onto the planks with the list tucked beneath my arm. The wood shifted under my weight. I looked down and found that the gap between two boards showed the water running below. A carrier behind me waited without speaking. I stepped aside, and he passed with twice the load.
 
@@ -1004,7 +1002,7 @@ She gave him the bowl. "I am here now."
 
 No one laughed. She sent both watchers outside while she inspected the mat and the knots. I had made six marks the evening before. They told me nothing about who had touched the sixth roll.
 
-The men who had been repairing Saliha's roof were already at work. They had put the thatch over the frame before dark, but a corner remained open. The older woman looked up at it each time the wind moved. She said we could have her dry room for one more day if we paid again. After that she wanted her space back.
+The roof men were carrying the thatch out again. One corner of the frame still showed sky. The older woman looked up at it each time the wind moved. She said we could have her dry room for one more day if we paid again. After that she wanted her space back.
 
 Yusuf was not at the house. He had gone to look for Karim.
 
@@ -1192,21 +1190,19 @@ Yusuf said he had paid for carrying, storage, watchers, and his crew's delay. He
 
 The roof worker who had spoken to me earlier stood beside the unfinished corner. He was waiting for an answer about the rice he owed elsewhere. No one offered one.
 
-I took the remainder of my food from the boat. Tarin made me count it in front of him, because some had been set aside for the return passage. I told him I would leave it with the workers and stay to help finish the roof.
+I went aboard for what was left of my rice. Tarin was sitting beside it, eating. I pulled at the knot I had tied under his thumb. It was still tight.
 
-"You will have nothing to eat when we sail," he said.
+"That's for the way back," he said.
 
 "I know."
 
-"Then do not come aboard and ask for ours."
+He shifted his knee to let me past. From where I stood I could have put the parcel back in its place without taking a step. I climbed down with it. At the foot of the roof ladder the man was picking grains of rice out of the folds of his pouch. I undid the knot for him.
 
-"I won't."
+He poured it in with his own. "That much I can give back today," he said. "Who's going to hold the edge for me while I go?"
 
-Samad heard us. He said he would not carry a passenger who could not feed himself, and he would not keep his boat waiting for my generosity.
+"I will."
 
-"I understand," I said.
-
-I had imagined the sacrifice before I made it. In my imagination the workers had been grateful. The man at the roof took the food, counted it, and told me it did not replace the day he had lost. He would take my labor too, if I could follow instructions.
+I had pictured him thanking me. He took me by the wrist and set my hand where he needed it. He waited for the other man to get up beside me before he went.
 
 Jalal came to stand beside me.
 
@@ -1220,9 +1216,9 @@ Jalal came to stand beside me.
 
 He looked at the roof. "My aunt will not thank either of us for promising her other people's time."
 
-He went to help the men bind the open corner. I followed.
+He climbed up beside me and began to bind the edge I was holding.
 
-By afternoon five rolls had crossed the planks under the eyes of people who did not agree on their ownership. The sixth stayed behind. Rafiq had received a part of his uncle's unpaid share. Saliha had a witness to the promise made to her brother, but no replacement for the missing two rolls. Karim had five rolls and a public account he disliked. Yusuf had less cloth to sell and another day of costs.
+By afternoon five rolls had crossed the planks under the eyes of people who did not agree on their ownership. The sixth stayed behind. Rafiq had received a part of his uncle's unpaid share. Saliha had made Karim hear her brother's claim in front of the carriers. She had no replacement cloth. Karim had sent his men ahead with the five. Yusuf stayed to see where the sixth was put.
 
 I had given away the food that would have taken me home. I had thought it would feel like settling something. My fingers were cut by the binding fiber, and the man on the roof kept telling me I had tied it too loose.
 
@@ -1242,7 +1238,7 @@ He went on without waiting for an answer. Jalal watched him go.
 
 "For making him say in front of his people that he could not settle it alone."
 
-The worker beside me pulled at the binding I had made. It came loose in his hand.
+The roof man had come back with his pouch hanging flat. He pulled at the binding I had made. It came loose in his hand.
 
 "Again," he said.
 
@@ -1292,7 +1288,7 @@ Samad waited while they settled the difference. He had already told Tarin to mak
 
 "You worked on the outward passage. You still ate."
 
-I had no answer. I had thought he might let me return because I had been useful to Yusuf. He did not say I had been useless. He said the food had been counted before we left Burné, and that he would not take it from his men to correct my decision.
+Over Samad's shoulder I could see the board where Tarin and I used to sit to eat. There was room for me yet. It took me a moment to stop looking at it.
 
 Yusuf stood beside us, listening. I asked whether he would pay for my place.
 
@@ -1370,7 +1366,7 @@ Yusuf came down after us. He told Samad that he expected the boat to return with
 
 I watched the exchange without offering a shorter passage.
 
-When the boat moved away, Yusuf was aboard and I was on shore. The men at the mast and steering place looked toward the water, not toward me. Tarin raised a hand once, then returned to his work. I had come east to learn what I could do without Jamil's order. I had learned that I could lose my passage without anyone taking it from me.
+When the boat moved away, Yusuf was aboard and I was on shore. The men at the mast and steering place looked toward the water, not toward me. Tarin raised a hand once. By the time I raised mine he was bending to his work again. I stood there a little longer in case he looked back.
 
 Jalal found me carrying the empty baskets back to Saliha's house.
 
@@ -1452,7 +1448,7 @@ The older woman had found another leak. She stood beneath it with her hand raise
 
 I did. The edge was wet and heavy. From the roof I could see the river beyond the planks, Samad's boat already a small shape against the farther shore. I could also see the raised room where the sixth roll lay beneath two watchers' eyes.
 
-Saliha came with a new piece of fiber. She asked for my account board, the one that would remain here. I handed it down. She checked the marks for the carrier's payment, then asked where I had recorded the labor still owed on the roof.
+Saliha came with a new piece of fiber and the board I had left with her. She checked the marks for the carrier's payment, then asked where I had recorded the labor still owed on the roof.
 
 "I have not," I said.
 

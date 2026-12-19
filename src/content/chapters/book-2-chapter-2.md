@@ -54,7 +54,7 @@ I had meant to tell him that I could find a carrier myself. It was a poor claim 
 
 “I did not send him there.”
 
-I left before I asked the man to send for him. Outside, the steps were crowded with people carrying things into the house and people trying to discover who would receive them. A woman held two shallow baskets against her hips. A narrow cover had been tied over each one, but one of the bindings had come loose. She was trying to retie it without putting either basket on the ground.
+Outside, I looked for the high roof Sulad had told me to turn at. I could just see it above the houses. The steps were crowded with people carrying things into the house and people trying to discover who would receive them. A woman held two shallow baskets against her hips. A narrow cover had been tied over each one, but one of the bindings had come loose. She was trying to retie it without putting either basket on the ground.
 
 I moved toward her. She saw me and turned her shoulder away, as though she thought I was reaching for the load.
 
@@ -148,49 +148,15 @@ She took a breath, shifted one basket to the ground, then straightened with her 
 
 “I'll see that your baskets have a place,” I said.
 
-The boy's gaze moved from me to the woman. He seemed to hear something in my words that I had not intended.
+“Both baskets?” the boy asked.
 
-“Both baskets?” he asked.
+The woman had one hand pressed to her back. I could still feel the bottom of the smaller basket against my arm. How much room could it need?
 
-“Yes, both,” I said, meaning that I would ask about both.
+“Both,” I said.
 
-The woman bent to retie the loose cover. “Then I will wait here. My brother will come looking for me when he returns.”
+She lowered the second one beside the first. “Then I can wait here for my brother.”
 
-The boy looked down at his board. There was a row near the bottom with fewer marks than the others. He touched it with his thumb.
-
-“I will tell them there are two more,” he said.
-
-“Tell them I am asking,” I said.
-
-“You said they have a place.”
-
-“I said I would see to it.”
-
-He stared at me. The difference had seemed plain when I spoke. It sounded less plain when I heard it back.
-
-“Whose place?” he asked.
-
-“I haven't seen the boat yet.”
-
-The boy put his board against his side.
-
-“Then I will tell them Ache says to keep room for two baskets, and they can ask you.”
-
-“No,” I said.
-
-He had already turned toward the outer steps. I followed, leaving the woman with her baskets.
-
-“Wait. I have not told anyone to keep room.”
-
-“You told her you would see to it.”
-
-“I meant I would ask.”
-
-“Then why didn't you say that?”
-
-He was younger than I was, or looked it, and I resented how easily he had asked the question. He went on before I answered.
-
-I could have called him back loudly enough for the people on the steps to hear. I could have told the woman that I had spoken too soon. Instead I walked beside him, trying to reach the boat before he did.
+The boy touched a bare place on his board with his thumb and went down the steps. I could have called to the woman before he was halfway down. Instead I ran after him. If I found room before she had to lift those baskets again, what would it matter which of us had spoken first?
 
 At the turn of the passage a man carrying a folded covering stopped us. He had to brace its weight against the wall while another man cleared the way.
 
@@ -359,7 +325,7 @@ Safi looked toward the older man by the stern.
 
 “Then that is what you know.”
 
-Safi's mouth tightened. He did not argue, though I saw that he disliked being corrected before me.
+Safi's mouth tightened. I was glad Jamil had made him say it in front of me.
 
 Jamil asked the man with the mat whether the covering could be secured with the poles aboard. The man pulled its edge down over the nearest bundle and showed him a worn place where the fastening would take the strain.
 
@@ -512,7 +478,7 @@ The remaining sacks came down the passage on two men's shoulders. The carrier wh
 
 “I said we had found them.”
 
-The carrier looked toward the yard, where another man was calling for a length of cord. He had already waited long enough to miss the work he meant to take after this. I could see him deciding whether to follow the third sack or stay with the two that were here.
+The carrier looked toward the yard. Someone there called for cord. He took a step that way, then put his strap down on the two sacks.
 
 Jamil called us away from the board before the men tried to cross it. Safi had brought the repaired covering, folded so that its new edge was on top. He put it on a dry step and held one corner down with his foot.
 
@@ -608,7 +574,7 @@ For a moment I was grateful to him. Then I saw the older boatman's expression. J
 
 “My grandfather has taken me into his house,” I said. “I am trying to see that the people who come to him are not sent away without an answer.”
 
-There it was: the name I had held back at the receiving house, now offered as though it could keep a pole steady.
+At the receiving house the bowl owner had been the one to call me grandson. This time I had brought the name out myself.
 
 The man with the needle looked down at the covering. The carrier shifted his weight and turned toward the yard. Safi did not look away.
 
@@ -617,8 +583,6 @@ Jamil said, “Your grandfather did not accept these baskets for this boat.”
 “I know.”
 
 “Then leave him out of the count.”
-
-I wanted to say that I had mentioned him only to explain why I was there. That was not true. I had mentioned him because the men were listening less readily than I had expected.
 
 The older boatman crouched and put his hand against one of the sacks.
 
@@ -769,7 +733,7 @@ The woman stood. “You have made a rule for the marks. Does that get food to th
 
 Safi glanced at me. He did not answer for me.
 
-The boy shifted his board under his arm. I could see him remembering the words he had carried down the passage. The man with the folded covering was coming toward us, having been sent for another fastening. He had heard the boy tell the boatmen that I wanted room held.
+The boy shifted his board under his arm. The man with the folded covering was coming toward us for another fastening. He had heard the boy tell the boatmen that I wanted room held.
 
 “Tell him,” Safi said.
 
@@ -958,7 +922,7 @@ The boy drew his thumb across the empty space beside the marks. He did not add a
 
 The boy was still looking at the two marks when the woman's brother came back.
 
-He had nothing in his hands. I knew what that meant before his sister asked.
+He had nothing in his hands. His sister looked down the passage behind him.
 
 "The man who sent us has gone to the work," he said. "The people at his house don't know whether he found another boat."
 
@@ -1056,7 +1020,7 @@ I looked at the six bundles. She saw me count them.
 
 "I could carry a message to the kitchen."
 
-"The woman standing beside the jar has already gone there."
+"She's been twice already. She can find the kitchen."
 
 I glanced at her. She looked tired enough to have made the journey more than once.
 
@@ -1164,7 +1128,7 @@ I repeated them as nearly as I could. He asked what the woman had said before I 
 
 I waited for him to go on. He did not.
 
-"The boy heard them differently."
+"The boy made it sound like an order."
 
 "Did you ask the boy what he understood before he went?"
 
@@ -1180,27 +1144,15 @@ Laila was looking toward the yard. She had not asked Hasan to defend me, and he 
 
 "Then those are the people who know what was corrected. I was not there."
 
-He lifted his board again. A man called for him from the passage. Hasan answered that he would come when he had finished speaking, and the caller went away.
+A man called for him from the passage. Hasan answered that he would come when he had finished speaking, and the caller went away.
 
-"Can you tell me whether a trader will take my message?" I asked.
+"The other message," I said. "Sulad wants his words heard with mine. They want him here in person."
 
-"Not without speaking to the trader."
+"Where is he?"
 
-"Can you ask him?"
+"At the timber bank."
 
-"When there is one to ask."
-
-He moved toward the doorway, then stopped.
-
-"Bring Sulad when you go back to the witnesses. You said he has words of his own."
-
-"I know."
-
-"Does he know when you intend to come?"
-
-"No."
-
-"Then begin there."
+Hasan took up his board. "And you've come to see me?"
 
 He went out before I could ask another question.
 
@@ -1549,18 +1501,26 @@ I wanted him to say he would try. He did not.
 
 I turned the offcut over. There was room on the other side for more marks.
 
-"Sulad has words to add before the witnesses," I said. "He is working farther along the bank."
-
-"Then speak to Sulad."
-
-"He may not come when I ask."
-
-"Then you will know he has not agreed."
-
 Jamil went toward the passage. The man beneath the boat asked whether he should wait any longer. Jamil stopped and told him the owner must answer for the extra hands and the peg. I stayed beside the propped boat while the man put away his tool. He drew a mat over the exposed fastening so no one would strike it in the dark. Then he took his things and went.
 
 The boat remained where it was. I could see the gap beneath its side and the place where the peg had not come free.
 
 On my piece of wood I had marked one hand. Beside it were two empty spaces.
 
-I knew where Sulad had said he would be working. I could go there when the men were done and ask whether he wished to speak his own words. I tucked the wood beneath my arm. The empty spaces were still there when I reached the passage.
+I went down the bank with the wood under my arm. The high roof was black against the last of the light. At the turn below it I found Sulad sitting on a plank with one foot in the water, rubbing mud from between his toes.
+
+"Did you ask them?" he said.
+
+"Yes. They want to hear it from you."
+
+He looked down at his feet. "They'll have to hear me after work, then."
+
+I had come ready to tell him how early Jamil wanted me. I sat on the plank instead.
+
+"How did the board turn out?" I asked.
+
+Sulad knocked his heel against the wood we were sitting on.
+
+"Get up if you're worried," he said.
+
+I let my feet hang over the edge beside his.

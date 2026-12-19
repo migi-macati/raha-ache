@@ -112,9 +112,9 @@ The boy followed as we moved the injured man. He kept one hand against the sailc
 
 "He is helping," I said.
 
-The boy looked at me. He had trusted me to explain him.
+The boy put the cup into my hand. He ducked under the man's arm while the foreigner was still looking at me.
 
-I pointed at the man lying on the cloth and then at the boy. The foreigner looked from one to the other. He let the boy through but pushed me toward the rest of the prisoners.
+I held the cup out past the man's elbow. The boy took it back. By the time the foreigner pushed me toward the stern, they had water for the sailor again.
 
 For a few breaths I could see everyone. The older woman stood with her basket. The master was beside the young sailor, both facing the stern. The boy knelt at the injured man's head. The man with the cut cheek was kneeling on the other side, trying to see whether the binding had slipped.
 
@@ -175,8 +175,6 @@ I did not know whether he thought I was calling for help, giving an order, or th
 I heard the boy shout something below. The wind and the movement of the ships took the words from me.
 
 The men led me across a deck that smelled of damp rope, smoke and old water. I could still hear the junk striking the side behind us. I could no longer see the injured man.
-
-I had gone to him because I could not bear to watch another boat carry its wounded without help. Now the boy was doing the work, and I had been taken where my hands were of no use to either of them.
 
 ---
 
@@ -274,7 +272,7 @@ He pressed a thumb against the scrape on his temple. Blood came away on it.
 
 "You did not tell me."
 
-The master looked away. He had wanted to hear that I remembered more than I did.
+He kept his thumb against the cut. I could have asked him for the name then. I was still waiting for him to admit he hadn't told me.
 
 A sailor came with another cup. This one held water enough for everyone. The sailor was dark from the sun and had a small knot of hair tied at the back of his head. He spoke a few words in a tongue I recognized from markets, then tried another. The master answered him.
 
@@ -322,7 +320,7 @@ I had no answer that would satisfy the master. I had served the ruler's expediti
 
 The sailor repeated the name of Laoe uncertainly. The foreigner with the cord said something to him. He asked me to stand.
 
-I stood. My right arm ached.
+I stood. My arm still ached where the stranger had turned it.
 
 "Name," he said.
 
@@ -338,11 +336,11 @@ He looked to the master. The master nodded at Luzon.
 
 "Father?" the sailor asked.
 
-I told him whose son I was.
+I told him whose son I was. He bent close to hear me again. Aboard the junk I had needed both hands to make a man understand what was wrong with a leg. For this he wanted every sound right.
 
-He asked again. I repeated it. He turned to the foreigner with the cord and spoke rapidly. The foreigner called another man over. The second had a writing board and a short stick of dark material. He made marks while the sailor spoke.
+I said it slowly, as my mother used to make me say it to a visitor. He turned to the foreigner with the cord and spoke rapidly. The foreigner called another man over. The second had a writing board and a short stick of dark material. He made marks while the sailor spoke.
 
-The master watched the marks being made.
+I liked having a man write it down. Then the master leaned close enough for me to feel his breath.
 
 "What did you tell them?" he asked me.
 
@@ -350,7 +348,7 @@ The master watched the marks being made.
 
 "Only that?"
 
-"Where I am from."
+I could hardly pretend he hadn't heard me. "My father's too."
 
 "Then why is he writing?"
 
@@ -438,11 +436,11 @@ I looked at the master. He had heard the question, though the sailor had spoken 
 
 The sailor looked to the stranger. He did not seem to know the word I had used. He touched his own palm with two fingers and said a word for gold.
 
-I thought of the gold that had passed through the hands of merchants and rulers in Maynila. I thought of the goods still disputed after Laoe, of Nasir's sister paying for inquiries with money she could scarcely spare. I had no right to promise a payment from any of them.
+He held his palm open. It was my mother who had put the two pieces for my passage in my hand. I had never known my father. I knew how to say he was dead. The man with the cord was listening to me at last. I wanted him to keep listening.
 
 "I cannot answer for my father," I said.
 
-The sailor repeated only the last part. The stranger looked displeased. He spoke to the man with the writing board, who made another mark.
+I heard the sailor repeat the word for father. The stranger looked displeased. He spoke to the man with the writing board, who made another mark.
 
 The man with the wet jacket shifted closer to me.
 
@@ -606,7 +604,7 @@ I felt a rush of relief so strong that I wanted to laugh. Then I saw how far the
 
 The older woman from the junk was brought aboard next. She had her basket. She stood at the top of the ladder until a foreigner tried to take it from her. She pulled it away and sat down on the last rung.
 
-The men above argued. A sailor brought a rope and lowered the basket separately. Only then did she climb the rest of the way.
+The men above argued. At last one gave her the end of a rope. She tied it through the handle herself and watched her basket come up over the rail. Only then would she climb the last rung.
 
 She came onto the deck, looked around, and asked the master whether he had seen her son.
 
@@ -716,7 +714,7 @@ The foreigner with the writing board drew a line beneath the last mark and turne
 
 I looked once more at the injured sailor. The boy had knelt again and was holding the cup. The older woman sat beside him, looking not at the ship but at the water between it and the land.
 
-The boy lifted the cup to the injured man's mouth again. The writing board had gone with the guard.
+The guard shut the door on us.
 
 ---
 
@@ -750,9 +748,9 @@ It came back a little later. The man with the bundle had taken off his headcloth
 
 I could not tell what.
 
-The guard beside me said something and laughed. I looked at him. He had been standing with one foot against the rail, watching the same exchange. His laugh was not for me. Another sailor had made a joke I could not hear.
+The guard beside me said something and laughed. I looked at him. He had been standing with one foot against the rail, watching the same exchange. When I turned, the sailor behind him was laughing too. Neither of them looked my way.
 
-I thought of how many times I had mistaken a man's face for his intention that day.
+My shoulder had begun to burn holding up the cloth.
 
 They took me below when the boats separated.
 
@@ -864,7 +862,9 @@ The foreigner with the belt asked a question. The sailor turned to me.
 
 "Your father will send more?"
 
-"I do not know."
+This time I shook my head. "My father is dead."
+
+The sailor waited. I let him wait. I kept my mother's name to myself.
 
 The foreigner looked displeased. He spoke to the older man, who folded the cloth and took it away.
 
@@ -920,17 +920,11 @@ The guard pushed me toward the doorway. I stopped long enough to look at the inj
 
 The boy raised his hand to stop me coming closer.
 
-"He is sleeping," he said.
+"He can hear you," the boy said.
 
-I nodded.
+"Do you want water?" I asked the man.
 
-"Can you still keep the cup steady?" I asked.
-
-He looked at the cup in his hand.
-
-"Yes."
-
-The guard moved me on.
+He looked at the cup and pressed his lips together. The boy left it on the deck where he could reach it. I was still there when the guard took my elbow.
 
 Inside the room, the woman in blue asked what had happened. I told her about the gold, the questions, and the offer to send me ashore.
 
@@ -1010,7 +1004,7 @@ I followed the guard.
 
 The sun had moved behind the ship's high side. The harbor was no longer bright enough for me to see faces on the landing. I could make out boats moving near shore, and farther out a dark line of clouds gathering over the passage.
 
-A small boat waited alongside the foreign ship. It had a local hull and a crew of four. Two men stood near its stern, one holding a folded cloth. The other wore a cap I recognized from Hasan's storehouse, though I did not know his name.
+A small boat waited alongside the foreign ship. It had a local hull and a crew of four. A man stood near its stern with a folded cloth under his arm. I knew his cap from Hasan's storehouse. I had never asked his name.
 
 The foreigner with the belt stood by the rail. The sailor who spoke some trade words was beside him. The older man with the wrapped gold was not there.
 
@@ -1080,13 +1074,11 @@ The sailor understood. He spoke to the foreigner with the belt, who gave an orde
 
 The master went back to his crew.
 
-It was the first useful thing I had done since they had taken my knife, and it had begun with the master's instruction.
-
 The older woman rose when she saw me. She held out her basket.
 
-"Will you take this ashore?" she asked.
+"If my son is ashore, how will he know you saw me?" she asked.
 
-"Are you not going with the junk?"
+"Won't you be coming in with the junk?"
 
 "I will go where they let me. But my son may have reached the landing. If you see a young man with a scar on his left shoulder, tell him I was on this ship."
 
@@ -1098,7 +1090,11 @@ She told me. I repeated it until she was satisfied.
 
 "I will."
 
-She lowered the basket. She had not meant to give it to me. She had meant to make me stop long enough to listen.
+She kept the basket out. I reached for the handle. She kept hold of it.
+
+"If he comes asking for this," she said, "you know what to tell him."
+
+"Two small bowls," I said. "Fish wrapped in a leaf." She drew the basket back against her hip.
 
 Near the doorway, the woman in blue had been brought out with the younger woman and one of the men from the room. They stood apart from the prisoners being prepared for the junk. A foreigner pointed them toward the far side of the deck.
 
@@ -1132,11 +1128,13 @@ The younger woman leaned against her shoulder. The woman in blue adjusted the cl
 
 "We have people who will look for us."
 
-"Names?"
+"Where will I find them?"
 
-She gave me two names and a place near the river. I repeated them. The guard shifted his weight, impatient.
+She named her landing and then herself. The younger woman spoke from against her shoulder. I caught only the last sound. I looked to the woman in blue to say it again.
 
-"Do not tell them we were released," she said.
+The younger woman touched my sleeve and turned her good ear to me. She gave me her name again. When I said it back to her she shook her head and made two sounds of the last part. The guard was shifting his weight behind me. I stayed till she nodded.
+
+"Do not tell them we were released," the woman in blue said.
 
 "I will not."
 
@@ -1146,7 +1144,7 @@ She gave me two names and a place near the river. I repeated them. The guard shi
 
 She nodded.
 
-It was a narrow promise. It was one I could keep.
+I said the landing to myself. I had almost lost it while I was getting the second name right.
 
 The foreigner with the belt called for me. The local boat had drawn close enough for a ladder to be lowered. One of its rowers held the ladder steady with a pole.
 
@@ -1304,25 +1302,17 @@ The clerk made a mark.
 
 "Did you expect us to come back?"
 
-"I hoped you would."
+"I told you to take the two men in. I said I'd stay till you came back."
 
-"That is different."
+"I heard you."
 
-"I know."
+"You turned back once. I saw your arm."
 
-He looked at me for a moment.
+Safi rubbed at the stain on his cuff. "I could see you looking straight at me when he turned us away."
 
-"I turned toward you once," he said. "The owner would not take the boat under the foreign hull. He was right."
+There was room beside me on the bench. I moved over and he sat down. The clerk waited until I was ready to go on.
 
-"I saw you."
-
-"Good. Then you know I did not abandon you."
-
-"I know."
-
-The clerk made another mark. He had not asked which of us was brave.
-
-I told them how the boarding had begun. I described the ropes, the men climbing down, and the way the injured sailor had been moved on sailcloth. I tried to remember the order in which the master, the boy, and the older woman had been taken up to the foreign ship.
+I told them how the boarding had begun. I described the ropes, the men climbing down, and the way the injured sailor had been moved on sailcloth. I told him the master came up first. Then I put the boy on the ladder behind him.
 
 The clerk stopped me.
 
@@ -1338,9 +1328,9 @@ I looked at the marks on his board.
 
 "He was on the junk when you left. You next saw him on the foreign ship. What happened between is unknown to you."
 
-It was the most accurate sentence anyone had made from my story that day.
+What I remembered of the boy from the ladder was the parting in his hair as he bent to pour. I had been the one climbing.
 
-I told them about the people held in the room, the woman in blue who could speak a few words to the foreigners, and the younger woman with the injured ear. I gave the names and the place near the river that the woman had asked me to remember. The clerk repeated them until I agreed he had heard correctly.
+I told them about the people held in the room, the woman in blue who could speak a few words to the foreigners, and the younger woman with the injured ear. I gave the names and the place near the river that the woman had asked me to remember. I stopped him after the second name. He had run the last two sounds together, the way I had. He tried again. That was how she had said it on deck.
 
 "Are they dead?" he asked.
 
@@ -1354,7 +1344,7 @@ I told them about the people held in the room, the woman in blue who could speak
 
 "They were when I left."
 
-He made three separate marks.
+I gave him the name the older woman had made me repeat and the scar on her son's left shoulder. The clerk had been about to put him with the men last seen on the high ship. I showed him where the son had gone over the side of the junk. That was as far as I could take him.
 
 When I told him about the gold, he set down his writing material.
 
