@@ -36,7 +36,7 @@ Below the steps the tide had uncovered the mud around the posts. Small crabs cam
 
 "I could ask."
 
-"Ask the first owner whether he has finished the journey I paid for. If he has not returned, another boat may only bring back the same empty water."
+"My brother went out in one boat. The man who went to ask about him is out in another. Which one would you send them after?"
 
 I had come to help her with the names. I was already trying to give her a voyage.
 
@@ -108,29 +108,9 @@ The owner looked at the measuring cord. He told his assistants to lift the bundl
 
 I could have called Hasan. I could have offered to settle the count. The owner knew me as Jamil's troublesome young kinsman, and a word from me might have made him pay simply to end the quarrel. I was already thinking how useful that would be. Sulad would have his share and I would have done something for him after so long apart.
 
-Instead I asked the steersman whether he had kept the cord from the upper landing.
+I had my mouth open to call for Hasan when the boy scrambled up beside me. "Let me through. I know where he eats."
 
-He looked at me. "What cord?"
-
-"The one used to mark the bundle they took off. You said the man accepted it."
-
-"He cut his own length from the binding."
-
-"Then there may be a piece still on the boat."
-
-The boy who had nearly fallen into the water crouched by the stern. He drew a short cord from beneath a mat. One end had been cut clean. The other still held the knot by which the bundle had been fastened.
-
-"That proves a cord was cut," the owner said.
-
-"Yes," I answered.
-
-He looked disappointed. He had expected me to say it proved his man had taken the timber.
-
-"Can you tell whether it was cut above the bend?" I asked the steersman.
-
-"I can tell you who cut it. He can tell you why."
-
-The owner sent one of his assistants to the upper landing. The man went reluctantly, looking back at the timber in the water. We waited. The tide began to lift the submerged bundle, and the steersman pulled it against the side so it would not strike the planks.
+The steersman held out the strip. Sulad nodded and the boy tucked it into his belt. The owner made one of his assistants go with him. The tide began to lift the submerged bundle, and the steersman pulled it against the side so it would not strike the planks.
 
 Sulad took a seat on the lower step. I sat two boards above him. We had crossed a sea together. Now I did not know whether I was welcome beside him.
 
@@ -156,7 +136,7 @@ I could name Mara and the child she had carried. I could name the man who had be
 
 "I was."
 
-He touched the end of the strip tied to his belt.
+Sulad scraped a streak of charcoal from the heel of his hand.
 
 "One man said you were dead. Another said the ruler had paid to bring you back. They both spoke as though they had stood beside you."
 
@@ -180,7 +160,7 @@ I almost told him that I had been trusted with larger work before the foreign sh
 
 "Then you have learned something."
 
-The assistant returned with a thin man who had mud on his calves. He was the owner's receiver at the upper landing. He said he had taken one bundle and put it beneath a shed because the bank was too low to hold the whole load.
+The boy came back with the strip. Behind him came the assistant and a thin man who had mud on his calves. He was the owner's receiver at the upper landing. He said he had taken one bundle and put it beneath a shed because the bank was too low to hold the whole load.
 
 "Did you tell them it was received?" the owner asked.
 
@@ -194,9 +174,9 @@ The owner stared at him. He had spent half the morning disputing a bundle his ow
 
 "Then count it," Sulad said.
 
-The owner took the strip from the steersman, called for his measuring cord, and counted the seven bundles at the lower landing. He sent his receiver back to measure the eighth. He would pay for eight if it matched the others. The steersman demanded payment for the time lost while they waited. The owner refused that part. They argued over the number of hands needed to lift the wet timber, and in the end agreed that the owner would supply two men from his yard.
+The boy held the strip while the owner called for his measuring cord and counted the seven bundles at the lower landing. He sent his receiver back to measure the eighth. He would pay for eight if it matched the others. The steersman demanded payment for the time lost while they waited. The owner refused that part. They argued over the number of hands needed to lift the wet timber, and in the end agreed that the owner would supply two men from his yard.
 
-Sulad did not thank me. I was glad he did not. I had asked a question that could be answered. He and the others had kept the bargain from being rewritten.
+The boy gave Sulad his strip back. There was mud up his legs. I moved over on the step so he could sit down.
 
 When the owner went to fetch the payment, Sulad stood.
 
@@ -272,17 +252,17 @@ I stepped beneath the roof and shook water from my sleeves. Laila saw the board 
 
 "Another question?"
 
-"A message from the junk's master. The man who was hurt has eaten the rice you sent. His master says he cannot pay until his cargo is counted."
+"The man ate your rice."
 
-"I had expected that."
+"All of it?"
 
-"He asked me to tell you he has not forgotten."
+"The master only said he ate."
 
-"Did he ask you to promise it for him?"
+She took the board by its dry edge. "And what does he say about paying?"
 
-"No."
+"When his cargo is counted."
 
-"Good. Put the board there. Keep it out of the water."
+"Then I had better feed the people in this house tonight with what I have. Put that down out of the wet."
 
 I set it beside a basket of bindings. The rain was falling hard enough that the yard beyond the eaves had become a pale moving sheet. I had meant to leave as soon as I delivered the message. The water was already over the top of my sandals.
 
@@ -376,7 +356,7 @@ I had been relieved to leave the burned houses. I had wanted the ruler to hear t
 
 "I was glad to come back alive."
 
-She nodded. It was not the answer she had been waiting for, but she let it stand.
+She nodded. I could hear the last of the water from the roof hitting the jars.
 
 "While the ships were in the harbor, the guards asked for more food," she said. "Some came with orders. Some came with nothing but a loud voice. I fed the men whose duty I could confirm. Others went to their own households. They were angry."
 
