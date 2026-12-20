@@ -1322,7 +1322,15 @@ Three mornings passed before the boat to the traps was ready.
 
 On the first, its owner found another wet seam after the hull had been lowered. On the second, the man who was to row with him was called to help carry a sick child to his mother's house. On the third, the resin held when they pushed the boat into the shallows and let it rest there until the sun stood above the palms.
 
-I had gone to the landing each morning. On the third morning the cousin had already put his paddle aboard. I had brought enough food for myself this time.
+On the first morning I took Ruma's offer to the fish stall. Nasir's sister had a fish open on her board and scales along one arm.
+
+"Has the man at the traps answered me already?"
+
+"The boat hasn't gone."
+
+"Then tell Ruma to take her rice. When I hear what the man says I'll know what to ask next."
+
+I went back to Ruma with scales stuck to my feet. On the third morning the cousin had already put his paddle aboard. I had brought enough food for myself this time.
 
 Nasir's sister came on the third day with a small board wrapped in cloth. She had written no words herself. The marks were those she had made with the boy and his mother to distinguish the first inquiry from the second. She carried a little packet of dried fish for the rowers and a separate portion for the man at the traps if he agreed to speak.
 
