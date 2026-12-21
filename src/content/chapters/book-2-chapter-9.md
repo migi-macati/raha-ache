@@ -1304,7 +1304,7 @@ She lifted the jar I had left outside and checked that it was clean.
 
 "If you want someone to take you across the water," she said, "let him know the man he is taking. I cannot give him a better one with my words."
 
-I asked her for the boat owner's name. She told me, but I did not put it on Hasan's board. It was a lead for my own passage, not a commitment from anyone.
+"Naim," she said when I asked his name. "His baskets have a black binding."
 
 As I went down the path, Ruma called after me.
 
@@ -1524,7 +1524,7 @@ She took her basket and walked toward the eaves. I watched her go. I could not p
 
 Ruma returned late in the afternoon with a bundle of baskets balanced across her boat. She had gone upriver and back on the same tide, collecting part of the payment she was owed. Her crew unloaded the baskets before she stepped ashore. She saw me beside the posts.
 
-"The owner I told you about has sent word," she said.
+"Naim has sent word," she said.
 
 "Is he coming?"
 
@@ -1532,11 +1532,11 @@ Ruma returned late in the afternoon with a bundle of baskets balanced across her
 
 "Will he speak to me?"
 
-"If you are here. I told him you wanted to ask."
+"He asked me what happened to Hamzah's boat."
 
-"Thank you."
+"What did you tell him?"
 
-"Do not thank me for a place he has not given you."
+"That you'd be at the landing."
 
 She handed me a small bundle of cord to carry up to the storehouse. I took it. She went back to her crew to count the baskets.
 
