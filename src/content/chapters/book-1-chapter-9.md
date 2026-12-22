@@ -52,7 +52,11 @@ I had little left with which to pay. I looked at Sulad. He had filled the jar an
 
 “You can keep it where I put it,” she answered.
 
-Her brother wedged a piece of wood against its base. He drew the cargo covering across the mats and told me to lift the edge while he passed a cord beneath. I pulled when the cloth caught. He tapped my wrist.
+I reached for the flat stone Sulad carried tucked into his belt. He caught my fingers.
+
+“Find one of your own.”
+
+Her brother had a wedge of wood. He knocked it against the base of the jar with his heel. He drew the cargo covering across the mats and told me to lift the edge while he passed a cord beneath. I pulled when the cloth caught. He tapped my wrist.
 
 “Up. Not toward you.”
 
