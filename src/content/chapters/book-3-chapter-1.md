@@ -130,7 +130,7 @@ I opened my mouth. He had spoken without cruelty. He did not know what answer he
 
 He drew the leaf cover over the fish. "Then ask the people who are."
 
-He turned his craft toward the bank. The paddlers leaned into their work. Within moments they were smaller than the basket they had carried.
+He turned his craft toward the bank. The paddlers leaned into their work. I could still see one of the leaves trembling where the fish lay under it.
 
 Sulad had stopped mending. He watched them go.
 
@@ -140,7 +140,7 @@ Sulad had stopped mending. He watched them go.
 
 "Then you have learned one thing."
 
-I could have struck him for how little he made of it. He had been away as long as I had. His old work had been on the water, among men who moved from landing to landing. If anyone should have been afraid that the names he knew were gone, it was Sulad.
+I wanted to ask when a man from his own bank had last called out his name. I was angry enough to get as far as turning around. He was looking past me at the nets.
 
 "Do you remember the red post?" I asked.
 
@@ -364,7 +364,7 @@ I felt heat rise in my face.
 
 I had said it because three sounded safer than one. I had counted Sulad among my people as easily as I counted my own hands.
 
-"Then I ask you to come as yourself," I said.
+"How far do you want to come?" I asked.
 
 He looked at the shore. "I will come to the lower landing. After that I may go another way."
 
@@ -374,9 +374,13 @@ Isan was leaning against the mast. I turned to him.
 
 "To help you ask for a place to sleep," he said. "If I can understand the people who answer. If they speak among themselves and do not wish me to hear, I cannot make them."
 
-The woman watched this exchange with an expression I could not read.
+The woman laid three fingers on the lid of her box. "Do you want the paddlers to wait while you look for this house?"
 
-"Three people," she said, "with separate reasons for coming. That is easier to understand."
+"What would it cost to keep them?"
+
+She told me.
+
+"Just the fare there," I said.
 
 She told us that a small boat would take us to the lower landing at the next safe turn of the tide. We would pay its paddlers. We would not enter any storehouse or dwelling without an invitation. If we wanted a hearing about a household, we would find the person responsible for that household and ask.
 
@@ -412,13 +416,13 @@ Harun ordered the cloth returned to the hold. He told the steersman to keep the 
 
 I wanted to argue that Siripada's name might make someone listen. It might. It could also make the people on shore wonder what kind of man needed a distant ruler's seal before he could ask for his mother's house.
 
-I took the knife from my belt and laid it beside my sleeping mat. The letter stayed wrapped. I counted the coin I had left, then put away half for the passage back to the boat. The other half would pay the paddlers and perhaps a meal. I had imagined arriving with gifts. I would begin by paying a fare.
+I took the knife from my belt and laid it beside my sleeping mat. The letter stayed wrapped. I tied half my coin into a corner of my cloth for the fare back, whenever we could find a boat. I could have paid the paddlers to wait with what I had spent on the water jar.
 
 Sulad sat near the bow, looking toward the lower nets. He had not spoken since the woman's boat departed.
 
-"Did you know the man she named?" I asked.
+"You knew the older son's name," I said.
 
-"I knew his father. I thought he would still be working."
+"I used to hear his father calling him in off the nets. I thought I'd hear him doing it today."
 
 "She said he was alive."
 
@@ -482,7 +486,7 @@ Sulad looked downstream, where the net workers were lifting their lines out of t
 
 "I will find you if I need you."
 
-He took the little wrapped stone from his belt and went toward the nets. I watched him until he disappeared behind a roof. He had carried that weight all the way from Burné. I had asked him to return with me, and only now understood that we had come back for different things.
+He took the little wrapped stone from his belt. Once I had tried to wedge a jar with it. He turned it over in his palm and went toward the nets.
 
 Isan followed me along the path. The guide came behind us, stepping aside whenever a porter approached with a load. Nobody bowed. Twice we had to wait while a pair of men carried long poles between them. Their work was more urgent than my arrival.
 
@@ -644,7 +648,7 @@ I could have told her why. I could have described the crossings, the work in Bur
 
 She said it with the weariness of someone who had answered the same question too often. I had meant to discover whether the house had been stolen. I was learning that the people inside had found a way to survive under terms they did not wholly choose.
 
-A child appeared at the doorway with a torn strip of matting. She asked Amaya whether to cut it again or use the short pieces. Amaya took it, pulled at the damaged edge and told her to save the sound fibers. The child returned inside. Amaya had not asked my permission to interrupt our talk. It had not occurred to her that she should.
+A child appeared at the doorway with a torn strip of matting. She asked Amaya whether to cut it again or use the short pieces. Amaya took it, pulled at the damaged edge and told her to save the sound fibers. I had drawn breath to speak over the child. Amaya waited until the girl had found the edge herself. She went back inside with the strip.
 
 I drank the water. It tasted faintly of the jar.
 
@@ -712,7 +716,7 @@ At the edge of the yard I turned back. The stump of the tamarind tree stood in t
 
 I looked up. Above the doorway, one beam was darker than the rest. Its grain curved where a branch had grown.
 
-The house had kept part of the tree. It had needed the rest of it gone.
+From the doorway its shadow fell across the path. I put my foot in it before I went.
 
 Amaya picked up her basket and called the girls back to their work. I went down the path with Isan. The guide was waiting where we had left him. He did not ask whether I had found my family.
 

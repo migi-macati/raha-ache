@@ -774,7 +774,7 @@ I put my proposal before them. Harun would keep his cargo and his authority over
 
 "That is worth hearing. It may no longer be worth following."
 
-Tamin said he could carry water to the outer islands and return with a cargo of salt. He would not go all the way to Maynila. Harun asked whether Tamin could accompany him as far as the northern stopping place, so the two vessels could exchange supplies if one lost a jar. Tamin looked at his steersman, who shook his head.
+Tamin said he could carry water as far as the outer islands, where he had salt to sell. He would not go all the way to Maynila. Harun asked whether Tamin could accompany him as far as the northern stopping place, so the two vessels could exchange supplies if one lost a jar. Tamin looked at his steersman, who shook his head.
 
 "Not unless we have enough water for our own return," Tamin said.
 
