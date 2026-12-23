@@ -36,7 +36,7 @@ Below the steps the tide had uncovered the mud around the posts. Small crabs cam
 
 "I could ask."
 
-"Ask the first owner whether he has finished the journey I paid for. If he has not returned, another boat may only bring back the same empty water."
+"My brother went out in one boat. The man who went to ask about him is out in another. Which one would you send them after?"
 
 I had come to help her with the names. I was already trying to give her a voyage.
 
@@ -108,29 +108,9 @@ The owner looked at the measuring cord. He told his assistants to lift the bundl
 
 I could have called Hasan. I could have offered to settle the count. The owner knew me as Jamil's troublesome young kinsman, and a word from me might have made him pay simply to end the quarrel. I was already thinking how useful that would be. Sulad would have his share and I would have done something for him after so long apart.
 
-Instead I asked the steersman whether he had kept the cord from the upper landing.
+I had my mouth open to call for Hasan when the boy scrambled up beside me. "Let me through. I know where he eats."
 
-He looked at me. "What cord?"
-
-"The one used to mark the bundle they took off. You said the man accepted it."
-
-"He cut his own length from the binding."
-
-"Then there may be a piece still on the boat."
-
-The boy who had nearly fallen into the water crouched by the stern. He drew a short cord from beneath a mat. One end had been cut clean. The other still held the knot by which the bundle had been fastened.
-
-"That proves a cord was cut," the owner said.
-
-"Yes," I answered.
-
-He looked disappointed. He had expected me to say it proved his man had taken the timber.
-
-"Can you tell whether it was cut above the bend?" I asked the steersman.
-
-"I can tell you who cut it. He can tell you why."
-
-The owner sent one of his assistants to the upper landing. The man went reluctantly, looking back at the timber in the water. We waited. The tide began to lift the submerged bundle, and the steersman pulled it against the side so it would not strike the planks.
+The steersman held out the strip. Sulad nodded and the boy tucked it into his belt. The owner made one of his assistants go with him. The tide began to lift the submerged bundle, and the steersman pulled it against the side so it would not strike the planks.
 
 Sulad took a seat on the lower step. I sat two boards above him. We had crossed a sea together. Now I did not know whether I was welcome beside him.
 
@@ -156,7 +136,7 @@ I could name Mara and the child she had carried. I could name the man who had be
 
 "I was."
 
-He touched the end of the strip tied to his belt.
+Sulad scraped a streak of charcoal from the heel of his hand.
 
 "One man said you were dead. Another said the ruler had paid to bring you back. They both spoke as though they had stood beside you."
 
@@ -180,7 +160,7 @@ I almost told him that I had been trusted with larger work before the foreign sh
 
 "Then you have learned something."
 
-The assistant returned with a thin man who had mud on his calves. He was the owner's receiver at the upper landing. He said he had taken one bundle and put it beneath a shed because the bank was too low to hold the whole load.
+The boy came back with the strip. Behind him came the assistant and a thin man who had mud on his calves. He was the owner's receiver at the upper landing. He said he had taken one bundle and put it beneath a shed because the bank was too low to hold the whole load.
 
 "Did you tell them it was received?" the owner asked.
 
@@ -194,9 +174,9 @@ The owner stared at him. He had spent half the morning disputing a bundle his ow
 
 "Then count it," Sulad said.
 
-The owner took the strip from the steersman, called for his measuring cord, and counted the seven bundles at the lower landing. He sent his receiver back to measure the eighth. He would pay for eight if it matched the others. The steersman demanded payment for the time lost while they waited. The owner refused that part. They argued over the number of hands needed to lift the wet timber, and in the end agreed that the owner would supply two men from his yard.
+The boy held the strip while the owner called for his measuring cord and counted the seven bundles at the lower landing. He sent his receiver back to measure the eighth. He would pay for eight if it matched the others. The steersman demanded payment for the time lost while they waited. The owner refused that part. They argued over the number of hands needed to lift the wet timber, and in the end agreed that the owner would supply two men from his yard.
 
-Sulad did not thank me. I was glad he did not. I had asked a question that could be answered. He and the others had kept the bargain from being rewritten.
+The boy gave Sulad his strip back. There was mud up his legs. I moved over on the step so he could sit down.
 
 When the owner went to fetch the payment, Sulad stood.
 
@@ -272,17 +252,17 @@ I stepped beneath the roof and shook water from my sleeves. Laila saw the board 
 
 "Another question?"
 
-"A message from the junk's master. The man who was hurt has eaten the rice you sent. His master says he cannot pay until his cargo is counted."
+"The man ate your rice."
 
-"I had expected that."
+"All of it?"
 
-"He asked me to tell you he has not forgotten."
+"The master only said he ate."
 
-"Did he ask you to promise it for him?"
+She took the board by its dry edge. "And what does he say about paying?"
 
-"No."
+"When his cargo is counted."
 
-"Good. Put the board there. Keep it out of the water."
+"Then I had better feed the people in this house tonight with what I have. Put that down out of the wet."
 
 I set it beside a basket of bindings. The rain was falling hard enough that the yard beyond the eaves had become a pale moving sheet. I had meant to leave as soon as I delivered the message. The water was already over the top of my sandals.
 
@@ -376,7 +356,7 @@ I had been relieved to leave the burned houses. I had wanted the ruler to hear t
 
 "I was glad to come back alive."
 
-She nodded. It was not the answer she had been waiting for, but she let it stand.
+She nodded. I could hear the last of the water from the roof hitting the jars.
 
 "While the ships were in the harbor, the guards asked for more food," she said. "Some came with orders. Some came with nothing but a loud voice. I fed the men whose duty I could confirm. Others went to their own households. They were angry."
 
@@ -512,7 +492,7 @@ A servant brought a mat and set it on the dry ground. We sat where the workers c
 
 "Can you tell me what was paid for you?"
 
-"I saw gold brought aboard. I did not hear the bargain."
+"A man opened a cloth on deck and showed me gold. I didn't see what he did with it after that."
 
 "Can you tell me who gave it?"
 
@@ -538,7 +518,7 @@ I had hoped he would tell me who had paid. I had hoped, too, that he would say t
 
 "I know."
 
-Siripada lifted the bowl and drank. The carpenters above us struck a new peg into place. Three blows sounded firm. The fourth made a different noise. The man with the mallet stopped, withdrew the peg, and looked into the hole before choosing another.
+Siripada finished the water. I had been waiting for him to offer me some. A servant took the bowl away.
 
 "You came to Burné with a story about the home you had lost," Siripada said. "You have told that story to my household, to merchants and to men who might carry your words. You have now been away long enough that the place may have changed again."
 
@@ -604,7 +584,7 @@ Siripada's face changed. He had been patient with me, but I had begun to ask as 
 
 "Over what voyage?"
 
-I had no answer. The carpenter above us drove the replacement peg home. This time the sound did not change.
+Jamil held his board against his knee. I could just see the cuts along one edge.
 
 Jamil opened the board he carried. It held the names of boats with work already agreed. Beside each were cuts for the owner, the cargo and the hands.
 
@@ -632,7 +612,7 @@ I could have said I would restore what had been taken. I could have said I would
 
 Siripada stood. Jamil rose with him, and I followed. The ruler placed a hand against the new crosspiece and tested it. It held.
 
-"You do not have to answer today," he said. "If you stay, there is work. If you go, bring me terms that other people have accepted. Do not ask me to call a wish a ship."
+"You do not have to answer today," he said. "If you stay, there is work. If you go, bring me terms that other people have accepted. Jamil will know where to find me."
 
 He went up the steps into the house. Jamil stayed until the carpenters had begun clearing the old timber.
 
@@ -650,17 +630,13 @@ He went up the steps into the house. Jamil stayed until the carpenters had begun
 
 "Good. There is a place in my yard tomorrow if you wish to work. I will not hold it open forever while you ask about a northbound passage."
 
-He left me beside the discarded crosspiece. Its painted face looked sound where the sun touched it. I turned it with my foot and saw the split running almost to the middle.
-
-I had been offered two places. One had a roof, work I knew how to do, and people who would count whether I arrived. The other had no hull beneath it yet. I had wanted the second to look like a command. Siripada had made me see how much of it I still had to ask for.
-
-I went toward the landing to find the owner Ruma had mentioned. I did not know whether he had arrived. I knew I would have to let him answer before I counted his boat.
+Jamil followed Siripada up the steps. I nearly called after him to keep the place in his yard for me. Instead I went down to the landing in the good cloth he had given me, to wait for a man with fish baskets.
 
 * * *
 
 The owner came after the market, when the boats that had brought vegetables were already leaving with their baskets empty.
 
-Ruma pointed him out from the landing. He was kneeling beside a low cargo vessel, drawing a cord beneath its bow while two men held the other end on the bank. The hull had been dragged high enough to show a pale scrape where the bottom had touched stone. A boy with a pot of resin stood behind him.
+I saw the black bindings on his empty baskets before Ruma pointed him out. He was kneeling beside a low cargo vessel, drawing a cord beneath its bow while two men held the other end on the bank. The hull had been dragged high enough to show a pale scrape where the bottom had touched stone. A boy with a pot of resin stood behind him.
 
 "That is Naim," she said. "He goes toward the mouth."
 
@@ -734,9 +710,7 @@ I named the amount of coin I still had. Harun looked at the sail on the ground.
 
 "Then it may help us speak when we arrive. It will not feed the crew on the way home."
 
-I thought of the gold carried to the foreign ships. The merchant still claimed it had come from his chest. I had seen the metal and wanted, for an instant, to spend it again. I told Harun that the payment was disputed.
-
-"Then it is not yours to offer," he said.
+I had told Siripada I wanted to go home. Here was a man with a sail to mend before he could get home himself. I put my coin away.
 
 He turned to a jar with a hairline crack near its foot. He tapped it once and handed it to a worker.
 
@@ -746,23 +720,17 @@ The worker said there were only four sound jars left. Harun told him to count ag
 
 I returned to Naim at the lower landing. His men had lifted the bow higher. He had sent the boy to borrow a wedge from a carpenter. He listened while I described Harun's offer, which was no offer yet.
 
-"Harun will not risk his whole cargo for you," Naim said.
+He gave me a mallet and pointed to a block beneath the hull. We struck it into place while the others steadied the boat. When it held, he walked around the bow to see whether the weight had settled evenly.
 
-"I know."
+"Ruma said to ask you about Hamzah."
 
-"Do you?"
+I still had his mallet. "I told him he could take his boat through the cut. He asked if Jamil had said so."
 
-He gave me a mallet and pointed to a block beneath the hull. We struck it into place while the others steadied the boat. When it held, he let go and walked around the bow to see whether the weight had settled evenly.
+"Had he?"
 
-"Why do you want to take armed men?" he asked.
+"He'd told us to stay together. I let Hamzah think the word came from him. They took his boat. There's a man from it we can't find."
 
-"I want people I can trust."
-
-"That is a different answer."
-
-"I may not be welcomed in Maynila."
-
-"Then you must decide what you will do if you are refused."
+Naim put his hand out for the mallet. "And when you get to your river, whose word will you give Harun?"
 
 I had told Siripada I would speak to the people there. I had not told Harun how I would keep a quarrel from becoming another Laoe.
 
@@ -806,7 +774,7 @@ I put my proposal before them. Harun would keep his cargo and his authority over
 
 "That is worth hearing. It may no longer be worth following."
 
-Tamin said he could carry water to the outer islands and return with a cargo of salt. He would not go all the way to Maynila. Harun asked whether Tamin could accompany him as far as the northern stopping place, so the two vessels could exchange supplies if one lost a jar. Tamin looked at his steersman, who shook his head.
+Tamin said he could carry water as far as the outer islands, where he had salt to sell. He would not go all the way to Maynila. Harun asked whether Tamin could accompany him as far as the northern stopping place, so the two vessels could exchange supplies if one lost a jar. Tamin looked at his steersman, who shook his head.
 
 "Not unless we have enough water for our own return," Tamin said.
 
@@ -1288,7 +1256,7 @@ Harun asked whether I had brought my gear. I showed him the small bundle at my f
 
 "Then we can go," he said.
 
-The steersman waited for Harun's order. The crew had the lines in their hands. I looked back toward the houses, the yards, the palace roofs beyond them. Somewhere inside those streets were people whose names I had learned because they needed something from me. They would continue to need it after I was gone. I had left their questions with people who could answer them. That was the most I had done.
+The steersman waited for Harun's order. The crew had the lines in their hands. I looked back toward the houses, the yards, the palace roofs beyond them. From here I could not pick out Laila's yard. The grain would come in before dark. I caught myself hoping the new hand would count a basket twice, just so that for a moment she might wish I had stayed.
 
 Harun asked me where I wanted the first message sent if we reached the northern coast.
 
