@@ -1052,7 +1052,7 @@ He went back to the damaged cloth.
 
 "Ask the woman at the landing. She knows who needs what."
 
-I took the gifts ashore. Isan came with me, carrying his own bag. Sulad chose to remain at the lower nets for the evening. He said he had found a man who would pay him to help lift a boat at first light.
+I tucked the letter tube into my rolled mat and took it ashore with the gifts. Isan came with me, carrying his own bag. Sulad chose to remain at the lower nets for the evening. He said he had found a man who would pay him to help lift a boat at first light.
 
 "Will you stay on this shore?" I asked.
 
@@ -1206,7 +1206,7 @@ The man with the knife pointed toward the river. "We were told a ruler from Burn
 
 "Let us see it."
 
-I had left the letter wrapped in the tool room. I could have fetched it. I could have held the seal before them and hoped they would be impressed by a name from another shore.
+The door behind me still stood ajar. Three steps would have put the tube in my hand. I wanted the man to see my grandfather’s seal. Then he might send for someone who could read it, and the first words anyone heard about me on my own bank would be my grandfather’s.
 
 "What would it prove to you?" I asked.
 
@@ -1426,6 +1426,6 @@ The last light lay across the river. Boats were returning to the shelter, each o
 
 I had thought of home as a place that would wait for me. It had been a place where people worked, argued, repaired roofs and made promises in my absence. My mother had known that before I did.
 
-I went back to the tool room and put my remaining gifts beside the mat. Tomorrow I would ask the keeper what work she had. I would ask Amaya who else had heard my mother's instructions. I would wait for the man from the far bank without sending for Harun's letter.
+In the tool room I set my bundle down. There was still a square in the cloth where the little box had pressed against it. Tomorrow I would ask the keeper what work she had.
 
 I still wanted Maynila. I had not stopped wanting it. But the river had given me three nights and the chance to be heard. I could begin there.
