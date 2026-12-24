@@ -1124,9 +1124,9 @@ I went back with a dry mat and a portion of food from my supper. The woman accep
 
 "It belongs to the people who gave it to you," she said. "Bring boards."
 
-The broken platform stood above the mud, one side hanging loose. The child was asleep in a neighbor's house. I watched the water rise around the posts I had helped pull apart.
+The broken platform stood above the mud, one side hanging loose. Through the neighbor’s doorway I could see the boy asleep on his side. His basket stood beside him, upside down.
 
-For nine weeks I had been trying to make a way into Maynila. By evening I had made a family afraid to sleep beside its own river.
+I took the mat back to the hall. It was dry. I had carried it there and back without once asking the woman where she meant to sleep.
 
 * * *
 
@@ -1184,13 +1184,11 @@ The narrow-boat owner spoke for the first time.
 
 "I also want my brother paid for the day. He lost the trip he could have made."
 
-Her brother looked uncomfortable. He had been paid by her for the morning, and he did not like being discussed as a loss.
+"She paid me for the morning," her brother said. "I could have earned the rest up at the market."
 
-"You can pay him yourself," he told me.
+I turned to his sister. "Then what do I owe you?"
 
-"She already did," I said. "I owe her."
-
-"That is between you and her," he said.
+He put his palm on the board between us. "I'm sitting here."
 
 Dala looked from one of us to the other.
 
@@ -1222,7 +1220,7 @@ The representative shrugged.
 
 "You cannot open your landing while we hold the turn."
 
-He was right. That morning I had tried to change that fact by force, though I had called it something else.
+He was right. Yesterday I had been glad when the brother let me take a line over the side. I had heard the word yes and let myself forget what his sister had said on the steps.
 
 I turned to Dala.
 
@@ -1390,7 +1388,7 @@ When the meeting ended, I walked with Amaya toward the hall.
 
 "Some of them will not come again."
 
-She meant the workers from the family whose path I had blocked. They had not returned.
+I thought of the two men who had carried the beam. The last time I had seen them together they were walking out behind the girl whose path I had blocked.
 
 I stopped beside the repaired rail. Beyond it the river was dark. I could hear the carpenter's daughter speaking to Dala at the new rack.
 
@@ -1536,7 +1534,7 @@ I wanted to say I had paid the carpenter. She knew that.
 
 "I will bring a complaint to Ache," she said, "because he is the one who pulled the rope. I do not know yet whether I will trust his answer."
 
-The keeper nodded as if this were a complete response.
+The keeper waited. Dala sat down again.
 
 Banu asked whether anyone who had worked at the hall wished to object. The daughter from the family whose path I had blocked came forward. She had not returned to work. She said the timber was gone from the path but the ground beneath it had been left rutted. She would not let her younger brothers carry fish there until the footing was repaired.
 
@@ -1586,7 +1584,7 @@ Amaya stopped at the threshold.
 
 She stepped inside. I followed.
 
-There was no empty throne. The place where I remembered my father's seat held a low bench with a repaired leg. A basket of cord lay beneath it. I sat and waited while a porter brought in a question about a load that had been left at the wrong landing.
+The low bench had a repaired leg. I could sit where my father had sat if I put one foot on either side of a basket of cord. I was still trying to get comfortable when a porter came in about a load left at the wrong landing.
 
 I asked him to begin again from the moment he took the cargo aboard.
 
