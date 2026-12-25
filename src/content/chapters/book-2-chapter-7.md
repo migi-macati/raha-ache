@@ -58,9 +58,9 @@ She went back to the seam. I walked to Tahir and asked what he could carry. He l
 
 "Water is heavy when it stays in a jar. Heavier when it is in my boat."
 
-He called to his crew to shift a basket and showed me how little room remained. I thanked him. He watched me return to Ruma, perhaps to see whether I would report his answer correctly.
+He called to his crew to shift a basket and showed me how little room remained. I thanked him. From his deck I could see Ruma waiting for me to bring her the answer.
 
-The new order had made me responsible for keeping goods and messages together on the routes toward Luzon. The ruler had said that the owners must agree to each voyage. I had repeated those words to myself often enough to think I understood them. That morning I had three boats on the list and could not make the first one leave.
+There were three boats on my list for the routes toward Luzon. The ruler had given me the work of keeping them together. I had already begun to wish he could see me on a different morning.
 
 Jamil came down the landing with Hasan's clerk. The clerk carried two wrapped messages and a board with the names of the men who had promised to carry them. Jamil saw the jar on shore.
 
@@ -146,9 +146,9 @@ Safi gave him a small coin from his own pouch. "Show us where you stood."
 
 The boy smiled and ran ahead.
 
-I asked Safi why he had paid him.
+I asked Safi why he had paid him when Jamil had kept his money.
 
-"He has shown us where he was," Safi said. "That may be worth more than what he thinks he saw."
+"Look how fast he goes for me," Safi said. I had to lengthen my stride to keep up.
 
 The shore path was crowded. Two women were selling fish from shallow baskets. A man carried lengths of timber over one shoulder, calling for people to move before he struck them. Between houses I caught glimpses of the harbor: low hulls, poles, a woven sail drying on a frame, the broken reflection of the sun.
 
@@ -188,7 +188,7 @@ The boy looked at the mark in the wood.
 
 "Because they were trying to move the junk around it. The men on the tall ship shouted. The junk men shouted back. No one moved."
 
-The report had changed. A ship that would not turn was a curiosity. A junk unable to clear it might stop the passage of other vessels, and angry men could mistake an ordinary maneuver for a threat.
+The boy put his heel on the fresh mark the pole had made.
 
 "Did anyone understand the shouting?" I asked.
 
@@ -236,7 +236,7 @@ He pointed farther along the line of houses, where the river opened toward the w
 
 There was another high hull beyond the first. I had mistaken its dark side for a warehouse standing on piles. Now a strip of water showed between it and the shore, and above it I could see a second forest of spars.
 
-I had thought we were trying to understand one stranger's boat. We had not even counted them correctly.
+I had been looking straight at it.
 
 ---
 
@@ -308,7 +308,7 @@ The third seller left in disgust. He had not been asked to remain.
 
 The woman scooped the dry salt into a new vessel and pushed the wet part aside. She said she had seen one stranger look toward the houses on the water with an expression she could not read. He might have been amazed. He might have been counting them. She had kept selling.
 
-I thought of the woman at Laoe who had lost her fish store. A man from Burné might have looked at her house before setting it alight. If she had survived to tell the story, she would not have called him merely curious.
+At Laoe the woman who kept the fish store had asked Jamil what the families were going to eat. I remembered the grip she had on my wrist when she saw her sister’s bracelet.
 
 "Have you heard of Laoe?" I asked.
 
@@ -320,19 +320,15 @@ The salt seller stopped sorting.
 
 "I know who you are."
 
-Her voice gave me no place to stand. I wanted to tell her that I had helped carry a child out of the fire. I could have told her about the disputed goods and the names we had taken. None of it would change what she knew.
+She tipped the last of the dry salt into her jar. I had been about to tell her about the boy we carried out from under the beam. She was already looking over my shoulder.
 
-She turned back to the salt.
+"Is that boat coming in?"
 
-"Then you know a stranger can come to buy and come again with men," she said.
+I turned. The man in the stern was holding up a chicken by the feet.
 
-"Yes."
+"He took two out," she said. "I want to know what he got for the other one."
 
-"And you know a man can tell himself he has been sent for a good reason."
-
-"Yes."
-
-"Ask them what reason they have. Then ask the people who must live here after they go."
+She went down to meet him, leaving me with the wet salt and the thing I had wanted her to know about me.
 
 I could not ask the foreigners anything from that landing. The man who spoke to the western traders had not come ashore that day, and the harbor watchman would not send a boat into their anchorage without the ruler's permission.
 
@@ -562,7 +558,7 @@ I watched Jamil decide what to do with an answer that had already begun to grow 
 
 Safi went at once. He did not wait for me to approve the order.
 
-I stayed beside Ruma's boat while the men finished lashing its load. A breeze came down the channel and moved the loose end of the cover. Tahir's messenger sat on a basket, holding the wrapped letter between his knees. He had been ready to leave since morning.
+I stayed beside Ruma's boat while the men finished lashing its load. A breeze came down the channel and moved the loose end of the cover. Tahir's nephew sat on a basket beside the cover where his uncle had stowed the message. He had been ready to leave since morning.
 
 "Are we going?" he asked.
 
@@ -572,7 +568,7 @@ I stayed beside Ruma's boat while the men finished lashing its load. A breeze ca
 
 "It will be later than we hoped."
 
-He looked down at the cloth. "That is not the same thing."
+He pressed his heel against the basket. "That is not the same thing."
 
 I had no answer.
 
@@ -678,7 +674,7 @@ Tahir pulled him clear. The injury was shallow along two fingers, yet the nephew
 
 "You can carry it with the other hand."
 
-The nephew climbed onto the landing, holding the wrapping against his chest. Ruma sent one of her crew to help him. She did not ask me whether the man needed help.
+The nephew climbed onto the landing, holding the wrapping against his chest. Ruma sent one of her crew after him with a strip of cloth.
 
 I looked at the water in Tahir's hull. We had moved the boat to protect it. It now sat aground, with its message delayed and one crewman's hand cut.
 
@@ -782,27 +778,21 @@ Ruma caught my sleeve.
 
 She pulled me behind a post. A line of people was already moving up the shore path, carrying baskets, children and bundles they had not stopped to tie. A woman shouted for her husband. He was on a boat outside the landing, too far away to hear.
 
-Tahir had climbed back onto his grounded hull. He was taking off the last of the rice. The youngest man was still bailing.
+Tahir stood under the eaves looking down at the last of his rice. The bowl was still in my hand. I set it beside the fish woman's feet.
 
-"Leave it," Tahir told him. "The water can have what we cannot carry."
+"Let it go," Tahir said when his youngest man started down again. "The water can have what we cannot carry."
 
-The boy hesitated, then put the bowl down and climbed out. Tahir handed me the wrapped message.
+His nephew had the message tucked under his good arm. Ruma's man was trying to bind the cut fingers. Each time he pulled the strip tight, the wrapping slipped a little farther.
 
-"Give this to Hasan's clerk," he said. "Tell him I have not sailed."
+"Let me take it to the clerk," I said.
 
-"I will."
+"Hold the end for him."
 
-"And tell him my nephew's hand was hurt because I moved the boat."
+I held the strip. When the knot was tied the nephew went up to the storehouse himself. Tahir called after us. "Tell him why we stayed."
 
-"Because I asked you to."
+The nephew laid the message on the clerk's board. "We're aground. Ache asked us to move inshore. My uncle agreed."
 
-"He can hear both."
-
-I carried the message up the landing and found the clerk beneath the eaves of a storehouse. He took it and checked the binding. The outer cloth was damp but the inner wrapping held. He made a mark on his board and asked whether Tahir's boat could still leave.
-
-"Not this tide," I said.
-
-He did not ask whether I was ashamed. He had another message to protect.
+I had been getting the words ready all the way up the landing. They sounded worse now that someone else had said them. The clerk checked the damp wrapping and marked the delay.
 
 Jamil was speaking to the harbor men near the storehouse. They had reports from three landings, each describing a different part of the attack. One said the strangers had taken a junk. Another said a junk had driven itself ashore. A third said the armed boats coming across the harbor had turned back.
 
@@ -846,7 +836,7 @@ I went back down. Ruma had already moved her people under the houses, away from 
 
 "Do you?"
 
-I had no answer he would have believed. He took the board from my hands.
+I had no answer he would have believed. He went to get the list from Hasan's clerk.
 
 When I returned, Jamil gave me permission to help the rescue, not to command an attack. He made me repeat the distinction. Safi's watch boat owner, a narrow-faced man who had been listening from the steps, said he would take us along the sheltered side of the junks. He would turn back if the strangers came between him and shore.
 
@@ -872,7 +862,7 @@ I leaned over to pull him in. Safi seized the back of my clothing and held me.
 
 "Wait until the boat rises," he said.
 
-The man came close enough for me to see blood on his shoulder. He had a thin scar across one cheek. I did not know him. I had wanted him to be someone whose name I could carry back to Laoe.
+The man came close enough for me to see blood on his shoulder. He had a thin scar across one cheek. I did not know him. For a moment I had been looking for Nasir. His fingers slipped a little farther down the line.
 
 We lifted him aboard when the hulls parted. He cried out and tried to stand. Safi told him to lie down. The owner counted the people aboard and looked at the distance to shore.
 
@@ -894,7 +884,9 @@ I looked up at the junk. Men were calling from its deck. A rope ladder hung over
 
 "The boat is full," the owner answered.
 
-"I can climb up and help them lower him. You can bring these two ashore."
+The injured sailor got one foot through a rung and the ladder spun with him. The men above hauled him back by his shirt. They had him by the shoulders now. His bad leg was still hanging out over the rail.
+
+"Take these two in," I said. "I'll stay with him till you come back."
 
 Safi looked at me.
 
@@ -924,7 +916,7 @@ Between the junk and the landing, another vessel moved across the water. It was 
 
 When it passed, I saw the open water where Safi had been. The junk had begun to drift, and the gap between us and the shore was growing.
 
-I had climbed aboard to help lower one man. I was now on the wrong side of a vessel I did not command, while the strangers' guns were still sounding beyond it.
+Only when I looked for the watch boat again did I remember who would decide whether it came back. I hadn't even asked him.
 
 ---
 
@@ -1078,7 +1070,7 @@ He looked at me more carefully. "The man from Laoe?"
 
 "I was there."
 
-"My brother took goods there before the fighting. He has not come home."
+"My brother went there for work. He has not come home."
 
 I could have told him that I had kept disputed bundles under watch, that I had helped carry wounded people, that I had asked for names. He had not asked what I had done to make myself bearable.
 
@@ -1090,11 +1082,11 @@ I could have told him that I had kept disputed bundles under watch, that I had h
 
 "Yes."
 
-He looked past me toward the foreign ship.
+His hand tightened on the rail. "All the houses?"
 
-"Then you know how little it helps when a man tells you he was only doing what he was ordered."
+"I couldn't see beyond the bend."
 
-I could not deny it. I had used those words in my own head.
+He kept looking at me. I tried to remember one house still standing that I could describe well enough for him to know it. All I could see was the back of a woman climbing a ladder.
 
 The junk shuddered as its stern touched something beneath the water. The master went back to his crew. I followed him, but he did not ask for my help.
 
@@ -1116,8 +1108,6 @@ Someone above shouted. The master shouted back. I could not understand either of
 
 A second rope followed, this one ending in an iron hook. It caught the wood beside the place where I had been standing. The line drew tight.
 
-I put my hand on the injured man's shoulder. He looked at me, waiting to know what would happen next.
-
-I had no answer.
+I put my hand on the injured man's shoulder. He turned his face toward me. The boy steadied the cup against his own chest.
 
 Above us, feet struck the foreign ship's rail.

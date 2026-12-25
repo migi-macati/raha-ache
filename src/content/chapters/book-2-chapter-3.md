@@ -58,25 +58,17 @@ Jamil had stopped at the top of the steps. He wore the same plain cloth he had w
 
 “Then you learned what he knew.”
 
-I had wanted him to notice that I was early. He walked past me to the woman below.
+I had wanted him to notice that I was early. He walked past me to a woman crouched over a mooring line on the far side of the landing.
 
-“Ruma,” he said, “is the other boat ready?”
+“Ruma,” he said, “how much more timber?”
 
-“When the last two pieces are aboard.”
+“Two lengths. Then you'll need the man who's eating his breakfast.”
 
-“Have the men agreed?”
+“And yours?”
 
-“The men carrying have. The man who will take her through the bend is still eating.”
+She eased the line out a little. Below her the boat I'd heard knocking settled away from the post. It sat low in the water. A broad jar was wedged between coils of rope. The other had a cloth over its mouth.
 
-Jamil looked at the boat moving on its rope. “And this one?”
-
-“That is the other boat.”
-
-“Is she taking the same load?”
-
-“She is taking the rope and the jars. Unless someone has changed his mind since I put them in.”
-
-A second boat lay on the far side of the landing, partly hidden by the timber. It sat lower in the water. A broad jar had been wedged between two bundles of coiled rope; another was covered with a cloth that had darkened where it touched the wet boards. I had looked at it twice without seeing it as anything more than a boat in the way.
+“Mine's been loaded since before you came down,” she said.
 
 “Why are the loads apart?” I asked.
 
@@ -110,7 +102,7 @@ I looked at Jamil. He was watching a man on the far landing ease a small boat th
 
 Ruma laughed once. Not unkindly, though I felt my face warm.
 
-I went back to the upper steps and stood where I could see both hulls. The boat with the jars pulled away from the post and struck it again. The timber boat's stern had settled deeper than its bow. When a carrier stepped onto the landing, it rose a little. I began to understand why Ruma had told the men where to put each length.
+I went back to the upper steps and stood where I could see both hulls. The boat with the jars pulled away from the post and struck it again. The timber boat's stern had settled deeper than its bow. When a carrier stepped onto the landing, it rose a little. The woman at the bow beckoned for the next length. This time the men had waited for her hand.
 
 Safi came through the passage carrying a coil of line over his shoulder. He gave it to the woman in the timber boat and waited until she had set it down.
 
@@ -148,7 +140,7 @@ The rope on the jar boat made its wet sound again. It had begun to rub against a
 
 I drew my hand back.
 
-She came up from the timber boat, took a shorter line from the landing, and made it fast farther along the post. She waited for the boat to rise before she eased the first rope. The hull moved away from the rough wood. Only then did she let the old rope slacken.
+She took a shorter line from the landing, and made it fast farther along the post. She waited for the boat to rise before she eased the first rope. The hull moved away from the rough wood. Only then did she let the old rope slacken.
 
 “Could I have done that?” I asked.
 
@@ -232,7 +224,7 @@ She pointed to a narrow place near the middle, clear of the jars and the poleman
 
 From the timber boat Safi looked across at me. He had found his boatman. The men were taking their places. He raised one hand, not to me but to the woman at the bow, and she nodded.
 
-I had been given a place in a boat. Safi had helped get one ready to move.
+I hoped Jamil could see me from where he stood. I sat a little straighter against the jar.
 
 Ruma took the loose end of the sound line and waited for the man who would work our pole. When he came, she told him where the worn rope lay and what had been changed. He looked at the post, then at the water beyond the steps. He did not look at me.
 
@@ -424,11 +416,11 @@ I thought of the rough rope at the landing and the way she had waited for the bo
 
 “Does he send you often?”
 
-“Sometimes. Today I said yes because the men above the bend need their timber and water. Tomorrow I have another load promised. If this takes the whole day, I must find someone else to carry it.”
+“Sometimes. Today I said yes because the men above the bend need their timber and water. There’s a load waiting below when I get back. If another boat gets there first, those men can pay him to carry it.”
 
 “Will Jamil pay for that?”
 
-“He will pay what he agreed to pay today. Tomorrow's promise is mine.”
+“He pays me for the timber men's water. What would he want with somebody else's bundles?”
 
 I had imagined that a man with Jamil's authority could make a boat move whenever he needed one. He could ask. Ruma could answer. When she answered yes, there were still other people waiting on her.
 
@@ -482,7 +474,7 @@ I was still looking at the timber when I saw Jamil.
 
 He had arrived in a narrow boat tied beyond the work, with Hasan beside him. The small boat rode high, its bow turned toward the current. Jamil had mud on one calf. He was listening to the man who had asked for the timber, and the man was pointing at a gap I could see from the water but not from the landing.
 
-Safi saw Jamil before I did. He called something to the woman in the timber boat. She stopped passing up wood and waited while the man above tested the length already laid. Only when he nodded did she lift the next.
+Safi called something to the woman in the timber boat. She stopped passing up wood and waited while the man above tested the length already laid. Only when he nodded did she lift the next.
 
 I climbed onto the mooring after Tahir said the line would hold.
 
@@ -620,7 +612,7 @@ I could hear Safi behind me, close enough to enjoy this.
 
 The steersman looked past me toward the channel. “I will not hold here while another boat tests the inside. The water strikes the outer post when it begins to turn. If I wait in that place, I must work against it to keep the stern free.”
 
-I looked at the post. On the outward passage I had seen the dark marks left by the water. Here, above the bend, I could see how a current running past the timber boat would meet the posts before reaching the wider river. The steersman had brought us up by that route. He had felt the hull answer.
+I looked at the post. On the outward passage I had seen the dark marks left by the water. Here, above the bend, I could see how a current running past the timber boat would meet the posts before reaching the wider river. The steersman had brought his timber up by that route. He had felt the hull answer.
 
 “Then you want to go first.”
 
@@ -668,27 +660,11 @@ At last the timber boat cast off. The woman in the bow stood ready with her pole
 
 I came aboard Ruma's boat. Hasan sat near the bow, where the water could not reach the wrapped pieces of wood in his lap. Jamil settled behind me. He had said almost nothing while I carried the agreement.
 
-“Who goes first?” he asked.
+Tahir held us above the bend, with a turn of line round the broken post. The timber boat slid between us and the outer pile. For a moment I could see both ends of her. Then the pile hid her stern.
 
-“The timber boat.”
+“Who will tell you when it's clear?” Jamil asked.
 
-“Who chose that?”
-
-“Their steersman would not wait beside the post. Tahir and Ruma agreed we could hold above the bend.”
-
-“And where do we wait?”
-
-“Beside the broken post until they clear the outer one.”
-
-“Who will tell you they have cleared?”
-
-I looked at the woman in the other boat. She had already turned toward the river.
-
-“She pointed to the post,” I said. “I did not ask what we would see when they were past it.”
-
-Jamil watched the timber boat move into the current.
-
-“Then you have an agreement about distance,” he said, “and no agreement about how you will know it has been kept.”
+I had been back and forth three times. I had stood close enough to touch her pole while she showed me the post. I could have asked her then.
 
 I was about to call after Safi when the woman at the bow raised her pole to keep the boat off the first post. From where I sat, the movement looked very like a signal.
 
@@ -760,27 +736,17 @@ I opened my mouth. I had meant to ask whether they were ready. Ready could mean 
 
 “Ask whether their stern has passed the outer post.”
 
-Hasan cupped his hands. His voice carried across the reach. Safi turned. He called back, but the end of his answer was lost beneath a sharp knock from the boat against something in the water.
+Hasan cupped his hands and called. Safi turned. The first part of his answer reached us. Then came a sharp knock of wood on wood.
 
-“He said to hold,” Hasan told me.
+“Hold,” Hasan said.
 
-“Then we hold.”
+I opened my mouth to pass the word to Tahir.
 
-“I heard the word again. I cannot tell whether he meant us or the woman at his bow.”
+“Wait,” Hasan said. “I heard him say hold. He was looking down when he said it. He may have meant the woman at his bow.”
 
-Tahir was already holding our boat. I could feel the line pull against the post. He did not need me to tell him that much.
+Tahir already had both hands on the line. I could have repeated the word and Jamil would have seen a boat doing exactly as I said.
 
-“Did you hear the first word?” I asked Hasan.
-
-“I heard his voice. I cannot give you the words I did not hear.”
-
-He looked angry. I had asked him twice to turn noise into an instruction, and I had been ready to blame him for the difference.
-
-“Then we do not know,” I said.
-
-Jamil glanced at me.
-
-“We do not know whether their stern is clear,” I said more loudly, so Ruma and Tahir could hear. “I asked Hasan to find out. He could not hear the answer.”
+“I can't see their stern,” I told Ruma.
 
 Ruma looked toward the dark water beneath the outer post. “We can stay here for a little while. Not forever.”
 
@@ -960,21 +926,13 @@ I looked at the piece. It would scarcely reach beyond the gunwale.
 
 Jamil had not spoken. He sat behind me with one hand braced against the side. His silence made me feel that I ought to be able to solve the passage with an order.
 
-“We should call the timber boat back,” I said.
+“Safi!” I shouted.
 
-“Why?” Ruma asked.
+His head came round. I meant to ask for his spare pole. Already he had put a hand on the steersman's shoulder. To bring it to us they would have to come back across the line.
 
-“They have another pole.”
+“Keep going!” I pointed downriver with my whole arm. “Keep going!”
 
-“And if they turn in this water to bring it to us?”
-
-I looked downriver. Safi's boat was clear of the outer post and moving toward a broader stretch. The woman at its bow had planted her pole again. The men were watching us. If they came back, their longer hull would have to pass the same place twice.
-
-“Do not bring them back,” I said.
-
-I stood only far enough to make my voice carry. “Safi! Keep your boat clear!”
-
-He looked up. He could not have heard every word, but he saw me point away from the posts. He spoke to his steersman. Their boat continued downriver.
+Safi took his hand away. The steersman stayed where he was. Their stern went on past the piles.
 
 I turned to Ruma. “If we must go back, tell me where I can help without taking your place.”
 
@@ -986,11 +944,11 @@ Ruma took the sound end of the broken pole. It was long enough to push against t
 
 He pushed. We went sideways first, toward the line, and then slowly back toward the wider water above the bend. The bow swung close to the broken post. Ruma set the pole against the wood and kept the hull off it. The split end pressed into the boards beside her foot.
 
-I wanted to reach across and help. She had given me the rope to hold. I kept it clear of Tahir's feet.
+A wet loop fell against my knee. On the voyage from Maynila I’d tucked a loop like that under a jar rack. Two jars had to come ashore to get it free. I gathered it in my lap. Tahir stepped across the bare board.
 
 When we were beyond the post, the line in the water slackened again. It disappeared beneath the surface as though it had never been there.
 
-Tahir took his pole out and stood with it across his knees. Sweat had darkened his cloth. He watched the water until the boat had stopped turning.
+Tahir drew his pole out and sat with it across his knees. Sweat had darkened his cloth. He watched the water until the boat had stopped turning.
 
 “Can we try again?” I asked.
 
@@ -1136,7 +1094,7 @@ Two men were waiting beside a covered load farther up the steps. Ruma saw them a
 
 “He asked us to pay when the load arrived. We had no reason to wait for you.”
 
-Ruma looked at the covering. A length of cloth had been tied across it to keep the bundles together. She could have argued that the men had promised her the work. Instead she asked what they had paid the other man. They told her. She listened without interrupting.
+Ruma looked at the covering. A length of cloth had been tied across it to keep the bundles together. She asked what they had agreed to pay the other man. They told her. She listened without interrupting.
 
 “I have a pole to replace,” she said at last. “If you have another load tomorrow, send word before the water rises.”
 
@@ -1144,7 +1102,7 @@ The man said he would see. It was not an agreement.
 
 She came down the steps. Her face had not changed, but she took the broken pole from the boat with both hands, as carefully as if it were still useful.
 
-I had imagined that the delay would cost us an hour and perhaps a few angry words. I had not thought that another man could earn the money while we were still on the river.
+I had been watching for Safi when we came in. Ruma must have been looking for those two men.
 
 “Will Jamil pay you?” I asked.
 
@@ -1222,13 +1180,13 @@ Jamil looked from him to me.
 
 “Who decided to wait?”
 
-“Tahir said he would not cross the line while it was taut. Ruma agreed. I told them we would wait.”
+“I did. Once the line came up, I said we could go back.”
 
-“That is not the same answer as the one you gave me first.”
+“And if you’d said go on?”
 
 I tried to remember my words. I had said we could go back. Tahir had explained why turning was dangerous. Ruma had found a way to hold the bow clear. The fisherman had told us where the line ran. I had not made the decision alone.
 
-“No,” I said. “I carried it. They made it possible.”
+“Tahir had stopped already,” I said. “He wasn’t asking me.”
 
 Jamil took the offcut of wood from beneath my arm. I had brought it from the first landing and carried it through the day without adding a mark.
 
@@ -1328,7 +1286,7 @@ He looked at the broken pole beside the wall.
 
 “The men waiting for it told me.”
 
-I wondered what else she had told him.
+I wondered what he had told them about me.
 
 “You had a clear passage,” I said.
 

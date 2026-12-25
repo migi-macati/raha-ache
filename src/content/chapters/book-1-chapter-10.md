@@ -102,7 +102,7 @@ She turned toward him. “Can you tell me whose grandson he is?”
 
 “I know what you have told me, too.”
 
-The woman waited. I had brought Sulad to the landing as if his presence were a second witness to everything I said. He had offered only what he could know.
+I waited for Sulad to say he believed me, at least. He had his mouth at the water jar.
 
 “Would you take word to Brunei?” I asked her.
 
@@ -182,11 +182,11 @@ He did not bow. He looked at the salt dried on my sleeves and asked whether I co
 
 “Did the bundle arrive dry?”
 
-“One did. The other was counted separately.”
+“The one with the red edge did. I saw the receiver press the seam. Both got there.”
 
-“That is not what I asked.”
+“Did he open the other?”
 
-“It arrived.”
+“Just the fold. I didn't see inside.”
 
 He turned to Sulad. “And you?”
 
@@ -518,13 +518,11 @@ My face grew hot. “I searched beneath the boards.”
 
 The room was quiet enough that I could hear water striking the posts below.
 
-He took up the cord again. “Your mother used to count knots with her fingers when she was angry. She would pull them tight until they would not move.”
+“Does she still do this?” He took up the cord and worried one knot tight against the next with his thumb. “She used to do it when she was angry. Then she'd give it to me to undo.”
 
-I looked at his hands.
+“She gives it to me,” I said.
 
-“She still does,” I said.
-
-He turned the cord once, and for a moment I thought he would ask me another question about her. Instead he handed it to the man nearest him.
+He held the cord out. I had my hand halfway across the tray before I saw the man beside me reach for it.
 
 “Tell the household that the boy may remain while we learn what has happened. Feed him. Find him a place to sleep.”
 
@@ -572,7 +570,7 @@ I had thought the question settled. Here, with a place promised to me and none y
 
 Outside, the woman who had given me the bowl was collecting the empty dishes. I took the fish from my cloth. Its warmth was gone, but it was still clean.
 
-“Where is the place you told my companion to wait?” I asked.
+“Which way to the woman who gives out the rice?” I asked.
 
 She pointed along the planks. I started toward it, carrying the food in my hand.
 
@@ -608,11 +606,11 @@ I nodded.
 
 “Is he your grandfather?”
 
-“He did not say I wasn't.”
+“He knew what she does with a cord when she's angry.”
 
-“That isn't what I asked.”
+“I know that,” Sulad said.
 
-“He knew something about my mother.”
+“Yes, but you never knew her when she was small.”
 
 Sulad chewed. The woman beside us put one bowl inside another, hard enough to make me look at her.
 
@@ -898,9 +896,9 @@ I looked at the matting. Each one had been tied in the same way. One had a patch
 
 “I don't know.”
 
-“Which did you see leave the boat?”
+“How many did you see leave this boat?”
 
-“All of them.”
+“Four.”
 
 “Did you watch every one reach this roof?”
 
@@ -912,13 +910,11 @@ The woman turned to the carrier. “Show me where you set them.”
 
 He went to the far side of the platform. I followed, feeling the other men watch us. Under the eaves, beyond a post that divided the roof, lay a bundle I had not included. It was covered with an old mat. The carrier pulled the mat aside.
 
-“That one came up while you were watching the boat,” he said. “You told me to keep it dry.”
+“You were looking down at the boat,” he told me. He turned to the woman. “You said to keep it dry.”
 
-The woman nodded. “I did.”
+“I did.”
 
-I had counted nine before the last four came up. My total of thirteen was right. I had lost sight of one bundle after it reached the platform and accused the man who had carried it.
-
-The carrier put the mat back over the bundle.
+Thirteen. For an instant I was pleased with myself for getting the number right. Then the carrier dropped the mat.
 
 “You said I lost it,” he told me.
 
@@ -1178,17 +1174,15 @@ He repeated the words, and I heard how they might sound in Maynila. I had crosse
 
 “Anything else?” he asked.
 
-“Tell her Sulad came with me. He is alive. He has found work.”
+“Sulad came with me. He's alive. He has found work.”
 
-“Does he ask you to send that?”
+“Sulad sends word that he is alive,” the man began.
 
-I stopped.
+“He didn't send me.”
 
-“No. I haven't asked him.”
+The man looked up. I could have gone down to the landing for Sulad. Both men would have to sit here waiting for me, if they waited at all.
 
-The man waited. He did not offer to decide for me.
-
-“Leave that part out,” I said. “I will ask him.”
+“Just my words tonight,” I said.
 
 The other witness repeated the message from the beginning. He got my mother's household wrong. I corrected it. He began again, and this time the names and the words were as I had given them.
 
@@ -1218,7 +1212,7 @@ I told him. He listened until I had finished.
 
 “You left me out.”
 
-“They asked whether you wanted me to speak for you.”
+“I didn't know what you wanted her to hear.”
 
 He looked toward the dark water. “I would have told your mother I was alive.”
 

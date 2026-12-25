@@ -286,7 +286,9 @@ Nasir stood and looked past me toward the water. Safi's lighter boat was moving 
 
 "She can ask who I am."
 
-He smiled, though I could not tell whether he thought I had made a joke. He climbed over the baskets and began tying the cover down.
+"And when she finds you," Nasir said, "will you mind the stall while she asks?"
+
+He climbed over the baskets. I had never even seen her stall.
 
 I repeated the instruction to the other cargo owner. I repeated it to Safi's steersman, who said he had heard it already from Safi. I made the last mark on the wood and returned it to Jamil before anyone cast off.
 
@@ -426,9 +428,9 @@ The current had pulled us a little behind. I raised my voice. Nasir turned first
 
 Hamzah leaned over the gunwale. "Did Jamil say so?"
 
-I had expected the question. I had even prepared an answer that did not contain a lie.
+I held up the stick. Hamzah shaded his eyes to see it. At that distance he could hardly have counted the cuts. I kept it up where he could see it.
 
-"He sent me to carry the passage instructions," I called. "We have the same destination. If you take the inner cut, you will reach it first."
+"He sent me with the instructions," I called.
 
 "That is not what he asked," Bakar said beside me.
 
@@ -454,9 +456,9 @@ Bakar put his hand on my arm. His grip was not hard, but I could not pretend he 
 
 Hamzah was waiting. Nasir had turned away from the rope and was watching my face. Behind them the steersman held the bow from drifting into the mud.
 
-I could have told Hamzah that I was suggesting a different route, and that he must ask Jamil before treating it as an instruction. But Jamil was behind us at the landing. By the time Hamzah sent someone back, the water might have fallen and the buyers would have waited another day.
+My arm ached. I could have put the stick down.
 
-"I am carrying Jamil's instruction for the three boats," I said. "The destination and the return remain the same. I am telling you that you may take the shorter water."
+"You may take the shorter water," I called.
 
 Bakar let go of my arm.
 
@@ -472,7 +474,7 @@ Nasir looked at me once more.
 
 "I will."
 
-I had made two promises with one sentence. I had given Hamzah leave to go where Jamil had forbidden him to go, and I had promised to tell Safi after the choice was already made.
+I looked round for Safi. From here I could see the back of his head.
 
 Hamzah's steersman moved the bow toward the opening. Nasir went forward to lift a rope clear of the baskets. The hull passed between two roots that stood out of the mud like bent knees. Its stern swung close enough to the bank for a branch to drag across the cover.
 
@@ -970,7 +972,7 @@ Hamzah stepped from Safi's boat with help. His arm hung close to his body. When 
 
 "Then name them."
 
-I had been counting them since the outer passage. I opened my mouth and found that I knew the name of only one of the five.
+I had been counting them since the outer passage. I opened my mouth and found that the first name I had ready was the one he wanted to hear.
 
 "Nasir," I said.
 
@@ -1110,7 +1112,7 @@ Hasan did not soften the statement. "The later man did not see behind the point.
 
 "They might have," Safi said. "We did not meet them there. We found them in the cut, where Hamzah had no room to turn."
 
-I looked toward the empty water beyond the posts. I could still hear Nasir asking whether Safi would come inside with him.
+I looked toward the empty water beyond the posts. I could still hear Nasir calling to me to tell Safi.
 
 Someone was coming down the steps, calling his name.
 
@@ -1170,7 +1172,7 @@ Jamil sent Hasan to gather the witnesses' accounts separately. He told Safi to r
 
 "Bring the count-stick," he said.
 
-It was still beneath my knee in Bakar's boat. I went to fetch it. The expected hour of arrival was marked near the end, dark from the pressure of my thumb.
+It was still in Bakar's boat, behind the jars. I went to fetch it. The expected hour of arrival was marked near the end, dark from the pressure of my thumb.
 
 I had no mark for a return with one boat missing.
 
@@ -1360,19 +1362,15 @@ She studied my face. "You were with them."
 
 "Why did he go inside?"
 
-I could have told her that Hamzah chose to turn. He had. I could have said that Jamil sent the boats and that strangers had attacked. Both were true. Neither answered her question.
+"I told Hamzah he could. Jamil had ordered us to stay together."
 
-"I told Hamzah he could take the shorter water. Jamil had ordered us to stay together. I spoke as if he had changed his mind."
+"Where was my brother when you told him?"
 
-She looked past me to the place where Hamzah's boat had been tied before the voyage.
+"Close enough to hear. He said Safi wouldn't be able to see them. He asked me to tell Safi they were going."
 
-"Did Nasir know?"
+"Did you?"
 
-"He asked whether Safi would come with them. I told him Safi would take the outer passage and meet them."
-
-"So he knew they would be alone."
-
-"Yes."
+"After the trees shut them in. When Safi came to ask me where they were."
 
 She stood a long time without speaking. I wanted her to ask whether I was sorry. I wanted to tell her that I had not meant for this to happen. She did not give me either opening.
 
@@ -1394,7 +1392,7 @@ I went to it and took it in my hand. The fibers were rough where the rope had dr
 
 I could have tied it up so no one would trip over it. I could have taken it to Hamzah and asked whether he wanted it. I did neither. I stood holding it while the light faded.
 
-I was already trying to find the moment when a different instruction might have saved them. If I had called Safi sooner. If I had told Hamzah to hurry through the cut instead of waiting at its mouth. If I had taken the small boat myself.
+I was already trying to find the moment when a different instruction might have saved them. If I had called Safi sooner. If I had called Hamzah back the instant Bakar told me to. If I had taken the small boat myself.
 
 Every thought began with something I might have ordered.
 

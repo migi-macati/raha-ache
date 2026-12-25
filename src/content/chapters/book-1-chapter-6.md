@@ -48,7 +48,7 @@ I nearly complained that Ula could have given the captain's name. I had never le
 
 “I gave you no useful errand,” I said. “Could her brother ask at the upriver landing for the captain who spoke Malay? I would pay for the asking, even if no one knew him, once we agreed on a price.”
 
-Ula let the cord fall across her lap. “You are beginning at the right end. But her brother is away.”
+Ula let the cord fall across her lap. “Her brother is away.”
 
 “When will he return?”
 
@@ -68,45 +68,31 @@ I looked at the shell on the floor.
 
 I crossed the threshold and picked up the silver. It was warm where the sun had reached the shell. I wanted to set it down again and tell her she was making too much of a small thing. Instead I closed my fingers around it.
 
-“How should I ask?” I said.
+“Could you ask the woman to send word when her brother returns?” I said. “If he'll take the errand, I'll agree on a price with him myself. I won't leave silver on your floor again.”
 
-“First find out whether the brother will take the errand. Then agree on a price and a way to hear his answer. I will not promise him your money.”
+Ula drew the cord taut. “What shall I tell her you're looking for?”
 
-“Could you ask the woman to send word when he returns?”
+“A captain I met once and was too proud to question properly.”
 
-“I can do that.”
-
-“What will you tell her?”
-
-Ula drew the cord taut. “That a young man in Maynila is trying to find a captain he met once and was too proud to question properly.”
-
-“That will make him eager to help.”
-
-“It may make him remember you.”
+“That may help her remember you.”
 
 I laughed, though I did not want to. Ula's mouth moved at one corner.
 
-She laid the finished cord beside the broken shell. “There is something else. If the brother finds this man, what do you want him to say?”
+“And what should her brother say if he finds the man?”
 
-“That I need passage to Brunei.”
-
-“On what boat? With what cargo? At what price?”
-
-“I don't know yet.”
-
-“Then you have two questions, not one.”
+I nearly said that I needed passage to Brunei. I could hear the captain asking what boat, what cargo, what price, and knew I had no answers.
 
 I sat at the threshold where I could see the river through the gap between houses. Men were lifting baskets from a boat onto the bank. One basket split at its seam, and its owner caught it before the contents fell. No one stopped to look at me.
 
 “Tell him I want to speak with the captain,” I said at last. “Only that. If he finds him, ask where and when.”
 
-Ula nodded once. I had managed to ask for a meeting without claiming a voyage.
+Ula nodded once.
 
 “And if he says no?” she asked.
 
 “Then I have to find another way.”
 
-“Good. Now you have a message.”
+Ula drew the cord back toward her work.
 
 I turned the silver over in my palm. It had been easier to imagine a voyage than to arrange the first question.
 
@@ -170,7 +156,7 @@ I stared at it. “For what?”
 
 “She didn't. I was going upriver with goods. I asked while I was there. You can keep your silver.”
 
-He had done the work without a bargain. I could refuse him; he could refuse the next errand. The silver lay against my skin where I had carried it from home.
+The silver lay against my skin where I had carried it from home.
 
 “How much would you take?”
 
@@ -194,7 +180,7 @@ He turned back to the jars. I could have left with the same captain I had begun 
 
 “Because you will sound like a man asking a fisherman to bring him a mountain.”
 
-I wanted to ask whether everyone who worked the river had agreed to speak to me as Ula did. But the brother had already given me what I paid for. He owed me nothing more.
+I wanted to ask whether everyone who worked the river had agreed to speak to me as Ula did. I kept the question to myself.
 
 “Where is the trader?”
 
@@ -226,7 +212,7 @@ The man put down the slat.
 
 “It is the answer I have.”
 
-He lifted the nearest basket, judged its weight and set it beside another. I had thought the voyage would begin with a name on a shore. To him it began with what he could sell there.
+He lifted the nearest basket, judged its weight and set it beside another.
 
 “Could I come with you until you stop?” I asked.
 
@@ -248,7 +234,7 @@ He lifted the nearest basket, judged its weight and set it beside another. I had
 
 “At what?”
 
-I remembered the patched sail, the line I had pulled when Sulad told me to let it go, and the man who had been hurt when I refused to listen.
+I nearly told him about the girl we had brought safe to the quay. Then he might ask what had happened to our boat. I could still hear the patch snap tight above me.
 
 “I can carry baskets,” I said.
 
@@ -320,7 +306,7 @@ The brother walked beside me as far as the first houses. He did not offer to car
 
 “He did speak differently when he guessed.”
 
-I thought of the care in the trader's eyes. It had not been respect.
+I remembered the way the trader had looked at my clothes, then at the brother.
 
 “Would you go on that boat?” I asked.
 
@@ -728,13 +714,19 @@ She looked at the silver without touching it. “And how much did you spend find
 
 “That was not my question.”
 
-I told her about the man who had asked at the upriver landing and been paid for an honest failure. She asked what he had promised before taking the money. I said he had promised to ask two men, and had asked them.
+I told her about the man who had asked at the upriver landing and been paid for an honest failure.
 
-“Then that was a bargain kept,” she said.
+“What did he promise you?” she asked.
 
-“It brought me no captain.”
+“Nothing. He was there on his own business. By the time we talked about money he had asked two men.”
 
-“It brought you an answer.”
+“You could have kept your silver.”
+
+I had thought of keeping it. I left that part out.
+
+“I would have liked to come home with the captain’s name, at least.”
+
+“So would I,” she said.
 
 She went to the chest and took out the wooden box. Bulkan turned toward the doorway, but she called him back.
 
@@ -868,29 +860,15 @@ At the landing, the trader was counting the jars that remained. A local buyer ha
 
 Sulad opened his bundle. He asked the price to the first landing, repeated the food and water terms, and made the trader say aloud that a passenger's ordinary help did not make him an unpaid crewman. The trader agreed, impatient to return to his cargo.
 
-Sulad counted his silver once, then folded the cloth.
+Sulad counted his silver into his palm. I unwrapped my mother's gold and showed him what I had left of my own money.
 
-“Not enough?” I asked.
+“Short,” he said.
 
-“Not enough.”
+I counted again. He was right. Behind him a man was already measuring the space the jars had left with his arm.
 
-I reached toward the gold my mother had given me. Sulad caught the movement.
+“I'll wait here,” Sulad said.
 
-“Don't spend it before we know what it will buy.”
-
-“I could cover the difference.”
-
-“Then say what you expect back.”
-
-“Nothing.”
-
-“You don't know what you expect yet. Ask your mother what she can spare, and tell her why. I'll wait here.”
-
-“And if the trader fills the space?”
-
-“Then we find another boat.”
-
-I left him beside the baskets, holding his own money and his own decision. On the path home I passed the fishing bank. Sulad's uncle and cousin were pushing the boat out together. They did not look toward me.
+On the path home I passed the fishing bank. Sulad's uncle and cousin were pushing the boat out together. They did not look toward me.
 
 * * *
 
@@ -898,43 +876,25 @@ My mother had put away the counting board.
 
 I found her sitting on the floor with a strip of cloth across her knees. One edge had been torn and she was turning it under with her thumb. She had made three stitches that did not lie straight. I could see where she had taken one out and tried again.
 
-“The trader has room?” she asked.
+I knelt beside her and unwrapped the gold on the floor between us.
 
-“He may. A buyer here in Maynila has taken some of the jars. The rest are still bound for the landing he named.”
+“Sulad wants to go. He counted what we have between us. We're short.”
 
-“May.”
+“How much?”
 
-“He will take payment when the loading is finished.”
+I told her. She slid the needle into the folded edge of the cloth.
 
-“And Sulad?”
+“And if he wants to come home from that first landing?”
 
-“He wants to go. He spoke to his uncle. He has his own money, but it is short of the fare.”
+“I hope he won't.”
 
-She set down the cloth. “What did you promise him?”
+She waited.
 
-“Nothing.”
+“He can look for a boat. I said I'd let him.”
 
-“You have promised him nothing at all?”
+“Let him?”
 
-“I told him I would not prevent him finding a boat home. I did not promise there would be one.”
-
-My mother looked at the crooked stitches. “That is less than you used to promise.”
-
-“He knows what the trader charges. He knows it is only to the first landing.”
-
-“And he knows what he will do there?”
-
-“He will decide when we arrive.”
-
-She put the needle down carefully, though the point had already caught in the cloth.
-
-“You are asking me for the rest of the gold,” she said.
-
-“Yes.”
-
-“To pay for another man's journey.”
-
-“To pay for two passages. Sulad will put in what he has. I will put in what I have. We cannot say what the trader will take until we offer it.”
+It had sounded generous when I said it to Sulad.
 
 She stood, went to the chest and brought out the box. The broken loop lay where she had left it. She touched the cord but did not lift it.
 
@@ -948,7 +908,7 @@ I did not know what to do with the difference.
 
 “I made him sound more certain than he was,” she said. “It was easier to hear myself say it.”
 
-She took the second piece of gold from the box and held it beside the first, which I had unwrapped from my cloth.
+She took the second piece of gold from the box and set it beside the first.
 
 “This is what I can spare from what is mine,” she said. “If it buys the first leg, you will still need food and a way onward. If it does not, you will have to come back.”
 
@@ -1004,15 +964,21 @@ He opened his bundle and showed me the silver. I laid the gold beside it on the 
 
 “Then say it where the trader can hear.”
 
-We approached together. The trader looked at the gold, then at Sulad's silver. He took his time, rubbing a mark from one piece with his thumb. He asked whether the gold was ours to spend. I said it was my mother's, given to me. He asked whether she would demand it back. I said no, and wished he had not asked.
+The trader reached for the cloth. Sulad kept hold of his corner.
 
-He named the fare again. Sulad repeated the terms: two passengers, their own food, no claim on the crew's stores, no work beyond what passengers were expected to do, and no promise beyond the first landing. The trader agreed to those terms in front of the men carrying his cargo.
+“Two places to the first landing,” I said. “His silver and my gold. He owes me nothing when we get there.”
 
-“And if there is no room after you finish?” I asked.
+A man behind the trader laughed. “Going to leave you there, is he?”
 
-“There is room now,” he said. “If you are paying, pay.”
+My face got hot. I had spent days trying to get us both aboard. “I want him to come with me. Ask him where he's going after that.”
 
-He took the agreed gold and silver. Sulad counted what remained in his cloth. I had very little left in mine.
+The man looked at Sulad. Sulad let go of the cloth.
+
+“First landing will do me,” he said.
+
+“Your food and water, as we agreed,” the trader said. “There's room now.”
+
+The trader counted out his fare. Sulad gathered what remained of his silver. I tied my last piece into my cloth.
 
 “We leave after the last goods are secured,” the trader said. “At first light, if the water and the men allow it. If we cannot leave then, you will wait. You will not order my crew to hurry.”
 
@@ -1288,13 +1254,11 @@ There was a shallow place where people drew water. Two children stood beside a r
 
 “You could have asked her about a boat,” I said.
 
-“She was selling fish.”
+Sulad moved our jar forward with the others. “You can go back and ask.”
 
-“She might know.”
+I stayed beside him.
 
-“She might. She also knew where the water was.”
-
-The man ahead of us lifted his jar, tested its weight, and walked away. The children moved their jars forward. I watched Sulad set ours beside theirs. We had paid to cross the water, and now we were waiting behind children to fill a jar.
+The man ahead of us lifted his jar, tested its weight, and walked away. The children moved their jars forward. We had paid to cross the water, and now we were waiting behind children to fill a jar.
 
 When we returned to the landing, the trader was no longer arguing. The buyer had accepted part of the cargo and refused the damp baskets. The crew had moved the rejected goods into the shade. Their boat was being readied for another errand, though no one would tell me where it might go.
 
@@ -1366,27 +1330,19 @@ I went back to Sulad. He was crouched by the rejected baskets, talking with the 
 
 “Finding out whether he needs hands.”
 
-The buyer looked at me. “Can you carry a basket without dropping it?”
-
-“Yes.”
-
-“Can you carry one after someone tells you where?”
-
-I glanced at Sulad. “Yes.”
-
-“I'll pay you for the work when it's done. Food, if you want food. No place to sleep.”
+The buyer put an empty basket down between us. “Food for the work, when it's done. You'll have to sleep somewhere else.”
 
 “That is enough for now,” Sulad said.
 
 “It may not be enough for me,” I said.
 
-The buyer picked up an empty basket. “Then find someone offering more.”
+Sulad picked up the basket. For a moment I thought he meant to hand it to me. He went past me with it. The buyer showed him where the damp ones went.
 
-He turned away. Sulad watched me, waiting. I could have gone after the boatman and asked again. I could have told the buyer who my mother was. I could have stood there until someone grew tired of me and offered a little more simply to make me leave.
+From where I stood I could still see the two bundles in the smaller boat and the gap between them, just wide enough for us if we sat close. The boatman sat down in the gap. Sulad had already come back for another basket.
 
-Instead I took the basket.
+I got to it first.
 
-The work was not difficult, though I had to be shown twice how to stack the damp ones so that air could pass between them. When we finished, the buyer gave us food and directed us to a household that sometimes let travelers sleep under its roof for payment. He did not promise that they would have room.
+“On its side,” the buyer called when I set it down. I tipped it over. He had to show me again with the next one before I saw the space he wanted between the wet reeds. When we finished, the buyer gave us food and directed us to a household that sometimes let travelers sleep under its roof for payment. He did not promise that they would have room.
 
 We ate sitting beside our jar. The trader's boat was still at the landing. The smaller boat had gone, leaving a wet mark where its rope had rubbed the post.
 

@@ -26,7 +26,7 @@ It opened halfway and struck Isan's sleeping mat. He rolled away before the wood
 
 "Mine."
 
-She stepped over his legs, took a coil of cord from the peg and pulled a short wooden mallet from beneath the bench. She had no reason to explain herself. We had paid for a floor, not for the right to keep other people out of their work.
+She stepped over his legs, took a coil of cord from the peg and pulled a short wooden mallet from beneath the bench. Isan pulled his mat clear of the door. He went back to sleep with his knees drawn up.
 
 Outside, the landing woman was arguing with a boatman over a broken basket. He said the basket had been sound when he left it. She held it up by the rim and showed him the place where the weave had split. He wanted her to pay for the fish that had fallen into the mud.
 
@@ -182,9 +182,11 @@ He looked at the red wood.
 
 "Does a piece of post prove what a woman said?"
 
-"No," she answered. "That is why I brought the people who heard her."
+"No," Amaya said. "I heard her. Ask me."
 
-The older woman nodded. The younger one held her boy's hand beneath the edge of the mat.
+The older woman took her finger off the wood. "I can tell you how we got it down. I was the one who kept the children off the path."
+
+The little boy had got one knee over the edge of the mat. His mother drew him back. "Ask me where he is to sleep tonight."
 
 I felt the old desire to make the argument simple. My father had held the house. My mother had held it after him. I had been born beneath its roof. The men across the river had taken land while I was away. I could have said all of it. The words were ready.
 
@@ -216,7 +218,7 @@ I looked toward the steps. A loaded boat had arrived. Its crew waited because th
 
 "That I will hear who paid for the repairs, and that I will not call those payments gifts to me."
 
-Amaya studied me. She had heard me promise many things when I was younger. She knew how often I had meant them until someone asked me to give something up.
+Amaya rolled the red wood a little way across her knee and caught it with her thumb. I had hoped she would tell them my word was good.
 
 The visitor folded his hands.
 
@@ -418,7 +420,11 @@ The ferry owner laughed.
 
 He drove the measuring pole into the mud, took it out, and showed us the mark. He would lend it for one morning if someone promised to bring it back. He would not lend his boat.
 
-The woman with the narrow boats offered a different bargain. She would pay for two new channel stakes if the keeper and the landing workers chose where to place them. She would carry a load of timber on one boat when it was not needed for trade. She would not give Ache the use of the second boat, and she would not take passengers into a quarrel with the far bank.
+The ferry owner wiped the mud from his pole. The woman with the narrow boats stopped him before he could wipe the mark away.
+
+"There's my one stake," she said, pointing to the drop beside his foot. "What does my steersman look for coming back the other way?"
+
+Her brother pointed across the channel. She looked from him to the keeper. "Two, then. I'll pay the carpenter. You people who bring the boats in can show him where." She would carry a load of timber on one boat when it was not needed for trade. She would not give me the use of the second boat, and she would not take passengers into a quarrel with the far bank.
 
 "Who will make the stakes?" I asked.
 
@@ -476,7 +482,7 @@ I looked at him.
 
 "When I am not working for her," he said. "If you need me at the same time, ask me first."
 
-He had come from Burné to help me find my shore. Now he had found work on it. I could not object without proving that I had brought him here as a servant.
+I nearly asked him to keep the morning free. I had been glad enough of his ear when Harun was paying him.
 
 The ferry owner lifted his pole.
 
@@ -618,7 +624,9 @@ By then the first of our three nights in the tool room had become a memory. I ha
 
 I learned where the floor creaked and stopped stepping there.
 
-At the end of the second week, Isan came back from the trader's shelter with a new pair of sandals and a complaint. The merchant whose speech he had translated had paid him less than agreed because the sale had gone badly.
+At the end of the second week, Isan came back from the trader's shelter with a new pair of sandals and a complaint. The narrow-boat owner had paid him his rice and cloth. Her buyer had kept him on for another sale. Now the man wanted Isan to take a share of what the goods had fetched.
+
+"I asked for a wage," Isan said. "If he'd got twice his price, do you think he'd have run after me with my half?"
 
 "Will you speak to the landing woman?" I asked.
 
@@ -798,7 +806,7 @@ The narrow-boat owner came down the steps behind me. She heard the last of the e
 
 She did not.
 
-He returned to his boat. The paddlers turned it across the water and went back the way they had come.
+He sat down in the bow. The paddlers turned the boat across the water and went back the way they had come.
 
 At dusk, Sulad came from the nets and stood beside the markers. He watched the wake from the departing boat settle against the stones.
 
@@ -1116,9 +1124,9 @@ I went back with a dry mat and a portion of food from my supper. The woman accep
 
 "It belongs to the people who gave it to you," she said. "Bring boards."
 
-The broken platform stood above the mud, one side hanging loose. The child was asleep in a neighbor's house. I watched the water rise around the posts I had helped pull apart.
+The broken platform stood above the mud, one side hanging loose. Through the neighbor’s doorway I could see the boy asleep on his side. His basket stood beside him, upside down.
 
-For nine weeks I had been trying to make a way into Maynila. By evening I had made a family afraid to sleep beside its own river.
+I took the mat back to the hall. It was dry. I had carried it there and back without once asking the woman where she meant to sleep.
 
 * * *
 
@@ -1176,13 +1184,11 @@ The narrow-boat owner spoke for the first time.
 
 "I also want my brother paid for the day. He lost the trip he could have made."
 
-Her brother looked uncomfortable. He had been paid by her for the morning, and he did not like being discussed as a loss.
+"She paid me for the morning," her brother said. "I could have earned the rest up at the market."
 
-"You can pay him yourself," he told me.
+I turned to his sister. "Then what do I owe you?"
 
-"She already did," I said. "I owe her."
-
-"That is between you and her," he said.
+He put his palm on the board between us. "I'm sitting here."
 
 Dala looked from one of us to the other.
 
@@ -1214,7 +1220,7 @@ The representative shrugged.
 
 "You cannot open your landing while we hold the turn."
 
-He was right. That morning I had tried to change that fact by force, though I had called it something else.
+He was right. Yesterday I had been glad when the brother let me take a line over the side. I had heard the word yes and let myself forget what his sister had said on the steps.
 
 I turned to Dala.
 
@@ -1382,7 +1388,7 @@ When the meeting ended, I walked with Amaya toward the hall.
 
 "Some of them will not come again."
 
-She meant the workers from the family whose path I had blocked. They had not returned.
+I thought of the two men who had carried the beam. The last time I had seen them together they were walking out behind the girl whose path I had blocked.
 
 I stopped beside the repaired rail. Beyond it the river was dark. I could hear the carpenter's daughter speaking to Dala at the new rack.
 
@@ -1528,7 +1534,7 @@ I wanted to say I had paid the carpenter. She knew that.
 
 "I will bring a complaint to Ache," she said, "because he is the one who pulled the rope. I do not know yet whether I will trust his answer."
 
-The keeper nodded as if this were a complete response.
+The keeper waited. Dala sat down again.
 
 Banu asked whether anyone who had worked at the hall wished to object. The daughter from the family whose path I had blocked came forward. She had not returned to work. She said the timber was gone from the path but the ground beneath it had been left rutted. She would not let her younger brothers carry fish there until the footing was repaired.
 
@@ -1578,7 +1584,7 @@ Amaya stopped at the threshold.
 
 She stepped inside. I followed.
 
-There was no empty throne. The place where I remembered my father's seat held a low bench with a repaired leg. A basket of cord lay beneath it. I sat and waited while a porter brought in a question about a load that had been left at the wrong landing.
+The low bench had a repaired leg. I could sit where my father had sat if I put one foot on either side of a basket of cord. I was still trying to get comfortable when a porter came in about a load left at the wrong landing.
 
 I asked him to begin again from the moment he took the cargo aboard.
 

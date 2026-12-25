@@ -374,7 +374,7 @@ I had an answer for land. I had none for a boat.
 
 “You let Tondo's officers stand closer every year.”
 
-“Perhaps I have. And perhaps refusing the messenger yesterday would have brought his men here tomorrow, while our own merchants asked why I preferred a quarrel to their livelihoods.”
+“Perhaps I have. And perhaps refusing the messenger today would have brought his men here tomorrow, while our own merchants asked why I preferred a quarrel to their livelihoods.”
 
 I turned back. “So we keep giving way?”
 
@@ -438,15 +438,25 @@ I had imagined Tondo's encroachment as an armed boat crossing the river, men ste
 
 It was harder to fight a man who arrived with a tally board.
 
-Sulad tapped one record. “This boat brought timber. The same captain returned the next week.”
+Sulad tapped one record. “This boat brought timber.”
 
-I leaned closer. “And paid again.”
+I found the captain farther down. “There. He paid twice.”
 
-“Different collector.”
+Sulad brought the lamp closer. “A week later, Ache. He’s allowed to come back.”
 
-The steward nodded. “The captain complained. Then he paid. He needed to unload.”
+I bent over the board as if there were something in the marks he had missed.
 
-There were more marks like it. Not enough to prove that Tondo's ruler had ordered any collection. Enough to show that men were making decisions while invoking his name.
+“The first load,” the steward said. “He came to me about that one. He'd paid at the crossing. A man here wanted payment too.”
+
+“Did he pay him?”
+
+“He had timber to unload.”
+
+“Who was the man?”
+
+“I'd like to know that myself.”
+
+I had been hoping for a name I could take to my mother. I went back to the first load.
 
 On one board a second set of marks had been scratched beside the cargo.
 

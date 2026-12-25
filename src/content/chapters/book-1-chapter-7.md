@@ -52,7 +52,7 @@ Sulad looked at me. We had not decided what would happen after one night.
 
 “With what?”
 
-I reached toward the cloth where I kept our last piece of silver. Sulad laid his hand on the jar between us. He did not touch my arm or stop me. I left the silver where it was.
+I reached toward the cloth where I kept my last piece of silver. Sulad laid his hand on the jar between us. He did not touch my arm or stop me. I left the silver where it was.
 
 The woman watched my hand.
 
@@ -412,7 +412,7 @@ Below us another call rose from the landing, shorter this time. The woman picked
 
 “And if someone comes asking, I will tell them the same.”
 
-We went down again. Sulad carried nothing. I had brought our small piece of silver out of my cloth and kept it closed in my fist.
+We went down again. Sulad carried nothing. I had brought my small piece of silver out of my cloth and kept it closed in my fist.
 
 At the landing the visiting boat was still being held away from the post. One man had changed places with another at the forward pole. The fisherman had spread part of his net over the high ground beside the baskets. Its weighted edge lay where I had imagined the cloth could be set.
 
@@ -584,7 +584,7 @@ I wanted to say I had only been thinking aloud. The fisherman would have heard t
 
 “I know.”
 
-He picked up our jar. He came because he wanted to hear what I would say, not because I had persuaded him.
+He picked up our jar.
 
 At the landing, the man I had paid was gone. The buyer was counting the baskets nearest the path, touching each one as he passed. The fisherman had lifted a corner of his net to shake out the grit. No one had moved the bundle of cloth. Nima was still beside it.
 
@@ -624,7 +624,7 @@ Because I had thought Sulad would stay. Because I had seen him carry water, and 
 
 “I shouldn't have spoken for him,” I said. “You have my word for my hands. Not his.”
 
-Sulad's expression did not change. He had not asked for an apology. He had asked me to stop making bargains he would have to keep.
+Sulad's expression did not change.
 
 The buyer moved a basket with his foot, no farther than the width of his sandal.
 
@@ -652,7 +652,7 @@ Sulad held the jar beside me. For once I let the silence belong to someone else.
 
 The fisherman lifted the wet end of his net from the ground and found a stone caught in it. He shook the mesh until the stone fell out. Then he put the net down again, in the same place.
 
-I had expected him to move it when the buyer asked. He had listened to the request without saying no. I was learning that silence could last longer than an answer.
+I had expected him to move it when the buyer asked. He had listened to the request without saying no.
 
 The visiting boat still lay beyond the post. Its men had changed hands on the poles so often that the wood shone where they gripped it. Nima sat beside the covered bundle, keeping one foot against it when the boat rolled. I could see a dark line creeping along the covering toward the fold beneath.
 
@@ -706,7 +706,7 @@ The fisherman looked from him to me. “And if he leaves?”
 
 “Then I carry them,” I said.
 
-Sulad glanced at me. He was not smiling. It was the first answer I had given that did not borrow his hands.
+Sulad glanced at me. He was not smiling.
 
 The buyer made us show where the baskets would go. I carried one to the strip of hard ground above the water, where the fisherman could still spread his net without laying it over them. The buyer moved it half a pace farther from the path. Only then did he nod.
 
@@ -792,29 +792,15 @@ A wind moved through the trees behind the house. The newly bound edge made no so
 
 The woman carried her child inside. We lay under the eaves with our bundles between us and the path. Sulad turned on his side to keep clear of the screen. I had to bend one knee to fit beneath the lowest part of the roof.
 
-“You told the fisherman we would move the buyer's baskets,” Sulad said.
+“That man on the trader's boat,” Sulad said in the dark. “The one who laughed. What did you think I was going to say to him?”
 
-“I took it back.”
+“That you wanted to come with me.”
 
-“After I asked what happened if I left.”
+“I did come.”
 
-“Yes.”
+Inside the house the woman emptied the little bowl. I rubbed a thumb across the sore place in my other palm.
 
-He waited. I could hear the little bowl being emptied inside the house.
-
-“You had already answered for me once,” he said.
-
-I had thought he would be angry about the silver. It would have been easier to say I had wasted it and be done.
-
-“I know.”
-
-“No. You know now. At the landing you didn't ask.”
-
-I rubbed a thumb across the sore place in my other palm.
-
-“I thought you would help.”
-
-“I did help.”
+“You thought I'd carry the baskets too,” he said.
 
 “You carried three.”
 
@@ -914,7 +900,7 @@ I looked toward the buyer. He was busy with a man who wanted to inspect the bask
 
 “I will,” I said.
 
-Mulaw moved to the pole. I had wanted him to offer something that would survive his departure: a name to speak elsewhere, a friend who would carry us, a debt that could be collected. He had given me his name and advice that cost him nothing.
+Mulaw moved to the pole. I had wanted him to offer something that would survive his departure: a name to speak elsewhere, a friend who would carry us, a debt that could be collected. He had given me his name.
 
 The boat moved away from the post. Nima kept one hand on the bundle until they were beyond the shallows.
 
