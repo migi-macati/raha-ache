@@ -30,7 +30,7 @@ Amaya was sorting cord with two women beside the cooking place. She looked up wh
 
 "Take that outside," she said. "We have food drying here."
 
-The man lifted it again without answering. He was from the far bank, judging by the way he had come in, but I had learned how little a man's landing told me about whom he served.
+The man lifted it again without answering. He got his good shoulder under the pole. I held the door for him. It didn't occur to me to take the basket.
 
 The keeper came through the door carrying her measuring cord. She saw the basket and frowned.
 
@@ -122,7 +122,7 @@ The man with the broken pole followed me as I climbed back to the shelter.
 
 He stopped beside the steps. "You heard a whole hall of people yesterday. Did they give you a place to say that nothing is known?"
 
-His basket was dripping onto his foot. He shifted it to the other shoulder and winced where the broken pole pressed against him.
+His basket was dripping onto his foot. He tried the pole on the other shoulder. The broken end tipped up and he had to catch the basket against his hip.
 
 "I will hear the steersman and the buyer," I said. "We will look at the mark Sulad kept from the sounding."
 
@@ -220,13 +220,11 @@ The steersman shook his head.
 
 "You will leave us stuck beside it?"
 
-"We will lift your boat. We will not move the evidence while we do."
+"We'll lift the boat. Leave the stake where your steersman saw it."
 
-"Evidence of what?" the man with the broken pole demanded.
+The carrier looked at the wet basket by his feet. "Shall I leave this where you saw it too?"
 
-"Of a disagreement."
-
-He laughed once, without pleasure.
+He had brought it all the way to my door. I picked it up by the rim. Water ran into my sandal.
 
 The keeper asked Dala whether the frame could be carried farther upstream. Dala said the footing there was too soft for Pawi to hold it. She would lose the morning's catch if she moved. The keeper offered a place to hang the frame until the next tide. Dala said she would take it, but she wanted the missed work named when the landing counted the day's losses.
 
@@ -262,9 +260,9 @@ The buyer set her hands on her hips. "That is the trouble."
 
 I asked her whether she would take the undamaged baskets before the next tide. She said she would, but the wet fish could not be sent onward with the rest. She wanted the loss witnessed before anyone sorted or dried it. Amaya came out to see whether the baskets could be laid on the old rack outside the hall. She agreed to lend the rack until evening, provided the buyer and the carrier both counted what was placed there. She would not mix the fish with the household stores.
 
-The man with the broken pole followed them, carrying the wet basket with both hands. His shoulder had begun to swell beneath his tunic.
+When Amaya said yes I could finally put the basket down. I carried it up to her rack. The carrier walked beside me with the pole under his good arm, counting aloud as the men brought up the rest. When he reached across me to turn a basket so the buyer could see its mark, his hand stopped halfway. He showed her with his chin.
 
-I stayed at the steps with the keeper.
+I went back to the steps. The keeper was still watching the stake.
 
 "Yesterday they gave me the right to hear this," I said.
 
@@ -526,7 +524,7 @@ The first representative asked whether she meant to charge the carrier for the m
 
 "I do not know yet," she said. "I know where the boat was. I know what I could not do. I will not put a price on fish I never caught because someone wants the account finished today."
 
-The stranger looked at her with interest. He had come to challenge the authority of one house. Dala was challenging the ease with which all of us could turn her morning into a number.
+Pawi still had the frame on his shoulder. Dala tipped her end up so he could get his head out from under it.
 
 The buyer named the baskets that had arrived wet. The carrier repeated where the boat grounded. The steersman, called from the river, described his approach and said he had followed the visible stake. The keeper confirmed the last agreed sounding but would not say when the stake moved.
 
@@ -582,7 +580,7 @@ Banu looked at me.
 
 "With what?"
 
-I had a small piece of cloth left from the gifts I brought from Burné. I told him where it was and what it might be worth. He said he would take it when he had finished, if it was still there.
+I had a short length of cloth at the hall, my pay for carrying jars. I told him how wide it was. He said he would take it when he had finished, if it was still there.
 
 He made me repeat the invitation.
 
@@ -609,8 +607,6 @@ A woman carrying firewood came down the path and asked which of them had the rig
 The keeper told her she could pass.
 
 The woman climbed into the waiting ferry without asking either man again.
-
-I had spent the morning trying to discover who spoke for Tondo. I had learned how many people could refuse to be spoken for. The meeting I had asked for would be harder than the one that had given me my place in Maynila.
 
 I went back to the hall to find the cloth I had promised Banu. Before the tide turned, I wanted it ready.
 
